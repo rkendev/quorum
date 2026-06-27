@@ -3,8 +3,8 @@
 Headline: confidence, not popularity.
 
 Walk-through (to be filled in once the pipeline runs):
-1. Ask a contested question (worked example: does intermittent fasting improve
-   long-term metabolic health).
+1. Ask a contested question (worked example: does a carbon tax measurably cut
+   emissions).
 2. Show the diverse retrieved set, not near-duplicates.
 3. Show extracted claims per source.
 4. Show the flagged contradiction with both source IDs.

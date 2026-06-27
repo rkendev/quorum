@@ -17,8 +17,15 @@ answer-quality channel is deferred to v1.1.
 
 ## Fixture
 Schema in examples/quorum_v1/models.py. Seed rows (illustrative, not data) in
-examples/quorum_v1/fixtures/golden_seed.jsonl and adversarial_seed.jsonl. The full
-set (about 50-100 question rows, about 50 adversarial pairs) is built at Phase 1/3.
+examples/quorum_v1/fixtures/golden_seed.jsonl and adversarial_seed.jsonl, built
+from real climate/energy documents in the ingested corpus. The worked example is a
+contested climate/energy question: does a carbon tax measurably cut emissions.
+
+The full set (about 50-100 question rows, about 50 adversarial pairs) is built at
+Phase 1/3. Phase 1 emits ~50 contested-core candidates
+(examples/quorum_v1/core_candidates.jsonl) grouped by question, plus empty
+labeling templates (golden_core_template.jsonl, adversarial_core_template.jsonl).
+Hand-labeling the core with Roy is the Phase 1 completion item before Phase 2.
 
 KB basis: Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
 Aggregates; RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
