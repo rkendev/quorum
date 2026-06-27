@@ -238,3 +238,55 @@ def test_empty_worksheet_dir_rejected(tmp_path):
         adversarial_out=adversarial,
     )
     _assert_rejected_nothing_written(result, golden, adversarial)
+
+
+def test_empty_question_rejected(tmp_path):
+    doc = _good_worksheet()
+    doc["question"] = "   "
+    result, golden, adversarial = _import(tmp_path, doc)
+    _assert_rejected_nothing_written(result, golden, adversarial)
+    assert any("question must be a non-empty string" in e for e in result.errors)
+
+
+def test_colon_in_local_claim_id_rejected(tmp_path):
+    doc = _good_worksheet()
+    doc["candidates"][0]["claims"][0]["claim_id"] = "ct:1"
+    doc["expert_confidence_rank"] = ["ct2", "ct3"]  # ct:1 is invalid, so drop it from rank
+    result, golden, adversarial = _import(tmp_path, doc)
+    _assert_rejected_nothing_written(result, golden, adversarial)
+    assert any("must not contain ':'" in e for e in result.errors)
+
+
+def test_non_abstaining_worksheet_with_no_claims_rejected(tmp_path):
+    # Exactly the shape of an unfilled, generated worksheet.
+    doc = {
+        "question_id": "carbon_tax_effectiveness",
+        "question": "Does a carbon tax measurably reduce emissions?",
+        "candidates": [{"source_id": SID_A, "claims": []}],
+        "adversarial_pairs": [],
+        "expert_confidence_rank": [],
+        "expected_abstention": False,
+    }
+    result, golden, adversarial = _import(tmp_path, doc)
+    _assert_rejected_nothing_written(result, golden, adversarial)
+    assert any("defines no claims" in e for e in result.errors)
+
+
+def test_abstaining_worksheet_with_no_claims_accepted(tmp_path):
+    doc = {
+        "question_id": "carbon_tax_effectiveness",
+        "question": "Does a carbon tax measurably reduce emissions?",
+        "candidates": [{"source_id": SID_A, "claims": []}],
+        "adversarial_pairs": [],
+        "expert_confidence_rank": [],
+        "expected_abstention": True,
+    }
+    result, golden, adversarial = _import(tmp_path, doc)
+    assert result.ok, result.errors
+    rows = [json.loads(ln) for ln in golden.read_text().splitlines() if ln.strip()]
+    assert len(rows) == 1
+    row = _models.GoldenRow.model_validate(rows[0])
+    assert row.expected_abstention is True
+    assert row.gold_claims == []
+    assert row.gold_sources == []
+    assert row.answer_gold_citations == []
