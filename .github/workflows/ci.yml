@@ -14,3 +14,30 @@ jobs:
       - run: uv run pytest -q
       - run: uv run pytest tests/ -q
       - run: uv run pre-commit run --all-files
+
+  integration:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: quorum
+          POSTGRES_PASSWORD: quorum
+          POSTGRES_DB: quorum
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U quorum"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg://quorum:quorum@localhost:5432/quorum
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra dev
+      - name: Apply migration against Postgres + pgvector
+        run: uv run alembic upgrade head
+      - name: Integration tests (DB-gated)
+        run: uv run pytest src/quorum/tests/test_integration_ingest.py -q

@@ -1,0 +1,14 @@
+{
+  "snapshot_id": "2026-06-27-climate-v1",
+  "fetch_date": "2026-06-27",
+  "target_total": 1000,
+  "per_source_ingested": {
+    "arxiv": 451,
+    "openalex": 549
+  },
+  "total_documents": 1000,
+  "total_chunks": 1034,
+  "total_embeddings": 1034,
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "embedding_model_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+}

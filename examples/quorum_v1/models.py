@@ -29,3 +29,21 @@ class AdversarialPair(BaseModel):
     claim_a_id: str
     claim_b_id: str
     label: ContradictionLabel
+
+
+class CoreCandidate(BaseModel):
+    """A contested-core selection candidate (a selection aid, not a label).
+
+    Emitted by the ingestion pipeline; Roy hand-labels the core from these into
+    golden_core_template.jsonl (GoldenRow shape) and adversarial_core_template.jsonl
+    (AdversarialPair shape).
+    """
+
+    question_id: str = Field(min_length=1)
+    question: str
+    source_id: str = Field(min_length=1)
+    source: Literal["openalex", "arxiv"]
+    title: str
+    topical_score: int
+    stance_signal: Literal["pro", "con", "mixed"]
+    note: str
