@@ -33,6 +33,9 @@ This repo uses a minimum-viable agent lattice:
   lives only in that file).
 - tests/test_claude_lattice.py + make lattice: assert the lattice stays wired.
 
+Phase 0 of this lattice landed at commit
+790ae67d18a7c474cbbc93e6003158adac2b0b90 on 2026-06-27.
+
 No-ghost-subagent rule: any subagent in .claude/agents/ must be invoked at least
 once before the next release tag. Phase-out additions, added only when a named
 trigger fires, are listed in docs/adr/ADR-0006.md (PostToolUse format hook, Stop
