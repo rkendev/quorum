@@ -40,4 +40,4 @@ jobs:
       - name: Apply migration against Postgres + pgvector
         run: uv run alembic upgrade head
       - name: Integration tests (DB-gated)
-        run: uv run pytest src/quorum/tests/test_integration_ingest.py -q
+        run: uv run pytest src/quorum/tests/test_integration_ingest.py src/quorum/tests/test_snapshot_repro.py -q
