@@ -11,6 +11,7 @@ consistent with the frozen corpus. It judges nothing about label content.
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -89,6 +90,10 @@ def _validate_worksheet(path: Path, snapshot_ids: set[str], errors: list[str]) -
         )
         ok = False
 
+    if not isinstance(data["question"], str) or not data["question"].strip():
+        errors.append(f"{where}: question must be a non-empty string")
+        ok = False
+
     candidates = data["candidates"]
     if not isinstance(candidates, list):
         errors.append(f"{where}: candidates must be a list")
@@ -125,6 +130,11 @@ def _validate_worksheet(path: Path, snapshot_ids: set[str], errors: list[str]) -
             claim_id = claim.get("claim_id")
             if not isinstance(claim_id, str) or not claim_id:
                 errors.append(f"{jwhere}: claim_id must be a non-empty string")
+                ok = False
+            elif ":" in claim_id:
+                # ':' is the namespacing separator; allowing it in a local id would
+                # let two questions collide after namespacing.
+                errors.append(f"{jwhere}: claim_id '{claim_id}' must not contain ':'")
                 ok = False
             else:
                 if claim_id in seen_claim_ids:
@@ -203,6 +213,17 @@ def _validate_worksheet(path: Path, snapshot_ids: set[str], errors: list[str]) -
         errors.append(f"{where}: expected_abstention must be a bool")
         ok = False
 
+    # A non-abstaining question must rest on at least one claim. Without this an
+    # unfilled worksheet would import as a confident GoldenRow with no claims and no
+    # citations, which is exactly the uncited-confident-answer failure the gold set
+    # exists to catch. (Abstention with zero claims is fine: the corpus said nothing.)
+    if abstention is False and not all_claim_ids:
+        errors.append(
+            f"{where}: expected_abstention is false but the worksheet defines no claims; "
+            "add at least one claim or set expected_abstention: true"
+        )
+        ok = False
+
     if not ok:
         return None
     return _Parsed(
@@ -264,10 +285,17 @@ def _build_templates(parsed: list[_Parsed], models) -> tuple[list, list]:
     return golden_rows, adversarial_pairs
 
 
-def _write_jsonl(path: Path, rows: list) -> None:
+def _serialize_jsonl(rows: list) -> str:
+    return "".join(row.model_dump_json() + "\n" for row in rows)
+
+
+def _write_atomic(path: Path, text: str) -> None:
+    """Write via a sibling temp file then os.replace, so a crash mid-write leaves
+    the existing file intact rather than truncated."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    text = "".join(row.model_dump_json() + "\n" for row in rows)
-    path.write_text(text, encoding="utf-8")
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
 
 
 def import_worksheets(
@@ -311,8 +339,12 @@ def import_worksheets(
         errors.append(f"template build failed schema validation: {exc}")
         return ImportResult(ok=False, errors=errors)
 
-    _write_jsonl(golden_out, golden_rows)
-    _write_jsonl(adversarial_out, adversarial_pairs)
+    # Serialize both bodies before writing either, then replace back to back, so the
+    # two templates do not diverge on disk if something fails between them.
+    golden_text = _serialize_jsonl(golden_rows)
+    adversarial_text = _serialize_jsonl(adversarial_pairs)
+    _write_atomic(golden_out, golden_text)
+    _write_atomic(adversarial_out, adversarial_text)
     return ImportResult(
         ok=True,
         golden_written=len(golden_rows),
