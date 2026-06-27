@@ -24,6 +24,8 @@ of the product's Claude-based contradiction detector.
      same file. `label` is `contradicts | agrees | unrelated`.
    - `expert_confidence_rank`: every claim_id in the file, most to least confident.
    - `expected_abstention`: true if the corpus does not support a confident answer.
+     A worksheet with no claims must set this to true; a non-abstaining worksheet
+     must define at least one claim, so a confident gold answer is never uncited.
 3. `make label-import` validates every worksheet before writing anything. On any
    error it prints the precise file and field and writes nothing. On a clean run it
    writes the namespaced gold templates under
