@@ -4,7 +4,8 @@ Schema source of truth: `examples/quorum_v1/models.py` (Pydantic v2).
 
 ## Seed rows (illustrative, not data)
 - `golden_seed.jsonl` - 2-3 climate/energy `GoldenRow` examples built from real
-  ingested documents (cited by `source_id`). Illustrative, not the labeled set.
+  documents in the frozen corpus snapshot (cited by `source_id`, all resolving in
+  `data/corpus_snapshot.jsonl`). Illustrative, not the labeled set.
 - `adversarial_seed.jsonl` - matching `AdversarialPair` examples.
 
 ## Contested-core labeling templates (empty; Roy fills these)
