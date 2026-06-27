@@ -1,4 +1,4 @@
-.PHONY: check lattice precommit migrate ingest load
+.PHONY: check lattice precommit migrate ingest load label-generate label-import
 check:
 	uv run ruff check .
 	uv run pytest -q
@@ -12,3 +12,7 @@ ingest:
 	uv run quorum-ingest
 load:
 	uv run quorum-ingest --from-snapshot data/corpus_snapshot.jsonl
+label-generate:
+	uv run quorum-label --generate
+label-import:
+	uv run quorum-label --import

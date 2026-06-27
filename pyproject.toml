@@ -27,6 +27,7 @@ dev = [
 
 [project.scripts]
 quorum-ingest = "quorum.ingest.pipeline:main"
+quorum-label = "quorum.label.cli:main"
 
 [build-system]
 requires = ["hatchling"]

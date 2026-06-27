@@ -90,3 +90,31 @@ def test_seed_fixture_source_ids_resolve_in_snapshot():
         referenced.update(claim["source_id"] for claim in row["gold_claims"])
     missing = referenced - snapshot_ids
     assert not missing, f"seed fixtures reference ids not in snapshot: {sorted(missing)}"
+
+
+def test_core_template_source_ids_resolve_in_snapshot():
+    """Once Roy's import populates the core templates, every source_id they cite
+    must resolve in the frozen snapshot. Empty (pre-labeling) templates pass
+    trivially, so this guard is live the moment the gold set lands."""
+    snapshot_ids = _snapshot_source_ids()
+    referenced: set[str] = set()
+    for row in _load_jsonl(FIX / "golden_core_template.jsonl"):
+        referenced.update(row["gold_sources"])
+        referenced.update(row["answer_gold_citations"])
+        referenced.update(claim["source_id"] for claim in row["gold_claims"])
+    missing = referenced - snapshot_ids
+    assert not missing, f"core templates reference ids not in snapshot: {sorted(missing)}"
+
+
+def test_core_template_adversarial_claim_ids_resolve_to_golden_claims():
+    """Every adversarial claim_id must name a claim defined in the golden template.
+    Empty templates pass trivially; the check binds once the gold set is populated."""
+    golden_claim_ids: set[str] = set()
+    for row in _load_jsonl(FIX / "golden_core_template.jsonl"):
+        golden_claim_ids.update(claim["claim_id"] for claim in row["gold_claims"])
+    referenced: set[str] = set()
+    for pair in _load_jsonl(FIX / "adversarial_core_template.jsonl"):
+        referenced.add(pair["claim_a_id"])
+        referenced.add(pair["claim_b_id"])
+    missing = referenced - golden_claim_ids
+    assert not missing, f"adversarial claim_ids not in golden claims: {sorted(missing)}"
