@@ -26,4 +26,6 @@ continuous corpus refresh beyond the floor; subjective rubric-graded answer
 quality; semantic or Redis caching; crawling and queue ingestion; reinforcement
 feedback loop; graph or multi-hop retrieval; self-hosted GPU serving; multi-region
 or CDN. Also deferred: neutralize AI-tool brand names in public-facing docs before
-the repo goes public.
+the repo goes public. Also deferred: license review before the repo goes public,
+which now also covers data/corpus_snapshot.jsonl (committed abstracts: OpenAlex is
+CC0, arXiv per-item terms vary).

@@ -1,4 +1,4 @@
-.PHONY: check lattice precommit migrate ingest
+.PHONY: check lattice precommit migrate ingest load
 check:
 	uv run ruff check .
 	uv run pytest -q
@@ -10,3 +10,5 @@ migrate:
 	uv run alembic upgrade head
 ingest:
 	uv run quorum-ingest
+load:
+	uv run quorum-ingest --from-snapshot data/corpus_snapshot.jsonl

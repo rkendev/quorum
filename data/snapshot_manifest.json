@@ -10,5 +10,9 @@
   "total_chunks": 1034,
   "total_embeddings": 1034,
   "embedding_model": "BAAI/bge-base-en-v1.5",
-  "embedding_model_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+  "embedding_model_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "frozen": true,
+  "snapshot_file": "data/corpus_snapshot.jsonl",
+  "snapshot_sha256": "5defde06e6c68627bd738af92358690ad3d686c2c945db816920f6b12e32cba0",
+  "document_count": 1000
 }

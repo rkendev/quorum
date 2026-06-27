@@ -50,3 +50,15 @@ make check      # ruff + package tests
 make lattice    # lattice + house-style guard tests
 uv run pre-commit run --all-files
 ```
+
+## Corpus
+The retrieval corpus is a committed frozen snapshot in data/corpus_snapshot.jsonl.
+Materialize it into a database with no network call:
+```bash
+docker compose up -d db
+make migrate
+make load        # rebuild corpus from the frozen snapshot (idempotent)
+```
+`make ingest` is the refresh path: it re-fetches OpenAlex and arXiv and would
+produce a new snapshot. See docs/EVALUATION.md for how the snapshot, manifest, and
+hand-labels stay in lockstep.

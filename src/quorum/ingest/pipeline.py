@@ -24,7 +24,7 @@ from sqlalchemy.orm import Session
 
 from ..db.models import Chunk, Document, Embedding
 from ..db.session import make_engine, make_sessionmaker
-from . import core_select
+from . import core_select, snapshot
 from .arxiv import fetch_arxiv
 from .chunking import chunk_document
 from .embeddings import MODEL_NAME, MODEL_REVISION, embed_texts
@@ -33,6 +33,7 @@ from .openalex import RawDoc, fetch_openalex
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_CONFIG = ROOT / "config" / "ingest.yaml"
 MANIFEST_PATH = ROOT / "data" / "snapshot_manifest.json"
+SNAPSHOT_PATH = ROOT / "data" / "corpus_snapshot.jsonl"
 CORE_CANDIDATES_PATH = ROOT / "examples" / "quorum_v1" / "core_candidates.jsonl"
 
 _WS_RE = re.compile(r"\s+")
@@ -210,6 +211,64 @@ def run_select_core(per_question: int = 10) -> int:
     return count
 
 
+def run_dump_snapshot(path: Path) -> dict:
+    """Freeze the DB documents to a JSONL snapshot and record it in the manifest.
+
+    Writes one DocumentSnapshot per line sorted by (source, external_id), then
+    updates data/snapshot_manifest.json with frozen=true, the snapshot path, its
+    sha256, and the document_count. Existing manifest keys (counts, pinned
+    embedding model + revision) are preserved.
+    """
+    path = Path(path)
+    engine = make_engine()
+    Session_ = make_sessionmaker(engine)
+    with Session_() as session:
+        rows = snapshot.write_snapshot(session, path)
+
+    manifest = json.loads(MANIFEST_PATH.read_text()) if MANIFEST_PATH.exists() else {}
+    manifest["frozen"] = True
+    manifest["snapshot_file"] = os.path.relpath(path.resolve(), ROOT)
+    manifest["snapshot_sha256"] = snapshot.sha256_file(path)
+    manifest["document_count"] = len(rows)
+    MANIFEST_PATH.write_text(json.dumps(manifest, indent=2) + "\n")
+    return manifest
+
+
+def run_from_snapshot(path: Path) -> dict:
+    """Rebuild the corpus from the frozen snapshot with no network call.
+
+    Reads documents from the committed snapshot (no fetch), upserts each by
+    (source, external_id) in deterministic (source, external_id) order, then runs
+    the existing chunk -> embed -> index path. Idempotent: a re-run gives identical
+    document, chunk, and embedding rows.
+    """
+    rows = snapshot.load_snapshot(path)
+    manifest = json.loads(MANIFEST_PATH.read_text()) if MANIFEST_PATH.exists() else {}
+    snapshot_id = manifest.get("snapshot_id", "from-snapshot")
+    engine = make_engine()
+    Session_ = make_sessionmaker(engine)
+    per_source: dict[str, int] = {}
+    with Session_() as session:
+        for snap in rows:
+            doc = snapshot.to_rawdoc(snap)
+            doc_id = upsert_document(session, doc, snapshot_id)
+            reindex_document(session, doc_id, doc.abstract, doc.title)
+            per_source[doc.source] = per_source.get(doc.source, 0) + 1
+        session.commit()
+
+        total_docs = session.scalar(select(func.count()).select_from(Document))
+        total_chunks = session.scalar(select(func.count()).select_from(Chunk))
+        total_emb = session.scalar(select(func.count()).select_from(Embedding))
+
+    return {
+        "loaded_from": str(path),
+        "per_source_loaded": per_source,
+        "total_documents": total_docs,
+        "total_chunks": total_chunks,
+        "total_embeddings": total_emb,
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="quorum-ingest", description="Quorum corpus ingestion")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -222,9 +281,33 @@ def main(argv: list[str] | None = None) -> int:
         help="select contested-core candidates from the ingested corpus and exit",
     )
     parser.add_argument("--per-question", type=int, default=10)
+    parser.add_argument(
+        "--dump-snapshot",
+        type=Path,
+        default=None,
+        metavar="PATH",
+        help="freeze DB documents to a JSONL snapshot, update the manifest, and exit",
+    )
+    parser.add_argument(
+        "--from-snapshot",
+        type=Path,
+        default=None,
+        metavar="PATH",
+        help="rebuild the corpus from a frozen snapshot (no fetch) and exit",
+    )
     args = parser.parse_args(argv)
 
     load_env()
+
+    if args.dump_snapshot is not None:
+        manifest = run_dump_snapshot(args.dump_snapshot)
+        print(json.dumps(manifest, indent=2))
+        return 0
+
+    if args.from_snapshot is not None:
+        result = run_from_snapshot(args.from_snapshot)
+        print(json.dumps(result, indent=2))
+        return 0
 
     if args.select_core:
         count = run_select_core(per_question=args.per_question)
