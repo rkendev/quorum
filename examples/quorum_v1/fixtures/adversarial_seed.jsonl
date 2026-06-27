@@ -1,3 +1,3 @@
-{"claim_a_id": "c1", "claim_b_id": "c2", "label": "contradicts"}
-{"claim_a_id": "c4", "claim_b_id": "c5", "label": "agrees"}
-{"claim_a_id": "c1", "claim_b_id": "c4", "label": "unrelated"}
+{"illustrative": true, "claim_a_id": "c1", "claim_b_id": "c2", "label": "agrees"}
+{"illustrative": true, "claim_a_id": "c4", "claim_b_id": "c5", "label": "agrees"}
+{"illustrative": true, "claim_a_id": "c1", "claim_b_id": "c4", "label": "unrelated"}
