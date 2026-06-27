@@ -1,0 +1,17 @@
+# Quorum v1 generation prompt contract (draft; exercised at Phase 5).
+name: quorum_answer_v1
+description: Write a cited answer that surfaces disagreement and abstains under low confidence.
+inputs:
+  - claims            # list of extracted claims with source_id
+  - contradiction_flags  # pairs with both source IDs
+  - confidence_scores    # per-claim, computed in code
+rules:
+  - Cite sources inline for every claim.
+  - Surface disagreement openly; never hide a flagged contradiction.
+  - Rank corroborated claims above contested ones.
+  - Abstain with "no confident answer" when confidence is below threshold.
+  - Use only the provided numbers; do not invent or recalculate values.
+output:
+  - answer_text
+  - citations          # source_ids used
+  - abstained          # bool
