@@ -1,0 +1,24 @@
+# Reproducible fetch input for the Quorum retrieval corpus. The pipeline fetches,
+# dedups, and trims to target_total deterministically; the per-query caps are
+# guidance, not exact counts.
+snapshot_id: "2026-06-27-climate-v1"
+target_total: 1000
+sources:
+  openalex:
+    per_query_cap: 120
+    queries:            # contested climate/energy questions + topical breadth
+      - "carbon tax emissions reduction effectiveness"
+      - "nuclear power role decarbonization"
+      - "renewable energy grid reliability intermittency"
+      - "climate sensitivity estimate range"
+      - "carbon capture storage cost effectiveness"
+      - "degrowth versus green growth emissions"
+      - "electric vehicles lifecycle emissions"
+      - "solar wind versus baseload"
+    filters: "from_publication_date:2015-01-01"
+  arxiv:
+    per_query_cap: 80
+    categories: ["physics.ao-ph", "eess.SY", "econ.GN"]
+    queries:
+      - "energy system decarbonization"
+      - "grid integration renewable"
