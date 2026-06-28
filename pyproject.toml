@@ -28,6 +28,9 @@ dev = [
 [project.scripts]
 quorum-ingest = "quorum.ingest.pipeline:main"
 quorum-label = "quorum.label.cli:main"
+quorum-retrieve = "quorum.retrieval.cli:main"
+quorum-eval-retrieval = "quorum.retrieval.evaluate:main"
+quorum-sweep-mmr = "quorum.retrieval.sweep:main"
 
 [build-system]
 requires = ["hatchling"]
