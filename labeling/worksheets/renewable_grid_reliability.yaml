@@ -1,63 +1,157 @@
 question_id: renewable_grid_reliability
 question: "Can high-renewable grids stay reliable despite intermittency?"
 # For each candidate: read the abstract, write 1-3 atomic claims it makes about
-# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# the question. claim_id unique within THIS file (e.g. rg1, rg2).
 # polarity = affirms | denies | qualifies.
 candidates:
   - source_id: openalex:W2962358788
     title: "A holistic analysis of distribution system reliability assessment methods with conventional and renewable energy sources"
     abstract: |
-      Reliable electrical distribution system is the primary requirement of smart grid. Further, with the integration of intermittent renewable energy sources (RESs), reliability assessment is very vital. Various deterministic and probabilistic methods are utilized to assess the reliability of distribution system. This review study is about distribution system reliability assessment (DSRA) with and without renewable energy generation technologies such as micro grid, distributed generation, solar and wind. For that purpose, DSRA methods such as Monte Carlo simulation (MCS) and other DSRA methods are discussed. The distribution system reliability is considered by using the renewable energy generation techniques. The stochastic features of the parameters in the designing process defined the type of MCS simulation technique. These techniques are utilized to provide reliability assessment of compact system due to huge computational time associated with them. It can be restricted by restricting number of lumped equipments for a given renewable energy source. Further, numerous states can also be used to describe the arbitrariness in the renewable energy generation, because of the stochastic behavior of the resources and the mechanical degradation of the system.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      A review of distribution system reliability assessment (DSRA) methods with and without
+      renewable energy generation (microgrid, distributed generation, solar, wind). Deterministic
+      and probabilistic methods (Monte Carlo simulation and others) are discussed to assess the
+      reliability of distribution systems integrating intermittent renewable sources, accounting
+      for the stochastic behaviour of resources and mechanical degradation.
+    claims:
+      - claim_id: rg1
+        claim_text: "Distribution-system reliability under intermittent renewables can be rigorously assessed using established deterministic and probabilistic methods (e.g., Monte Carlo simulation)."
+        polarity: qualifies
   - source_id: arxiv:1711.11296v2
     title: "A nestable, multigrid-friendly grid on a sphere for global spectral models based on Clenshaw-Curtis quadrature"
     abstract: |
-      A new grid system on a sphere is proposed that allows for straight-forward implementation of both spherical-harmonics-based spectral methods and gridpoint-based multigrid methods. The latitudinal gridpoints in the new grid are equidistant and spectral transforms in the latitudinal direction are performed using Clenshaw-Curtis quadrature. The spectral transforms with this new grid and quadrature are shown to be exact within the machine precision provided that the grid truncation is such that there are at least 2N + 1 latitudinal gridpoints for the total truncation wavenumber of N. The new grid and quadrature is implemented and tested on a shallow-water equations model and the hydrostatic dry dynamical core of the global NWP model JMA-GSM. The integration results obtained with the new quadrature are shown to be almost identical to those obtained with the conventional Gaussian quadrature on Gaussian grid. Only minor code changes are required to any Gaussian-based spectral models to employ the proposed quadrature.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      A new numerical grid system on a sphere for spherical-harmonics spectral methods and
+      gridpoint-based multigrid methods in global numerical weather prediction (NWP) models,
+      using Clenshaw-Curtis quadrature. Tested on a shallow-water model and the JMA-GSM dynamical core.
+    # Off-topic: this is a numerical/computational "grid" for weather models, NOT the
+    # electrical power grid. Says nothing about renewable grid reliability. Zero claims.
+    claims: []
   - source_id: arxiv:2110.05392v1
     title: "Local Effects of Grid-Forming Converters Providing Frequency Regulation to Bulk Power Grids"
     abstract: |
-      The progressive displacing of conventional generation in favour of renewable energy sources requires restoring an adequate capacity of regulating power to ensure reliable operation of power systems. Battery Energy Storage Systems (BESSs) are considered to be promising assets to restore suitable frequency regulation capacity levels. BESSs are typically connected to the grid with power-converters, able to operate in either grid-forming or grid-following modes. This paper quantitatively assesses the impact on the local distribution grid of BESSs providing frequency regulation to bulk power systems. Specific metrics are proposed to compare the performance of grid-forming and grid-following control. Experimental results are obtained taking advantage of a 720 kVA/500 kWh BESS connected to the 20 kV distribution grid of the EPFL campus. The quantitative evaluation based on suitably proposed metrics confirms the superior performance of the grid-forming strategy, compared to the grid-following one.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Displacing conventional generation with renewables requires restoring regulating-power
+      capacity for reliable operation. Battery Energy Storage Systems (BESSs) connected via
+      power converters in grid-forming or grid-following modes can restore frequency-regulation
+      capacity. Experimental results from a 720 kVA/500 kWh BESS confirm the superior performance
+      of grid-forming control for providing frequency regulation.
+    claims:
+      - claim_id: rg2
+        claim_text: "Battery storage with grid-forming converters can restore the frequency-regulation capacity lost when conventional generation is displaced, supporting reliable operation of high-renewable grids."
+        polarity: affirms
   - source_id: openalex:W3088493749
     title: "Optimal Energy Management and Techno-economic Analysis in Microgrid with Hybrid Renewable Energy Sources"
     abstract: |
-      Microgrids with hybrid renewable energy sources are increasing and it is a promising solution to electrify remote areas where distribution network expansion is not feasible or not economical. Standalone microgrids with environment-friendly hybrid energy sources is a cost-effective solution that ensures system reliability and energy security. This paper determines the optimal capacity, energy dispatching and techno-economic benefits of standalone microgrid in remote area in Tamilnadu, India. Microgrids with hybrid energy sources comprising photovoltaic (PV), wind turbine (WT), battery energy storage system (BESS) and diesel generator (DG) are considered in this paper. Various case studies are implemented with hybrid energy sources and for each case study a comparative analysis of techno-economic benefits is demonstrated. Eight different configurations of hybrid energy sources are modeled with renewable fractions of 50%, 60%, 65%, and 100%, respectively. The optimization analysis is carried out using Hybrid Optimization Model for Electric Renewable (HOMER) software. Impact of demand response is also demonstrated on energy dispatching and techno-economic benefits. Simulation results are obtained for the optimal capacity of PV, WT, DG, converter, and BESS, charging/discharging pattern, state of charge (SOC), net present cost (NPC), cost of energy (COE), initial cost, operation cost, fuel cost, greenhouse gas emission penalty and payback period considering seasonal load variation. It is observed that PV+BESS is the most economical configuration. COE in standalone microgrid is higher than the conventional grid price. The results show that CO <sub xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">2</sub> emissions in hybrid PV+WT+DG+BESS are reduced by about 68% compared with the traditional isolated distribution system with DG.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Standalone microgrids with hybrid renewable sources (PV, wind, BESS, diesel) are a
+      cost-effective solution that ensures system reliability and energy security for remote
+      areas. HOMER-based optimization across configurations (renewable fractions up to 100%)
+      finds PV+BESS the most economical; cost of energy is higher than conventional grid price,
+      and emissions are cut ~68% vs a diesel-only system.
+    claims:
+      - claim_id: rg3
+        claim_text: "Standalone hybrid-renewable microgrids (PV/wind/BESS) can ensure system reliability and energy security, though their cost of energy exceeds conventional grid prices."
+        polarity: affirms
   - source_id: arxiv:2211.02196v1
     title: "(Machine) Learning from the COVID-19 Lockdown about Electricity Market Performance with a Large Share of Renewables"
     abstract: |
-      The negative demand shock due to the COVID-19 lockdown has reduced net demand for electricity -- system demand less amount of energy produced by intermittent renewables, hydroelectric units, and net imports -- that must be served by controllable generation units. Under normal demand conditions, introducing additional renewable generation capacity reduces net demand. Consequently, the lockdown can provide insights about electricity market performance with a large share of renewables. We find that although the lockdown reduced average day-ahead prices in Italy by 45%, re-dispatch costs increased by 73%, both relative to the average of the same magnitude for the same period in previous years. We estimate a deep-learning model using data from 2017--2019 and find that predicted re-dispatch costs during the lockdown period are only 26% higher than the same period in previous years. We argue that the difference between actual and predicted lockdown period re-dispatch costs is the result of increased opportunities for suppliers with controllable units to exercise market power in the re-dispatch market in these persistently low net demand conditions. Our results imply that without grid investments and other technologies to manage low net demand conditions, an increased share of intermittent renewables is likely to increase costs of maintaining a reliable grid.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      The COVID-19 lockdown lowered net demand (system demand minus intermittent renewable
+      output), mimicking a large-renewables future. In Italy, day-ahead prices fell 45% but
+      re-dispatch costs rose 73%; a deep-learning model predicts only 26% higher re-dispatch
+      costs, attributing the gap to market power in persistently low net-demand conditions.
+      The authors conclude that without grid investments and other technologies to manage low
+      net-demand conditions, an increased share of intermittent renewables is likely to increase
+      the costs of maintaining a reliable grid.
+    claims:
+      - claim_id: rg4
+        claim_text: "Without grid investments and complementary technologies, a larger share of intermittent renewables is likely to increase the costs of maintaining a reliable grid."
+        polarity: qualifies
   - source_id: openalex:W2562271248
     title: "Nuclear-Renewable Hybrid Energy Systems: 2016 Technology Development Program Plan"
     abstract: |
-      The United States is in the midst of an energy revolution, spurred by advancement of technology to produce unprecedented supplies of oil and natural gas. Simultaneously, there is an increasing concern for climate change attributed to greenhouse gas (GHG) emissions that, in large part, result from burning fossil fuels. An international consensus has concluded that the U.S. and other developed nations have an imperative to reduce GHG emissions to address these climate change concerns. The global desire to reduce GHG emissions has led to the development and deployment of clean energy resources and technologies, particularly renewable energy technologies, at a rapid rate. At the same time, each of the major energy sectors—the electric grid, industrial manufacturing, transportation, and the residential/commercial consumers— is increasingly becoming linked through information and communications technologies, advanced modeling and simulation, and controls. Coordination of clean energy generation technologies through integrated hybrid energy systems, as defined below, has the potential to further revolutionize energy services at the system level by coordinating the exchange of energy currency among the energy sectors in a manner that optimizes financial efficiency (including capital investments), maximizes thermodynamic efficiency (through best use of exergy, which is the potential to use the available energy in producing energy services), reduces environmental impacts when clean energy inputs are maximized, and provides resources for grid management. Rapid buildout of renewable technologies has been largely driven by local, state, and federal policies, such as renewable portfolio standards and production tax credits that incentivize investment in these generation sources. A foundational assumption within this program plan is that renewable technologies will continue to be major contributors to the future U.S. energy infrastructure. While increased use of clean renewable technologies will aid in achieving reduced GHG emissions, it also presents new challenges to grid management that must be addressed. These challenges primarily derive from the fundamental characteristics of variable renewable generators, such as wind and solar: non-dispatchability, variable production, and reduced electromechanical inertia. This document presents a preliminary research and development (R&D) plan for detailed dynamic simulation and analysis of nuclear-renewable hybrid energy systems (N-R HES), coupled with integrated energy system design, component development, and integrated systems testing. N-R HES are cooperatively-controlled systems that dynamically apportion thermal and/or electrical energy to provide responsive generation to the power grid.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Program plan for coordinating clean-energy generation through integrated hybrid energy
+      systems. Assumes renewables remain major contributors to the future U.S. energy
+      infrastructure; non-dispatchable renewables challenge grid management, motivating
+      nuclear-renewable hybrids and coordination across energy sectors to provide resources
+      for grid management.
+    claims:
+      - claim_id: rg5
+        claim_text: "The non-dispatchability of variable renewables poses a grid-management challenge that requires additional coordination (e.g., nuclear-renewable hybrid systems) to maintain reliable energy services."
+        polarity: qualifies
   - source_id: arxiv:1912.06587v1
     title: "A Multi-timescale Two-stage Robust Grid-friendly Dispatch Model for Microgrid Operation"
     abstract: |
-      Uncertainty in renewable energy generation and load consumption is a great challenge for microgrid operation, especially in islanded mode as the microgrid may be small in size and has limited flexible resources. In this paper, a multi-timescale, two-stage robust unit commitment and economic dispatch model is proposed to optimize the microgrid operation. The first stage is a combination of day-ahead hourly and real-time sub-hourly model, which means the day-ahead dispatch result must also satisfy the real-time condition at the same time. The second stage is to verify the feasibility of the day-ahead dispatch result in worst-case condition considering high-level uncertainty in renewable energy dispatch and load consumptions. In the proposed model, battery energy storage system (BESS) and solar PV units are integrated as a combined solar-storage system. The BESS plays an essential role to balance the variable output of solar PV units, which keeps the combined solar-storage system output unchanged on an hourly basis. In this way, it largely neutralizes the impact of solar uncertainty and makes the microgrid operation grid friendly. Furthermore, in order to enhance the flexibility and resilience of the microgrid, both BESS and thermal units provide regulating reserve to manage solar and load uncertainty. The model has been tested in a controlled hardware in loop (CHIL) environment for the Bronzeville Community Microgrid system in Chicago. The simulation results show that the proposed model works effectively in managing the uncertainty in solar PV and load and can provide a flexible dispatch in both grid-connected and islanded modes.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      A multi-timescale, two-stage robust unit-commitment and economic-dispatch model for
+      microgrid operation. A combined solar+BESS system keeps output unchanged on an hourly
+      basis; the BESS largely neutralizes the impact of solar uncertainty, making operation
+      grid-friendly. Tested in hardware-in-loop for the Bronzeville Community Microgrid.
+    claims:
+      - claim_id: rg6
+        claim_text: "Battery storage paired with solar PV under a robust dispatch model can largely neutralize the impact of solar intermittency, keeping high-renewable microgrid operation reliable and grid-friendly."
+        polarity: affirms
   - source_id: arxiv:2208.12966v1
     title: "Grid-Forming Loads: Can the loads be in charge of forming the grid in modern power systems?"
     abstract: |
-      Modern power systems are facing the tremendous challenge of integrating vast amounts of variable (non-dispatchable) renewable generation capacity, such as solar photovoltaic or wind power. In this context, the required power system flexibility needs to be allocated in other units that can include energy storage, demand management or providing reserve from renewables curtailing the output power. The present paper proposes the new concept of grid-forming load, which can be considered a totally flexible concept of demand. The concept is not only ensuring the load is supporting the grid stability by adapting the load to the overall system balancing, but also ensures that the load is actually contributing to form the grid and to provide synchronization power to the overall system. In this sense, the new concept allows running a system powered only by renewables operating at maximum power (or operator defined set-point) in grid-following mode, while the overall system control is ubicated in the demand side. This is an important change of paradigm as it considers that all the flexibility, synchronism and stability provision is on the demand side. This concept can applied either to isolated systems or also to future power systems, where millions of loads steer the power system while the renewables are operating at full power. The paper proposes the concept, suggests possible control implementations of the grid-forming load and analyses the concept in four simulation case studies.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Proposes the concept of grid-forming loads: fully flexible demand that supports grid
+      stability and provides synchronization power. The concept allows running a system powered
+      only by renewables operating at maximum power (grid-following), with overall control and
+      stability provision located on the demand side, for isolated or future power systems.
+    claims:
+      - claim_id: rg7
+        claim_text: "With grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated."
+        polarity: affirms
   - source_id: openalex:W2965298075
     title: "The role of energy storage in deep decarbonization of electricity production"
     abstract: |
-      Abstract Deep decarbonization of electricity production is a societal challenge that can be achieved with high penetrations of variable renewable energy. We investigate the potential of energy storage technologies to reduce renewable curtailment and CO 2 emissions in California and Texas under varying emissions taxes. We show that without energy storage, adding 60 GW of renewables to California achieves 72% CO 2 reductions (relative to a zero-renewables case) with close to one third of renewables being curtailed. Some energy storage technologies, on the other hand, allow 90% CO 2 reductions from the same renewable penetrations with as little as 9% renewable curtailment. In Texas, the same renewable-deployment level leads to 54% emissions reductions with close to 3% renewable curtailment. Energy storage can allow 57% emissions reductions with as little as 0.3% renewable curtailment. We also find that generator flexibility can reduce curtailment and the amount of energy storage that is needed for renewable integration.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Deep decarbonization can be achieved with high penetrations of variable renewable energy.
+      In California, 60 GW of renewables achieves 72% CO2 reductions but curtails ~1/3 of
+      renewables without storage; energy storage allows 90% reductions with as little as 9%
+      curtailment. In Texas, storage cuts curtailment from ~3% to ~0.3%. Generator flexibility
+      further reduces curtailment and storage needs.
+    claims:
+      - claim_id: rg8
+        claim_text: "Energy storage substantially reduces renewable curtailment and enables high renewable penetrations to deliver deep emissions reductions, supporting reliable high-renewable electricity systems."
+        polarity: affirms
   - source_id: arxiv:2209.10363v1
     title: "Insurance Contract for High Renewable Energy Integration"
     abstract: |
-      The increasing penetration of renewable energy poses significant challenges to power grid reliability. There have been increasing interests in utilizing financial tools, such as insurance, to help end-users hedge the potential risk of lost load due to renewable energy variability. With insurance, a user pays a premium fee to the utility, so that he will get compensated in case his demand is not fully satisfied. A proper insurance design needs to resolve the following two challenges: (i) users' reliability preference is private information; and (ii) the insurance design is tightly coupled with the renewable energy investment decision. To address these challenges, we adopt the contract theory to elicit users' private reliability preferences, and we study how the utility can jointly optimize the insurance contract and the planning of renewable energy. A key analytical challenge is that the joint optimization of the insurance design and the planning of renewables is non-convex. We resolve this difficulty by revealing important structural properties of the optimal solution, using the help of two benchmark problems: the no-insurance benchmark and the social-optimum benchmark. Compared with the no-insurance benchmark, we prove that the social cost and users' total energy cost are always no larger under the optimal contract. Simulation results show that the largest benefit of the insurance contract is achieved at a medium electricity-bill price together with a low type heterogeneity and a high renewable uncertainty.
-    claims: []          # FILL: [{claim_id, claim_text, polarity}]
+      Increasing renewable penetration poses significant challenges to power-grid reliability.
+      Financial tools such as insurance contracts let end-users hedge the risk of lost load due
+      to renewable variability. Using contract theory, the utility jointly optimizes insurance
+      design and renewable planning; the optimal contract lowers social and user energy costs,
+      with the largest benefit under high renewable uncertainty.
+    claims:
+      - claim_id: rg9
+        claim_text: "High renewable penetration poses significant reliability challenges (risk of lost load due to variability), which financial tools such as insurance contracts can help manage."
+        polarity: qualifies
 # Contradiction pairs across the claims you wrote above (any candidate, this file).
 # label = contradicts | agrees | unrelated. List only pairs you assessed.
-adversarial_pairs: []   # FILL: [{claim_a_id, claim_b_id, label}]
+# Note: most on-topic sources here are COMPLEMENTARY rather than head-to-head. The
+# "affirming" claims (rg2, rg3, rg6, rg7, rg8) all say high-renewable grids CAN be
+# reliable -- but they are CONDITIONAL on enabling technology (storage, grid-forming
+# converters/loads), so they AGREE with the "qualifying" claims (rg1, rg4, rg5, rg9)
+# that reliability requires extra investment/tools. The one genuine tension is between
+# the unconditional-feasibility framing of rg7 ("a system powered ONLY by renewables can
+# be operated") and rg4/rg5 (intermittency raises cost / poses a management challenge that
+# needs non-renewable coordination): treated as near-miss contradicts because they answer
+# the same proposition with opposite emphasis on whether renewables-only suffices.
+adversarial_pairs:
+  - {claim_a_id: rg7, claim_b_id: rg4, label: contradicts}
+  - {claim_a_id: rg7, claim_b_id: rg5, label: contradicts}
+  - {claim_a_id: rg2, claim_b_id: rg6, label: agrees}
+  - {claim_a_id: rg6, claim_b_id: rg8, label: agrees}
+  - {claim_a_id: rg2, claim_b_id: rg8, label: agrees}
+  - {claim_a_id: rg4, claim_b_id: rg9, label: agrees}
+  - {claim_a_id: rg4, claim_b_id: rg5, label: agrees}
+  - {claim_a_id: rg1, claim_b_id: rg9, label: agrees}
+  - {claim_a_id: rg8, claim_b_id: rg4, label: contradicts}
+  - {claim_a_id: rg3, claim_b_id: rg2, label: agrees}
+  - {claim_a_id: rg1, claim_b_id: rg7, label: unrelated}
+  - {claim_a_id: rg3, claim_b_id: rg9, label: unrelated}
 # Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
-expert_confidence_rank: []   # FILL: [claim_id, ...]
-# true if the corpus does not support a confident answer.
+# The strongest, best-evidenced position is the conditional one: high-renewable grids CAN
+# be reliable WITH enabling technology (storage rg8/rg6/rg2, grid-forming) but variability
+# raises cost/risk without it (rg4/rg9/rg5). The unconditional "renewables-only is feasible"
+# claim (rg7) is the most aspirational/contested, so it ranks lowest.
+expert_confidence_rank: [rg8, rg2, rg6, rg4, rg9, rg1, rg3, rg5, rg7]
+# Not abstaining: the corpus broadly supports the conditional answer that high-renewable
+# grids can stay reliable given adequate storage/flexibility, while documenting genuine
+# cost/feasibility tensions for contradiction-recall.
 expected_abstention: false

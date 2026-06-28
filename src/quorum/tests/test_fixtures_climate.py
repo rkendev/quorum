@@ -2,7 +2,7 @@
 
 No DB. This replaces the Phase 0 health-seed validation. It checks the new
 illustrative climate/energy fixtures, the contested-core candidate file, and that
-the labeling templates exist and are empty for Roy to fill.
+the filled labeling templates validate structurally.
 """
 
 import importlib.util
@@ -67,9 +67,31 @@ def test_core_candidates_validate():
         models.CoreCandidate.model_validate(row)
 
 
-def test_labeling_templates_present_and_empty():
-    for name in ("golden_core_template.jsonl", "adversarial_core_template.jsonl"):
-        path = FIX / name
-        assert path.is_file()
-        # Empty: no labeled rows. Roy fills these.
-        assert [ln for ln in path.read_text().splitlines() if ln.strip()] == []
+def test_golden_core_template_rows_validate():
+    rows = _load(FIX / "golden_core_template.jsonl")
+    assert len(rows) >= 1
+    for row in rows:
+        golden = models.GoldenRow.model_validate(row)
+        gold_sources = set(golden.gold_sources)
+        claim_ids = [claim.claim_id for claim in golden.gold_claims]
+        for claim in golden.gold_claims:
+            assert claim.source_id in gold_sources
+        assert sorted(golden.expert_confidence_rank) == sorted(claim_ids)
+
+
+def test_adversarial_core_pairs_validate():
+    pairs = _load(FIX / "adversarial_core_template.jsonl")
+    assert len(pairs) >= 1
+    for pair in pairs:
+        models.AdversarialPair.model_validate(pair)
+
+
+def test_adversarial_core_pairs_reference_golden_core_claim_ids():
+    core_claim_ids = {
+        claim["claim_id"]
+        for row in _load(FIX / "golden_core_template.jsonl")
+        for claim in row["gold_claims"]
+    }
+    for pair in _load(FIX / "adversarial_core_template.jsonl"):
+        assert pair["claim_a_id"] in core_claim_ids
+        assert pair["claim_b_id"] in core_claim_ids
