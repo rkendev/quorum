@@ -1,0 +1,182 @@
+{
+  "config": {
+    "lambda": 0.5,
+    "k_out": 20,
+    "n_dense": 50,
+    "n_sparse": 50,
+    "rrf_k": 60,
+    "recall_k": [
+      5,
+      10,
+      20
+    ],
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "embedding_model_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+  },
+  "questions": [
+    {
+      "question": "Does a carbon tax measurably reduce emissions?",
+      "gold_sources": [
+        "openalex:W2820610938"
+      ],
+      "ranked_source_ids": [
+        "openalex:W2820610938",
+        "openalex:W2995273538",
+        "openalex:W3018672629",
+        "openalex:W2569889446",
+        "openalex:W2794261166",
+        "openalex:W3094452076",
+        "openalex:W2973828598",
+        "openalex:W2810502102",
+        "openalex:W2491715504",
+        "openalex:W3174507205",
+        "openalex:W3014509841",
+        "openalex:W3023444611",
+        "openalex:W3108093828",
+        "openalex:W3118130398",
+        "openalex:W2604687634",
+        "openalex:W2806991010",
+        "openalex:W3089879809",
+        "openalex:W2784534627",
+        "openalex:W3034378066",
+        "openalex:W3135966012"
+      ]
+    },
+    {
+      "question": "Is carbon capture and storage cost-effective at scale?",
+      "gold_sources": [
+        "openalex:W2995273538",
+        "openalex:W2509211279",
+        "openalex:W3003344051",
+        "openalex:W2991523294",
+        "openalex:W3111351785",
+        "arxiv:2308.08953v1",
+        "openalex:W1807119897",
+        "arxiv:1911.12331v1"
+      ],
+      "ranked_source_ids": [
+        "openalex:W3003344051",
+        "openalex:W4206359409",
+        "arxiv:2103.03442v1",
+        "openalex:W2995273538",
+        "openalex:W3209224011",
+        "openalex:W2915065935",
+        "openalex:W2964314984",
+        "openalex:W4200313510",
+        "openalex:W1807119897",
+        "openalex:W2797035059",
+        "openalex:W2945171089",
+        "openalex:W3108603965",
+        "openalex:W2549401932",
+        "openalex:W3204304457",
+        "openalex:W2591888420",
+        "openalex:W3210620395",
+        "openalex:W2991523294",
+        "openalex:W3014509841",
+        "openalex:W2810502102"
+      ]
+    },
+    {
+      "question": "Do electric vehicles cut lifecycle emissions versus combustion?",
+      "gold_sources": [
+        "openalex:W2789310212",
+        "openalex:W2783169952",
+        "openalex:W1136021865",
+        "openalex:W2943212632",
+        "arxiv:2105.03562v1"
+      ],
+      "ranked_source_ids": [
+        "openalex:W1136021865",
+        "openalex:W2346055596",
+        "openalex:W2789310212",
+        "openalex:W2902517274",
+        "openalex:W3155641609",
+        "openalex:W3184425311",
+        "openalex:W2901970427",
+        "openalex:W2783169952",
+        "openalex:W2944699766",
+        "openalex:W3034945386",
+        "openalex:W2973310688",
+        "openalex:W3001071987",
+        "openalex:W2905110319",
+        "openalex:W3117124696",
+        "openalex:W3128808352",
+        "openalex:W2768482980",
+        "openalex:W2964403006",
+        "openalex:W3199907927",
+        "openalex:W2259684855",
+        "openalex:W2891238692"
+      ]
+    },
+    {
+      "question": "Is nuclear power necessary for deep decarbonization?",
+      "gold_sources": [
+        "openalex:W2414188854",
+        "openalex:W3182143447",
+        "openalex:W3204304457",
+        "openalex:W2302507476",
+        "openalex:W2808879560",
+        "openalex:W2580632453",
+        "arxiv:2302.14515v3"
+      ],
+      "ranked_source_ids": [
+        "openalex:W2811485919",
+        "openalex:W2580632453",
+        "openalex:W3204304457",
+        "openalex:W2302507476",
+        "arxiv:2302.14515v3",
+        "arxiv:2412.15083v2",
+        "openalex:W2965298075",
+        "openalex:W3168518811",
+        "openalex:W3115851651",
+        "arxiv:2212.13655v2",
+        "openalex:W2414188854",
+        "arxiv:2501.17072v1",
+        "arxiv:2308.08953v1",
+        "arxiv:2009.09325v2",
+        "openalex:W1978931113",
+        "openalex:W3015023418",
+        "openalex:W320003081",
+        "openalex:W3139228263",
+        "arxiv:2507.06736v1",
+        "openalex:W2562271248"
+      ]
+    },
+    {
+      "question": "Can high-renewable grids stay reliable despite intermittency?",
+      "gold_sources": [
+        "openalex:W2962358788",
+        "arxiv:2110.05392v1",
+        "openalex:W3088493749",
+        "arxiv:2211.02196v1",
+        "openalex:W2562271248",
+        "arxiv:1912.06587v1",
+        "arxiv:2208.12966v1",
+        "openalex:W2965298075",
+        "arxiv:2209.10363v1"
+      ],
+      "ranked_source_ids": [
+        "arxiv:2503.23604v4",
+        "arxiv:2408.05254v1",
+        "openalex:W3003290234",
+        "arxiv:1705.06130v1",
+        "arxiv:1512.00597v2",
+        "arxiv:1505.01638v3",
+        "arxiv:1104.0183v2",
+        "arxiv:1407.7889v1",
+        "openalex:W2179683481",
+        "arxiv:2004.02951v1",
+        "arxiv:2101.02319v1",
+        "openalex:W2889001642",
+        "arxiv:2207.02151v1",
+        "openalex:W2979438566",
+        "openalex:W3033581805",
+        "arxiv:2112.06667v2",
+        "arxiv:2107.13380v2",
+        "openalex:W2443374460",
+        "arxiv:2510.08357v1",
+        "arxiv:2507.14450v1"
+      ]
+    }
+  ]
+}

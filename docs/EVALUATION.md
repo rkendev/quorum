@@ -40,6 +40,33 @@ Phase 1/3. Phase 1 emits ~50 contested-core candidates
 labeling templates (golden_core_template.jsonl, adversarial_core_template.jsonl).
 Hand-labeling the core with Roy is the Phase 1 completion item before Phase 2.
 
+## Context recall (Phase 2)
+The retriever is hybrid: dense (pgvector cosine, top 50) and sparse (Postgres
+full-text, top 50) merged by Reciprocal Rank Fusion (k = 60, equal weight), then
+diversified with MMR over the fused pool (chunk-embedding cosine for the
+diversity term). The query is embedded with the pinned BAAI/bge-base-en-v1.5
+revision used at ingest, so retrieval shares the corpus vector space.
+
+Context-recall@k is defined over source-set coverage, not chunk identity. For
+each gold question the top-20 results are deduped to source_id in result order; a
+gold source is recalled at k if it appears among the first k deduped source_ids.
+Per question, recall@k = (gold sources in the first k) / (total gold sources).
+recall@10 is the primary number; @5 and @20 are logged. The run stores the ranked
+source_ids and the run config to data/retrieval_eval_results.json, and a separate
+scorer recomputes recall from that artifact with no model call, so the metric
+reproduces. `make eval-retrieval` runs it; `make sweep-mmr` sweeps lambda in
+{0.0, 0.3, 0.5, 0.7, 1.0} and writes data/mmr_sweep.json.
+
+The 5-question gold set is thin by design; expanding the eval query set is a v1.1
+deferral. Report the actual numbers, including an honestly low one, rather than
+tuning to inflate a thin set.
+
+MMR lambda: the sweep records a proposed default, not a locked threshold
+(thresholds are locked at Phase 4). On the current corpus recall@10 is flat for
+lambda >= 0.3 and only collapses at lambda = 0.0 (pure diversity), so the proposed
+default stays at the incumbent 0.5 rather than moving on noise within a 5-query
+set.
+
 KB basis: Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
 Aggregates; RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
 and Monitoring; Beyond-LLM Optimization Stack: Autonomy Levels, Fuzzy Engineering,
