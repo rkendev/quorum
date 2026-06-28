@@ -1,4 +1,4 @@
-.PHONY: check lattice precommit migrate ingest load label-generate label-import
+.PHONY: check lattice precommit migrate ingest load label-generate label-import eval-retrieval sweep-mmr
 check:
 	uv run ruff check .
 	uv run pytest -q
@@ -16,3 +16,7 @@ label-generate:
 	uv run quorum-label --generate
 label-import:
 	uv run quorum-label --import
+eval-retrieval:
+	uv run quorum-eval-retrieval
+sweep-mmr:
+	uv run quorum-sweep-mmr
