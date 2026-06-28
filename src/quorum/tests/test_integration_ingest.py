@@ -104,6 +104,14 @@ def session():
     engine = make_engine()
     Session_ = make_sessionmaker(engine)
     with Session_() as s:
+        # Force exact (sequential) scan for this tiny mini-corpus. The HNSW index
+        # is shared across DB-gated test files; insert-then-delete churn leaves
+        # tombstones in the graph, and an approximate index scan can then return
+        # zero rows on so few live nodes. These tests validate ingest plumbing and
+        # that pgvector/FTS queries return rows, not approximate-index recall, so
+        # exact search keeps them order-independent across repeated runs.
+        s.execute(text("SET enable_indexscan = off"))
+        s.execute(text("SET enable_bitmapscan = off"))
         # Clean any prior run of this mini-corpus (cascade clears chunks/embeddings).
         s.execute(delete(Document).where(Document.snapshot_id == SNAPSHOT))
         s.commit()
