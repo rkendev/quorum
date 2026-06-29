@@ -13,6 +13,8 @@ jobs:
       - run: uv run ruff check .
       - run: uv run pytest -q
       - run: uv run pytest tests/ -q
+      - name: Regression gate (recomputes from committed artifacts; no key, no DB)
+        run: uv run quorum-eval gate
       - run: uv run pre-commit run --all-files
 
   integration:

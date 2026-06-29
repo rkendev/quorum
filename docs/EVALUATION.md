@@ -199,3 +199,74 @@ one-line change if Phase 4 decides differently.
 KB basis: RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
 and Monitoring; Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
 Aggregates.
+
+## Consolidated harness and regression gate (Phase 4)
+Phase 4 folds the per-phase scorers into one harness, src/quorum/eval/harness.py,
+that recomputes every available metric from the committed artifacts and holds
+them against a locked thresholds config. It calls no model and stands up no
+database: context-recall is recomputed from data/retrieval_eval_results.json with
+the Phase 2 scorer, and contradiction-recall plus confidence-rank are recomputed
+from data/reasoning_outputs.json and the gold with the Phase 3 scorer. Both
+scorers read stored model outputs, so the numbers reproduce. `make eval` prints
+the unified report; `make eval-gate` runs the gate and exits non-zero on failure.
+
+### Thresholds config and the baseline-minus-margin rule
+Thresholds live in eval/thresholds.yaml, one entry per metric with a `status` of
+`gated`, `report`, or `pending`, and a `floor` for gated metrics. Floors are set
+by baseline minus a fixed margin (0.05 absolute), rounded down to a round number:
+context-recall@10 baseline 0.509 minus 0.05 is 0.459, floored to 0.45. The config
+records each baseline and the margin rule in a comment so every floor is
+traceable. The baselines recomputed at Phase 4 entry are context-recall@10 mean
+0.509, confidence-rank Spearman 0.455 (Kendall 0.333, a report-only companion),
+and contradiction-recall 1.000.
+
+### Gated, report-only, pending
+Only context-recall is gated in v1. It is the stable, deterministic retrieval
+signal: a source-set coverage number over a fixed corpus that moves only when
+retrieval or the gold moves. confidence-rank and contradiction-recall are
+report-only: confidence-rank is a noisy mean over four questions, so a tight
+floor would false-fail a legitimate future confidence-formula change, and
+contradiction-recall sits at 1.000 over four already-caught positives, so it no
+longer discriminates between detector variants. Both flip to gated after the gold
+expansion (v1.1) stabilizes them. citation-coverage and abstention-correctness
+are reserved `pending` slots, gated at Phase 5 once generation exists; they are
+shown in the report as pending, not computed.
+
+### Per-artifact staleness guard
+The gate checks each artifact against its own provenance before trusting its
+numbers. data/reasoning_outputs.json must carry the pinned Claude model
+(`claude-sonnet-4-6`) and prompt version (`reason-v1`);
+data/retrieval_eval_results.json must carry the pinned embedding model and
+revision plus the corpus snapshot id, and that id must match
+data/snapshot_manifest.json (the Phase 2 evaluator stamps `corpus_snapshot_id`
+into its config, so a corpus re-ingest under the same embedding revision still
+trips the guard rather than leaving stale recall numbers undetected; the check
+stays conditional for any older artifact that predates the stamp). Any missing
+or mismatched artifact fails the gate.
+The pins are imported from the same constants the pipeline uses
+(src/quorum/llm/client.py and src/quorum/ingest/embeddings.py), so a future pin
+change makes the committed artifact detectably stale without a second hand-edited
+copy of the version string.
+
+### Canary
+The four confident contradicts of the Phase 4a re-curated gold (ccs cc8/cc9,
+cc4/cc9, cc7/cc9; nuclear nd6/nd8) must stay flagged `contradicts` in the stored
+verdicts, and context-recall must stay at or above its floor. The canary is a
+guard against a future verdict regeneration silently dropping a real
+disagreement; on today's committed artifact it is trivially green.
+
+### Forward-looking by design
+The gate is regression protection, not a quality certificate. It is
+green-by-construction on Phase 4's frozen artifacts and bites only when the
+scorer code, the confidence formula, the gold, or the artifacts change. It does
+not validate current quality; the printed numbers are recomputed, not asserted.
+It grows full teeth at Phase 5, when generation adds citation-coverage and
+abstention-correctness and when the gold expansion flips confidence-rank and
+contradiction-recall to gated. The confidence formula and the detector prompt are
+unchanged this phase; gold expansion is the v1.1 trigger to gate the two
+report-only metrics.
+
+### CI
+`make eval-gate` runs in the existing no-key, no-database job alongside the unit
+and lattice tests. It recomputes from the committed artifacts, so CI never calls
+the model or stands up Postgres. The build and integration jobs are unchanged.
