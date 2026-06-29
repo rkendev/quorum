@@ -96,12 +96,12 @@ candidates:
 # problem) AGREES with nd9 (low cost-efficient share) and is a near-miss vs nd6.
 adversarial_pairs:
   - {claim_a_id: nd6, claim_b_id: nd8, label: contradicts}
-  - {claim_a_id: nd6, claim_b_id: nd3, label: contradicts}
-  - {claim_a_id: nd6, claim_b_id: nd5, label: contradicts}
-  - {claim_a_id: nd6, claim_b_id: nd9, label: contradicts}
-  - {claim_a_id: nd2, claim_b_id: nd3, label: contradicts}
-  - {claim_a_id: nd2, claim_b_id: nd8, label: contradicts}
-  - {claim_a_id: nd1, claim_b_id: nd6, label: contradicts}
+  - {claim_a_id: nd6, claim_b_id: nd3, label: unrelated}    # Phase-4 relabel: "important option" (China) vs "not cost-optimal / no new-build" (UK model). Useful != necessary, different jurisdiction -> not confident same-proposition conflict.
+  - {claim_a_id: nd6, claim_b_id: nd5, label: unrelated}    # Phase-4 relabel: same useful-vs-necessary shape; China priority vs Japan feasibility. Not a same-conditions contradiction.
+  - {claim_a_id: nd6, claim_b_id: nd9, label: agrees}       # Phase-4 relabel: nd9's ~10% cost-efficient nuclear share GRANTS nuclear a bounded role -> compatible with nd6 "important option", not opposed.
+  - {claim_a_id: nd2, claim_b_id: nd3, label: unrelated}    # Phase-4 relabel: Nigeria key-role vs UK cost-optimum -> the RUBRIC's Sweden-vs-BC scope case, different contexts.
+  - {claim_a_id: nd2, claim_b_id: nd8, label: unrelated}    # Phase-4 relabel: Nigeria-scoped affirmation vs general sustainability verdict; not confident it is a same-conditions conflict.
+  - {claim_a_id: nd1, claim_b_id: nd6, label: unrelated}    # Phase-4 relabel: nd1 simply does not single out nuclear (absence of endorsement) -> silence != denial of nd6.
   - {claim_a_id: nd3, claim_b_id: nd5, label: agrees}
   - {claim_a_id: nd5, claim_b_id: nd8, label: agrees}
   - {claim_a_id: nd1, claim_b_id: nd3, label: agrees}

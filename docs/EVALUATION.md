@@ -112,6 +112,39 @@ the retrieval ceiling shows.
   versus `gold_claims` is reported as counts per question. Qualitative, not a
   gate.
 
+### Gold re-curation (Phase 4a)
+The first contradiction-recall number, 0.552 (ccs 0.750, nuclear 0.571,
+renewable 0.333, mean over the three questions with positives), was measured
+against an over-labeled gold. A blind rubric review of all 14 gold `contradicts`
+pairs, decided independent of the detector's verdict, found 10 of them to be
+over-calls: scope-different, jurisdiction-different, or useful-versus-necessary
+mismatches labeled as head-to-head contradictions. The review was symmetric
+across the detector's behavior: of the 8 pairs the detector had flagged, 4 were
+also downgraded, and all 6 it had missed were over-calls. Downgrading on both
+sides of the detector's verdict is what keeps the correction rubric-driven and
+not score-driven. Full reasoning is in gold_set_issues_3.txt (Cowork).
+
+The 10 over-calls were relabeled (8 to `unrelated`, 2 to `agrees`); claims and
+per-question confidence ranks were untouched. The corrected contested core has
+4 confident `contradicts` pairs (ccs cc8/cc9, cc4/cc9, cc7/cc9; nuclear
+nd6/nd8), all of which the detector already flags. Re-scoring the unchanged
+detector verdicts in data/reasoning_outputs.json against the corrected gold
+gives contradiction-recall 1.000 (ccs 3/3, nuclear 1/1; renewable now has zero
+gold positives and drops out of the mean). This is a gold fix, not a model or
+prompt change: the same stored verdicts move the number purely because the gold
+was wrong before.
+
+The 1.000 is not a headline win. On only 4 positives, all of them already
+caught, contradiction-recall has stopped discriminating between detector
+variants; it cannot distinguish a good detector from a lucky one at this scale.
+The real result of this task is that a gold-labeling defect was surfaced and
+fixed. For contradiction-recall to mean anything again, the contested core has
+to grow toward more confident, genuinely head-to-head contradiction pairs; that
+expansion is the priority Phase 4 item gating this metric. Confidence-rank
+agreement is unchanged by the relabel (spearman mean 0.455, kendall mean 0.333):
+confidence reads the detector's pairwise verdicts, not the gold labels, so
+relabeling adversarial pairs does not touch it.
+
 ### Confidence formula (proposed default)
 Confidence is pure code; the model does no arithmetic. For each claim, over the
 detector's verdicts against claims from other sources only:

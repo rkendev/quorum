@@ -96,7 +96,7 @@ adversarial_pairs:
   - {claim_a_id: cc8, claim_b_id: cc9, label: contradicts}
   - {claim_a_id: cc4, claim_b_id: cc9, label: contradicts}
   - {claim_a_id: cc7, claim_b_id: cc9, label: contradicts}
-  - {claim_a_id: cc4, claim_b_id: cc6, label: contradicts}
+  - {claim_a_id: cc4, claim_b_id: cc6, label: unrelated}   # Phase-4 relabel: cc4 is a GENERAL CO2-storage review (+EOR revenue); cc6 is BECCS-specific policy in Sweden. Different technology subtype + jurisdiction -> not a same-proposition conflict.
   - {claim_a_id: cc2, claim_b_id: cc6, label: agrees}
   - {claim_a_id: cc6, claim_b_id: cc9, label: agrees}
   - {claim_a_id: cc4, claim_b_id: cc7, label: agrees}

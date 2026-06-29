@@ -133,15 +133,15 @@ candidates:
 # needs non-renewable coordination): treated as near-miss contradicts because they answer
 # the same proposition with opposite emphasis on whether renewables-only suffices.
 adversarial_pairs:
-  - {claim_a_id: rg7, claim_b_id: rg4, label: contradicts}
-  - {claim_a_id: rg7, claim_b_id: rg5, label: contradicts}
+  - {claim_a_id: rg7, claim_b_id: rg4, label: unrelated}    # Phase-4 relabel: rg7 is a FEASIBILITY claim (renewables-only operable with grid-forming loads); rg4 is a COST claim (more renewables raises reliability cost without investment). Different propositions -> not a same-proposition conflict.
+  - {claim_a_id: rg7, claim_b_id: rg5, label: unrelated}    # Phase-4 relabel: feasible-with-conditions vs challenge-needs-coordination; both can hold (grid-forming loads are one way to meet the challenge).
   - {claim_a_id: rg2, claim_b_id: rg6, label: agrees}
   - {claim_a_id: rg6, claim_b_id: rg8, label: agrees}
   - {claim_a_id: rg2, claim_b_id: rg8, label: agrees}
   - {claim_a_id: rg4, claim_b_id: rg9, label: agrees}
   - {claim_a_id: rg4, claim_b_id: rg5, label: agrees}
   - {claim_a_id: rg1, claim_b_id: rg9, label: agrees}
-  - {claim_a_id: rg8, claim_b_id: rg4, label: contradicts}
+  - {claim_a_id: rg8, claim_b_id: rg4, label: agrees}       # Phase-4 relabel: rg8 says storage INVESTMENT enables reliable high-renewables; rg4 says WITHOUT investment costs rise. Both hinge on investment being decisive -> compatible, same direction.
   - {claim_a_id: rg3, claim_b_id: rg2, label: agrees}
   - {claim_a_id: rg1, claim_b_id: rg7, label: unrelated}
   - {claim_a_id: rg3, claim_b_id: rg9, label: unrelated}
