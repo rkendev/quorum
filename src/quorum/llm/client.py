@@ -55,6 +55,14 @@ RATES: dict[str, dict[str, float]] = {
 SPEND_CAP_ENV = "QUORUM_SPEND_CAP_USD"
 API_KEY_ENV = "ANTHROPIC_API_KEY"
 
+# Sonnet 4.6 (the build pin) takes temperature=0 for determinism. The Opus 4.7+
+# and Fable families removed the sampling parameters and 400 if `temperature` is
+# sent, so it is omitted for them. This keeps the documented one-line pin flip
+# (Sonnet -> Opus) actually runnable.
+NO_TEMPERATURE_MODELS = frozenset(
+    {"claude-opus-4-8", "claude-opus-4-7", "claude-fable-5", "claude-mythos-5"}
+)
+
 # Transient API failures (overload, 5xx, connection drops) are retried with
 # backoff so a single hiccup partway through ~150 sequential calls does not lose
 # the whole run. The spend guard runs once before the attempts, so retries never
@@ -185,15 +193,17 @@ class LLMClient:
             return dict(stored)
 
         self._check_cap()
-        response = self._client.messages.create(
+        kwargs: dict[str, Any] = dict(
             model=self.model,
             max_tokens=self.max_tokens,
-            temperature=self.temperature,
             system=system,
             tools=[tool],
             tool_choice={"type": "tool", "name": tool_name},
             messages=[{"role": "user", "content": user}],
         )
+        if self.model not in NO_TEMPERATURE_MODELS:
+            kwargs["temperature"] = self.temperature
+        response = self._client.messages.create(**kwargs)
         parsed = parse_tool_use(response.content, tool_name)
         usage = response.usage
         cost = call_cost_usd(usage.input_tokens, usage.output_tokens, self.model)
