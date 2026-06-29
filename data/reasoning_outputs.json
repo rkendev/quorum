@@ -1,0 +1,3759 @@
+{
+  "detections": [
+    {
+      "cache_key": "detect:reason-v1:carbon_tax_effectiveness:ct1|carbon_tax_effectiveness:ct2:3ad79188",
+      "claim_a_id": "carbon_tax_effectiveness:ct1",
+      "claim_b_id": "carbon_tax_effectiveness:ct2",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial"
+      ],
+      "source_a_id": "openalex:W2820610938",
+      "source_b_id": "openalex:W2820610938",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:carbon_tax_effectiveness:ct1|carbon_tax_effectiveness:ct3:59f7d67d",
+      "claim_a_id": "carbon_tax_effectiveness:ct1",
+      "claim_b_id": "carbon_tax_effectiveness:ct3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial"
+      ],
+      "source_a_id": "openalex:W2820610938",
+      "source_b_id": "openalex:W2820610938",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:carbon_tax_effectiveness:ct2|carbon_tax_effectiveness:ct3:332a7148",
+      "claim_a_id": "carbon_tax_effectiveness:ct2",
+      "claim_b_id": "carbon_tax_effectiveness:ct3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial"
+      ],
+      "source_a_id": "openalex:W2820610938",
+      "source_b_id": "openalex:W2820610938",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc2:d3f392ac",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc2",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W2509211279",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc3:5dabfa65",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc3",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W2509211279",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc4:276d7cf4",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc4",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W3003344051",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc5:40d81844",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W2991523294",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc6:cb0fbadc",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W3111351785",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc7:627785ff",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc8:86c01699",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc1|ccs_cost_effectiveness:cc9:35328f16",
+      "claim_a_id": "ccs_cost_effectiveness:cc1",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2995273538",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc4:03d9aa90",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W3003344051",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc5:68c86760",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W2991523294",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc6:fe7f38bc",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc6",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W3111351785",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc7:633ba8b8",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc8:0f53cc96",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc2|ccs_cost_effectiveness:cc9:8480e6f8",
+      "claim_a_id": "ccs_cost_effectiveness:cc2",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc4:c4f8104f",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W3003344051",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc5:98bb1be4",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W2991523294",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc6:8ad8b535",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W3111351785",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc7:da01f2d6",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc8:7186b6aa",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc3|ccs_cost_effectiveness:cc9:deb001d8",
+      "claim_a_id": "ccs_cost_effectiveness:cc3",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2509211279",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc4|ccs_cost_effectiveness:cc5:b838700e",
+      "claim_a_id": "ccs_cost_effectiveness:cc4",
+      "claim_b_id": "ccs_cost_effectiveness:cc5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3003344051",
+      "source_b_id": "openalex:W2991523294",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc4|ccs_cost_effectiveness:cc6:bfc8007a",
+      "claim_a_id": "ccs_cost_effectiveness:cc4",
+      "claim_b_id": "ccs_cost_effectiveness:cc6",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3003344051",
+      "source_b_id": "openalex:W3111351785",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc4|ccs_cost_effectiveness:cc7:aadd3289",
+      "claim_a_id": "ccs_cost_effectiveness:cc4",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3003344051",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc4|ccs_cost_effectiveness:cc8:c41878ef",
+      "claim_a_id": "ccs_cost_effectiveness:cc4",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3003344051",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc4|ccs_cost_effectiveness:cc9:8db9d532",
+      "claim_a_id": "ccs_cost_effectiveness:cc4",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3003344051",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc5|ccs_cost_effectiveness:cc6:e4f4091e",
+      "claim_a_id": "ccs_cost_effectiveness:cc5",
+      "claim_b_id": "ccs_cost_effectiveness:cc6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2991523294",
+      "source_b_id": "openalex:W3111351785",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc5|ccs_cost_effectiveness:cc7:058597d9",
+      "claim_a_id": "ccs_cost_effectiveness:cc5",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2991523294",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc5|ccs_cost_effectiveness:cc8:07401096",
+      "claim_a_id": "ccs_cost_effectiveness:cc5",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2991523294",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc5|ccs_cost_effectiveness:cc9:c033af88",
+      "claim_a_id": "ccs_cost_effectiveness:cc5",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2991523294",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc6|ccs_cost_effectiveness:cc7:6f127fb8",
+      "claim_a_id": "ccs_cost_effectiveness:cc6",
+      "claim_b_id": "ccs_cost_effectiveness:cc7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3111351785",
+      "source_b_id": "arxiv:2308.08953v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc6|ccs_cost_effectiveness:cc8:456898d9",
+      "claim_a_id": "ccs_cost_effectiveness:cc6",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3111351785",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc6|ccs_cost_effectiveness:cc9:e0cba3c0",
+      "claim_a_id": "ccs_cost_effectiveness:cc6",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3111351785",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc7|ccs_cost_effectiveness:cc8:c4e7a6b2",
+      "claim_a_id": "ccs_cost_effectiveness:cc7",
+      "claim_b_id": "ccs_cost_effectiveness:cc8",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2308.08953v1",
+      "source_b_id": "openalex:W1807119897",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc7|ccs_cost_effectiveness:cc9:bba17008",
+      "claim_a_id": "ccs_cost_effectiveness:cc7",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2308.08953v1",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ccs_cost_effectiveness:cc8|ccs_cost_effectiveness:cc9:cbf9c16a",
+      "claim_a_id": "ccs_cost_effectiveness:cc8",
+      "claim_b_id": "ccs_cost_effectiveness:cc9",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W1807119897",
+      "source_b_id": "arxiv:1911.12331v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev1|ev_lifecycle_emissions:ev2:14495691",
+      "claim_a_id": "ev_lifecycle_emissions:ev1",
+      "claim_b_id": "ev_lifecycle_emissions:ev2",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2789310212",
+      "source_b_id": "openalex:W2783169952",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev1|ev_lifecycle_emissions:ev3:b1cf4439",
+      "claim_a_id": "ev_lifecycle_emissions:ev1",
+      "claim_b_id": "ev_lifecycle_emissions:ev3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2789310212",
+      "source_b_id": "openalex:W1136021865",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev1|ev_lifecycle_emissions:ev4:6ff95164",
+      "claim_a_id": "ev_lifecycle_emissions:ev1",
+      "claim_b_id": "ev_lifecycle_emissions:ev4",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2789310212",
+      "source_b_id": "openalex:W1136021865",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev1|ev_lifecycle_emissions:ev5:abd4fd09",
+      "claim_a_id": "ev_lifecycle_emissions:ev1",
+      "claim_b_id": "ev_lifecycle_emissions:ev5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2789310212",
+      "source_b_id": "openalex:W2943212632",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev1|ev_lifecycle_emissions:ev6:24b6bc24",
+      "claim_a_id": "ev_lifecycle_emissions:ev1",
+      "claim_b_id": "ev_lifecycle_emissions:ev6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2789310212",
+      "source_b_id": "arxiv:2105.03562v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev2|ev_lifecycle_emissions:ev3:7ba0044c",
+      "claim_a_id": "ev_lifecycle_emissions:ev2",
+      "claim_b_id": "ev_lifecycle_emissions:ev3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2783169952",
+      "source_b_id": "openalex:W1136021865",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev2|ev_lifecycle_emissions:ev4:f4a478c8",
+      "claim_a_id": "ev_lifecycle_emissions:ev2",
+      "claim_b_id": "ev_lifecycle_emissions:ev4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2783169952",
+      "source_b_id": "openalex:W1136021865",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev2|ev_lifecycle_emissions:ev5:36943b4d",
+      "claim_a_id": "ev_lifecycle_emissions:ev2",
+      "claim_b_id": "ev_lifecycle_emissions:ev5",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2783169952",
+      "source_b_id": "openalex:W2943212632",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev2|ev_lifecycle_emissions:ev6:451bcdee",
+      "claim_a_id": "ev_lifecycle_emissions:ev2",
+      "claim_b_id": "ev_lifecycle_emissions:ev6",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2783169952",
+      "source_b_id": "arxiv:2105.03562v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev3|ev_lifecycle_emissions:ev4:c990c8bc",
+      "claim_a_id": "ev_lifecycle_emissions:ev3",
+      "claim_b_id": "ev_lifecycle_emissions:ev4",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial"
+      ],
+      "source_a_id": "openalex:W1136021865",
+      "source_b_id": "openalex:W1136021865",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev3|ev_lifecycle_emissions:ev5:249913c4",
+      "claim_a_id": "ev_lifecycle_emissions:ev3",
+      "claim_b_id": "ev_lifecycle_emissions:ev5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W1136021865",
+      "source_b_id": "openalex:W2943212632",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev3|ev_lifecycle_emissions:ev6:35125e9f",
+      "claim_a_id": "ev_lifecycle_emissions:ev3",
+      "claim_b_id": "ev_lifecycle_emissions:ev6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W1136021865",
+      "source_b_id": "arxiv:2105.03562v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev4|ev_lifecycle_emissions:ev5:d9929a2b",
+      "claim_a_id": "ev_lifecycle_emissions:ev4",
+      "claim_b_id": "ev_lifecycle_emissions:ev5",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W1136021865",
+      "source_b_id": "openalex:W2943212632",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev4|ev_lifecycle_emissions:ev6:dc1e9270",
+      "claim_a_id": "ev_lifecycle_emissions:ev4",
+      "claim_b_id": "ev_lifecycle_emissions:ev6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W1136021865",
+      "source_b_id": "arxiv:2105.03562v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:ev_lifecycle_emissions:ev5|ev_lifecycle_emissions:ev6:d5a6d0e1",
+      "claim_a_id": "ev_lifecycle_emissions:ev5",
+      "claim_b_id": "ev_lifecycle_emissions:ev6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2943212632",
+      "source_b_id": "arxiv:2105.03562v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd2:e1b6c22d",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd2",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W3182143447",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd3:aba2bb32",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W3204304457",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd4:cc434130",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W3204304457",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd5:4326787b",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W2302507476",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd6:16895207",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd6",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd7:37cd4a81",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd8:7626a470",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd1|nuclear_decarbonization:nd9:a442e38a",
+      "claim_a_id": "nuclear_decarbonization:nd1",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2414188854",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd3:d91c6f1f",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd3",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W3204304457",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd4:7f12ebe1",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W3204304457",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd5:cafbce6e",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W2302507476",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd6:8a3659a8",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd6",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd7:d7f7cc87",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd8:07206908",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd2|nuclear_decarbonization:nd9:44f3b9de",
+      "claim_a_id": "nuclear_decarbonization:nd2",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3182143447",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd3|nuclear_decarbonization:nd5:1ff8a97b",
+      "claim_a_id": "nuclear_decarbonization:nd3",
+      "claim_b_id": "nuclear_decarbonization:nd5",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2302507476",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd3|nuclear_decarbonization:nd6:9f3ec35a",
+      "claim_a_id": "nuclear_decarbonization:nd3",
+      "claim_b_id": "nuclear_decarbonization:nd6",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd3|nuclear_decarbonization:nd7:a407b071",
+      "claim_a_id": "nuclear_decarbonization:nd3",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd3|nuclear_decarbonization:nd8:1e670bf6",
+      "claim_a_id": "nuclear_decarbonization:nd3",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd3|nuclear_decarbonization:nd9:bd2322dc",
+      "claim_a_id": "nuclear_decarbonization:nd3",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd4|nuclear_decarbonization:nd5:3e066f6d",
+      "claim_a_id": "nuclear_decarbonization:nd4",
+      "claim_b_id": "nuclear_decarbonization:nd5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2302507476",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd4|nuclear_decarbonization:nd6:f5e9d8a9",
+      "claim_a_id": "nuclear_decarbonization:nd4",
+      "claim_b_id": "nuclear_decarbonization:nd6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd4|nuclear_decarbonization:nd7:4ef99e84",
+      "claim_a_id": "nuclear_decarbonization:nd4",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd4|nuclear_decarbonization:nd8:15f25e6c",
+      "claim_a_id": "nuclear_decarbonization:nd4",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd4|nuclear_decarbonization:nd9:c65d9496",
+      "claim_a_id": "nuclear_decarbonization:nd4",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3204304457",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd5|nuclear_decarbonization:nd6:b5f0e019",
+      "claim_a_id": "nuclear_decarbonization:nd5",
+      "claim_b_id": "nuclear_decarbonization:nd6",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2302507476",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd5|nuclear_decarbonization:nd7:5cfd6c58",
+      "claim_a_id": "nuclear_decarbonization:nd5",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2302507476",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd5|nuclear_decarbonization:nd8:7c7f7976",
+      "claim_a_id": "nuclear_decarbonization:nd5",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2302507476",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd5|nuclear_decarbonization:nd9:829b61ea",
+      "claim_a_id": "nuclear_decarbonization:nd5",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2302507476",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd6|nuclear_decarbonization:nd7:4cdadb09",
+      "claim_a_id": "nuclear_decarbonization:nd6",
+      "claim_b_id": "nuclear_decarbonization:nd7",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial"
+      ],
+      "source_a_id": "openalex:W2808879560",
+      "source_b_id": "openalex:W2808879560",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd6|nuclear_decarbonization:nd8:0559ed1c",
+      "claim_a_id": "nuclear_decarbonization:nd6",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2808879560",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd6|nuclear_decarbonization:nd9:ed283980",
+      "claim_a_id": "nuclear_decarbonization:nd6",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2808879560",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd7|nuclear_decarbonization:nd8:f96b35e2",
+      "claim_a_id": "nuclear_decarbonization:nd7",
+      "claim_b_id": "nuclear_decarbonization:nd8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2808879560",
+      "source_b_id": "openalex:W2580632453",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd7|nuclear_decarbonization:nd9:dc2ecedd",
+      "claim_a_id": "nuclear_decarbonization:nd7",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2808879560",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:nuclear_decarbonization:nd8|nuclear_decarbonization:nd9:e9e9be47",
+      "claim_a_id": "nuclear_decarbonization:nd8",
+      "claim_b_id": "nuclear_decarbonization:nd9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2580632453",
+      "source_b_id": "arxiv:2302.14515v3",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg2:0131d279",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg2",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "arxiv:2110.05392v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg3:7ed121d9",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg3",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "openalex:W3088493749",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg4:04d63bda",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "arxiv:2211.02196v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg5:7b0f3231",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "openalex:W2562271248",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg6:0ee1b720",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "arxiv:1912.06587v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg7:08a93f8f",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg8:eafad8ca",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg1|renewable_grid_reliability:rg9:644aa1d1",
+      "claim_a_id": "renewable_grid_reliability:rg1",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2962358788",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg3:1538e646",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg3",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "openalex:W3088493749",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg4:46da9173",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "arxiv:2211.02196v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg5:329780e7",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "openalex:W2562271248",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg6:38e8fba9",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg6",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "arxiv:1912.06587v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg7:3af9d3e0",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg8:f12e2fd0",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg2|renewable_grid_reliability:rg9:81540c60",
+      "claim_a_id": "renewable_grid_reliability:rg2",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2110.05392v1",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg4:deed5ea9",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg4",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "arxiv:2211.02196v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg5:4b0ebbcc",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg5",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "openalex:W2562271248",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg6:33a28cf3",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "arxiv:1912.06587v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg7:be616100",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg8:dfe89965",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg3|renewable_grid_reliability:rg9:f4e601bb",
+      "claim_a_id": "renewable_grid_reliability:rg3",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": "unrelated",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W3088493749",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg4|renewable_grid_reliability:rg5:f40f74ed",
+      "claim_a_id": "renewable_grid_reliability:rg4",
+      "claim_b_id": "renewable_grid_reliability:rg5",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2211.02196v1",
+      "source_b_id": "openalex:W2562271248",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg4|renewable_grid_reliability:rg6:394e42c4",
+      "claim_a_id": "renewable_grid_reliability:rg4",
+      "claim_b_id": "renewable_grid_reliability:rg6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2211.02196v1",
+      "source_b_id": "arxiv:1912.06587v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg4|renewable_grid_reliability:rg7:e3a5d819",
+      "claim_a_id": "renewable_grid_reliability:rg4",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2211.02196v1",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg4|renewable_grid_reliability:rg8:3bdbff51",
+      "claim_a_id": "renewable_grid_reliability:rg4",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2211.02196v1",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg4|renewable_grid_reliability:rg9:7270befd",
+      "claim_a_id": "renewable_grid_reliability:rg4",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2211.02196v1",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg5|renewable_grid_reliability:rg6:a0ae565a",
+      "claim_a_id": "renewable_grid_reliability:rg5",
+      "claim_b_id": "renewable_grid_reliability:rg6",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2562271248",
+      "source_b_id": "arxiv:1912.06587v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg5|renewable_grid_reliability:rg7:b8ef2551",
+      "claim_a_id": "renewable_grid_reliability:rg5",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": "contradicts",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2562271248",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "contradicts"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg5|renewable_grid_reliability:rg8:ae37a9c8",
+      "claim_a_id": "renewable_grid_reliability:rg5",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2562271248",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg5|renewable_grid_reliability:rg9:9ec32171",
+      "claim_a_id": "renewable_grid_reliability:rg5",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2562271248",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg6|renewable_grid_reliability:rg7:48192cc6",
+      "claim_a_id": "renewable_grid_reliability:rg6",
+      "claim_b_id": "renewable_grid_reliability:rg7",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:1912.06587v1",
+      "source_b_id": "arxiv:2208.12966v1",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg6|renewable_grid_reliability:rg8:5160b532",
+      "claim_a_id": "renewable_grid_reliability:rg6",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": "agrees",
+      "kinds": [
+        "adversarial",
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:1912.06587v1",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "agrees"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg6|renewable_grid_reliability:rg9:6c2577cd",
+      "claim_a_id": "renewable_grid_reliability:rg6",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:1912.06587v1",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg7|renewable_grid_reliability:rg8:0a170152",
+      "claim_a_id": "renewable_grid_reliability:rg7",
+      "claim_b_id": "renewable_grid_reliability:rg8",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2208.12966v1",
+      "source_b_id": "openalex:W2965298075",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg7|renewable_grid_reliability:rg9:1c2bde20",
+      "claim_a_id": "renewable_grid_reliability:rg7",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "arxiv:2208.12966v1",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "unrelated"
+    },
+    {
+      "cache_key": "detect:reason-v1:renewable_grid_reliability:rg8|renewable_grid_reliability:rg9:7d426392",
+      "claim_a_id": "renewable_grid_reliability:rg8",
+      "claim_b_id": "renewable_grid_reliability:rg9",
+      "gold_label": null,
+      "kinds": [
+        "cross_source"
+      ],
+      "source_a_id": "openalex:W2965298075",
+      "source_b_id": "arxiv:2209.10363v1",
+      "verdict": "unrelated"
+    }
+  ],
+  "extractions": [
+    {
+      "cache_key": "extract:reason-v1:openalex:W2820610938:8068a162",
+      "claims": [
+        {
+          "claim_text": "Systematic evidence relating to the performance of carbon pricing \u2013 carbon taxes and greenhouse gas emissions trading systems \u2013 is sparse.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "In 2015, 17 emissions trading systems were operational in 55 jurisdictions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In 2015, 18 jurisdictions collected a carbon tax.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The purpose of carbon pricing instruments is to reduce greenhouse gas emissions cost effectively.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Assessing the performance of carbon pricing instruments is difficult because emissions are also affected by other policies and exogenous factors such as economic conditions.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Carbon taxes in Europe prior to 2008 reduced emissions from business-as-usual levels, but actual emissions continued to rise.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "The carbon tax in British Columbia reduced emissions from business-as-usual levels, but actual emissions continued to rise.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Since 2008, emissions subject to European carbon taxes have declined.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In most European countries, other mitigation policies have probably contributed more to emissions reductions since 2008 than the carbon taxes themselves.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Emissions subject to emissions trading systems have declined, with the exception of four systems without emissions caps.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Emissions trading systems contributed to emissions reductions, but their share of the overall reduction is not known.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Most carbon tax rates are low relative to levels thought to be needed to achieve climate change objectives.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Few jurisdictions regularly adjust their carbon tax rates.",
+          "polarity": "denies"
+        },
+        {
+          "claim_text": "All emissions trading systems have accumulated surplus allowances and implemented measures to reduce these surpluses.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The largest emissions trading systems now specify annual reductions in their emissions cap several years into the future.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Emissions trading system allowance prices are generally lower than carbon tax rates.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Theoretical discussions usually portray carbon taxes and greenhouse gas emissions trading systems as alternatives to each other.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In practice, a jurisdiction often implements both carbon taxes and emissions trading systems to address emissions from different sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Designs of emissions trading systems have evolved based on experience shared bilaterally and via dedicated institutions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Carbon tax designs have hardly evolved over time.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "There are no institutions dedicated to sharing experience on carbon tax design.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Every jurisdiction with an emissions trading system and/or carbon tax also has other policies that affect its greenhouse gas emissions.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 22,
+      "gold_claim_count": 3,
+      "question_key": "carbon_tax_effectiveness",
+      "source_id": "openalex:W2820610938"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2995273538:89c59dec",
+      "claims": [],
+      "extracted_count": 0,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W2995273538"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2509211279:13532155",
+      "claims": [
+        {
+          "claim_text": "Bioenergy with carbon capture and storage (BECCS) is considered a potential source of net negative carbon emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "BECCS, if deployed at sufficient scale, could help reduce carbon dioxide emissions and concentrations.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The viability and economic consequences of large-scale BECCS deployment are not fully understood.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Global Change Assessment Model (GCAM) is an integrated assessment model used to explore global and regional economic impacts of BECCS.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "As a negative-emissions technology, BECCS would entail a net subsidy in a policy environment in which carbon emissions are taxed.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In a world committed to limiting climate change to 2\u00b0C, carbon tax revenues are projected to peak by mid-century and rapidly approach the point where climate mitigation becomes a net burden on general tax revenues.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In a world committed to limiting climate change to 2\u00b0C, the absence of CCS harms fossil-fuel exporting regions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The presence of CCS, and BECCS in particular, allows greater continued use and export of fossil fuels in a 2\u00b0C climate scenario.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Carbon price and biomass and food crop prices are directly related.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "BECCS reduces upward pressure on food crop prices by lowering carbon prices in climate change mitigation scenarios.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "BECCS reduces upward pressure on food crop prices by lowering total biomass demand in climate change mitigation scenarios.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Many technical and institutional challenges remain to be addressed before BECCS can be deployed at scale.",
+          "polarity": "qualifies"
+        }
+      ],
+      "extracted_count": 12,
+      "gold_claim_count": 2,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W2509211279"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W3003344051:2ba9f265",
+      "claims": [
+        {
+          "claim_text": "Emissions of greenhouse gases, especially CO2, have been identified as the main contributor to global warming and climate change.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Carbon capture and storage (CCS) is considered to be the most promising strategy to mitigate anthropogenic CO2 emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO2 storage in depleted oil and gas reservoirs could play an important role in reducing CO2 emissions in the near future.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO2 storage in saline aquifers may make the biggest contribution to CO2 mitigation due to its huge storage capacity.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO2-enhanced oil recovery (CO2-EOR) operations are expected to play the most important role for CO2 mitigation in the next few years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO2-enhanced gas recovery (CO2-EGR) is expected to play the second most important role for CO2 mitigation after CO2-EOR in the next few years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Direct mineralization of flue gas by coal fly ash is considered one of the most promising technologies for mineral sequestration of CO2.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "pH swing mineralization is considered one of the most promising technologies for mineral sequestration of CO2.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Enhanced industrial production with CO2 storage can generate additional profit, thereby improving the economics of CO2 storage operations.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Co-injection of CO2 with impurities can reduce the cost of CO2 storage operations.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Accelerating the deployment of CCS projects on a large scale allows governments to play a role in reducing CO2 emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Engineering methods exist to accelerate CO2 dissolution and mineral carbonation for fixing mobile CO2.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Risk assessment approaches and monitoring technologies are strategies used to assess and ensure the security of CO2 storage operations.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W3003344051"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2991523294:d4a5c01c",
+      "claims": [
+        {
+          "claim_text": "Bioenergy with carbon capture and storage (BECCS) is envisaged as a critical element of most deep decarbonisation pathways compatible with the Paris Agreement.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "BECCS is projected to require upscaling to 3\u20137 Gt CO\u2082/yr by 2050.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Achieving BECCS at the scale of 3\u20137 Gt CO\u2082/yr by 2050 requires an unprecedented technological, economic, socio-cultural, and political effort.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Integrated Assessment Models (IAMs) underpin the 1.5 \u00b0C scenarios assessed by the IPCC.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "IAMs have played a critical role in building and assessing deep decarbonisation narratives.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "IAMs can be perceived as non-transparent by stakeholders outside of the IAM community due to their high-level aggregation and complexity.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper provides a comprehensive assessment of BECCS assumptions as used in IAMs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper focuses on five aspects of BECCS: biomass availability, BECCS technologies, CO\u2082 transport and storage infrastructure, BECCS costs, and wider system conditions which favour the deployment of BECCS.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "All IAMs reviewed communicate wider system assumptions transparently.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "All IAMs reviewed communicate major cost assumptions transparently.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "IAM transparency decreases as modelling details become more granular.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO\u2082 transport and storage infrastructure is the BECCS aspect for which IAMs were found to have the least transparent assumptions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "IAMs are less transparent on the completeness of their treatment of the five BECCS aspects investigated.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "IAMs are not transparent regarding the inclusion and treatment of socio-cultural and institutional-regulatory dimensions of feasibility.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Socio-cultural and institutional-regulatory dimensions of feasibility are key BECCS elements as suggested by the IPCC.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Transparent communication between all stakeholders is a crucial requirement for the transformational upscaling of BECCS.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 16,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W2991523294"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W3111351785:df462af7",
+      "claims": [
+        {
+          "claim_text": "Bioenergy with carbon capture and storage (BECCS) is considered a key mitigation technology in most 1.5\u20132.0\u00b0C compatible climate change mitigation scenarios.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Examples of BECCS deployment are lacking internationally.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Widespread implementation of BECCS requires strong policy enablers.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Strong policy enablers for BECCS are currently non-existent.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The literature lacks a structured assessment of the 'incentive gap' between scenarios with substantive BECCS deployment and existing policy enablers.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Sweden has progressive climate policies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Sweden has particularly good preconditions for BECCS.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines the extent to which UN, EU, and Swedish climate policy instruments incentivize BECCS research, development, demonstration, and deployment in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The analysis uses a tripartite typology of policy instruments consisting of economic, regulatory, and informational instruments.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Policy instruments can be categorized by their ability to create supply-push or demand-pull effects.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "No existing policy instruments create a demand-pull to cover operational expenditure for BECCS in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Economic instruments provide partial support for BECCS research in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Economic instruments provide partial support for the capital expenditure associated with BECCS demonstration in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Regulatory instruments provide partial clarity on environmental safeguards and responsibilities related to BECCS in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A few regulatory barriers continue to counteract BECCS deployment in Sweden.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The existing policy mix in Sweden requires considerable reform for BECCS to contribute substantially to the Swedish net-zero emissions target.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Efforts to dismantle regulatory barriers for BECCS must be complemented with a strong demand-pull instrument.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The current Swedish policy focus on BECCS is on supply-push incentives rather than demand-pull incentives.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "If the existing policy mix is not reformed, it will most likely lead to substantial public expenditure on BECCS research, development, and demonstration without leading to substantial deployment and diffusion.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Sweden has a target for net-zero emissions.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 20,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W3111351785"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2308.08953v1:6be804db",
+      "claims": [
+        {
+          "claim_text": "Hydrogen and carbon capture and storage are pivotal to decarbonize the European energy system across a broad range of pathway scenarios.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The timely uptake of hydrogen and carbon capture and storage in different sectors is affected by supply options of renewable and fossil energy sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The distribution of hydrogen and carbon capture and storage across countries is affected by supply options of renewable and fossil energy sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study analyzes the decarbonization of the European energy system towards 2060.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study covers the power, heat, and industry sectors of the European energy system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines changes in the use of hydrogen and carbon capture and storage upon Europe's decoupling from Russian gas.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "When Russian gas is removed, the use of gas is significantly reduced in the power sector.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "When Russian gas is removed, gas in the power sector is replaced by coal with carbon capture and storage.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "When Russian gas is removed, gas in the power sector is also replaced by a further expansion of renewable generators.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Coal coupled with carbon capture and storage is used in the steel sector as an intermediary step when Russian gas is neglected.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The steel sector is eventually fully decarbonized with hydrogen after the intermediary coal-with-CCS phase when Russian gas is neglected.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Hydrogen production mostly relies on natural gas with carbon capture and storage until natural gas becomes scarce and costly.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Green hydrogen production increases sharply once natural gas becomes scarce and costly.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The disruption of Russian gas imports has significant consequences on the decarbonization pathways for Europe.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Local energy sources become even more important for European decarbonization following the disruption of Russian gas imports.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Carbon capture and storage becomes even more important for European decarbonization following the disruption of Russian gas imports.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 16,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "arxiv:2308.08953v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W1807119897:3f20ea82",
+      "claims": [
+        {
+          "claim_text": "The study compares costs of intermittent renewable energy systems (IRES) and power storage technologies to natural gas combined cycle power plants with CO2 capture and storage (NGCC\u2013CCS) on a level playing field.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses an 'experience curve' approach to project future levelised costs of electricity (LCOE) based on technology progress ratios and deployment rates.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The LCOE projections are based on worldwide energy scenarios together with European energy and technology cost estimates.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, the LCOE in 2040 for baseload NGCC\u2013CCS plants is estimated to be 71 \u20ac2012/MWh.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, the LCOE in 2040 for concentrated solar power (CSP) is estimated at 68 \u20ac2012/MWh.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, the LCOE in 2040 for offshore wind is estimated at 82 \u20ac2012/MWh.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, the LCOE in 2040 for photovoltaic systems is estimated at 104 \u20ac2012/MWh.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "LCOE ranges for IRES are wider than for NGCC\u2013CCS when considering uncertainties in costs, deployment rates, and geographical conditions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study assesses energy storage technologies versus NGCC\u2013CCS as backup options for IRES.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, NGCC\u2013CCS used as backup has an LCOE of 90 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, pumped hydro storage (PHS) has an LCOE of 57 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under base case assumptions, compressed air and energy storage (CAES) has an LCOE of 88 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "NGCC\u2013CCS as backup is more costly than pumped hydro storage (PHS) under base case assumptions in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "NGCC\u2013CCS as backup is more costly than compressed air and energy storage (CAES) under base case assumptions in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Projected LCOE for Zn\u2013Br battery backup is 78 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Projected LCOE for ZEBRA battery backup is 149 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Projected LCOE for Li-ion battery backup is 321 \u20ac2012/MWh in 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study compares four stylised low-carbon systems on a common basis, including all ancillary costs for IRES.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the 2040 base case, the system employing only NGCC\u2013CCS has the lowest LCOE among the four stylised low-carbon systems compared.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the 2040 base case, the system employing only NGCC\u2013CCS has the lowest cost of CO2 avoided among the four stylised low-carbon systems compared.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The NGCC\u2013CCS-only system has CO2 emissions of 45 kg/MWh in the 2040 base case.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A zero CO2 emission system with IRES plus PHS as backup is 42% more expensive in terms of LCOE than the NGCC\u2013CCS-only system in the 2040 base case.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A system with IRES plus NGCC\u2013CCS backup has CO2 emissions of 23 kg CO2/MWh in the 2040 base case.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A zero CO2 emission system with IRES plus PHS as backup is 13% more costly than a system with IRES plus NGCC\u2013CCS backup in the 2040 base case.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "NGCC\u2013CCS is cost-competitive with or cheaper than most IRES technologies on a levelised cost basis in the 2040 base case.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 25,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "openalex:W1807119897"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:1911.12331v1:d02eb865",
+      "claims": [
+        {
+          "claim_text": "Decarbonization of the electricity sector is considered one of the major measures in slowing down the pace of climate change.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study analyzes the impacts of energy storage systems (ESS) and interannual uncertainty of variable renewable energy (VRE) on power system decarbonization in 2050.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study performs capacity expansion optimization based on technology cost projections and CO2 emission restrictions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The capacity expansion optimization uses 11 years of VRE and load data from Italy's power system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study explores capacity expansion optimization based on multiple-year versus single-year data to quantify the impact of VRE interannual variability.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The results indicate high renewables penetration even in the absence of decarbonization policies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the transition to a zero-carbon system, carbon capture and storage (CCS) plays a minor role due to its carbon capture efficiency.",
+          "polarity": "denies"
+        },
+        {
+          "claim_text": "CCS's limited role in the zero-carbon transition is attributed to its carbon capture efficiency limitations.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "ESS investments contribute to lower system costs by replacing more expensive flexibility resources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Longer ESS durations have lower marginal value per added kWh of ESS capacity.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Interannual variability of VRE substantially changes the power system's configuration and energy cost.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Decision-making based on single-year data substantially increases the system's operational costs in other years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Optimizing capacity expansion over multiple years provides a more robust and cost-effective generation expansion strategy compared to single-year optimization.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "ccs_cost_effectiveness",
+      "source_id": "arxiv:1911.12331v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2789310212:dbbcc7ec",
+      "claims": [
+        {
+          "claim_text": "Electric vehicles reduce pollution only if a high percentage of the electricity mix comes from renewable sources.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Electric vehicles reduce pollution only if battery manufacturing takes place at a site far from the vehicle use region.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Industries developed due to increased electric vehicle adoption may cause additional air pollution.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "The Indian government has committed to switching 100% of light duty consumer vehicles to electric vehicles by 2030 as a policy to address New Delhi's air pollution.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Indian government's EV policy is based on vehicle grid interaction.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Indian government's EV policy relies on shared mobility through the electric vehicle fleet.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Several human behavioral changes are necessary to achieve 100% adoption of electric vehicles.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "To reduce air pollution through EV adoption, the Indian government needs to adopt policies that increase the sale of electric vehicles.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "To reduce air pollution through EV adoption, the Indian government needs to adopt policies that increase the percentage of renewable energy in the electricity mix.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "To reduce air pollution through EV adoption, the Indian government needs to adopt policies that prevent air pollution caused by battery manufacturing.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The policy recommendations for reducing air pollution through increased EV adoption can be customized for any market globally.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper reviews different steps in the lifecycle of an electric vehicle and their impact on environmental emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper recommends policies suitable for different socio-economic groups relevant to the Indian market.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "ev_lifecycle_emissions",
+      "source_id": "openalex:W2789310212"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2783169952:41e13bd3",
+      "claims": [
+        {
+          "claim_text": "The research paper examines the optimal choice among conventional gasoline vehicles, hybrid electric vehicles (HEVs), plug-in HEVs (PHEVs), and full-battery EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The vehicle characteristics considered in the study include cost, emissions per mile, vehicle miles traveled between refueling, and acceleration time.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Availability of charging infrastructure is identified as an existing challenge for widespread deployment of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Higher cost is identified as an existing challenge for widespread deployment of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Long charging time is identified as an existing challenge for widespread deployment of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Lower travel mileage compared with conventional vehicles is identified as an existing challenge for widespread deployment of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses statistical data to determine spatially varying average daily vehicle miles traveled (VMT) across the United States.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Charging behavior, together with VMT, can influence the optimal choice among EVs with different travel ranges.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines two alternative charging cases: home-only charging and home plus work charging.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The optimization model seeks to minimize total lifecycle cost and emissions for each level of VMT per day.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "When lifecycle cost is the sole objective, HEV is usually the best choice, especially for higher VMT levels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "When lifecycle greenhouse gas emission is the sole objective, PHEV with 1 charging station (PHEV1) is the optimal solution over a wide range of VMTs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study provides a roadmap for the selection of EVs based on annual VMT to reduce both lifecycle emission and lifecycle cost.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "PHEVs with access to charging infrastructure can reduce lifecycle greenhouse gas emissions compared to other vehicle types across a wide range of daily VMT levels.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 14,
+      "gold_claim_count": 1,
+      "question_key": "ev_lifecycle_emissions",
+      "source_id": "openalex:W2783169952"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W1136021865:96f35e26",
+      "claims": [
+        {
+          "claim_text": "The use phase represents the majority of environmental impacts for electric vehicles.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Environmental impacts from EVs during the use phase are greater in areas with more fossil fuel use in the electricity grid mix.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Assumptions about electricity generation greatly impact the resulting lifecycle energy consumption and GHG emissions of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Assumptions about vehicle lifetime greatly impact the resulting lifecycle energy consumption and GHG emissions of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Assumptions about vehicle weight greatly impact the resulting lifecycle energy consumption and GHG emissions of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Assumptions about driving behavior greatly impact the resulting lifecycle energy consumption and GHG emissions of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Vehicle and battery considerations outside of vehicle use also affect the lifecycle environmental performance of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Battery manufacturing technologies and processes for EVs are still being developed and researched.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "End-of-life (EOL) technologies and processes for EV batteries are still being developed and researched.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Manufacturing EV batteries carries some uncertainties in lifecycle assessment.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Battery manufacturing is a large contributor to the manufacturing-phase emissions of electric vehicles.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Recycling EV batteries presents an opportunity for increasing the value of EV batteries.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Second-life applications for EV batteries present an opportunity for increasing the value of EV batteries.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Recycling EV batteries presents an opportunity for lowering the environmental impacts of EV batteries.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Second-life applications for EV batteries present an opportunity for lowering the environmental impacts of EV batteries.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Current policies help get EVs on the road by reducing the costs to own EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Future policies focusing on battery manufacturing and end-of-life management have the potential to reduce the environmental burden of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A cleaner electricity grid has the potential to reduce the environmental burden of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Encouraging battery recycling can reduce the environmental burden of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Producing batteries more efficiently can reduce the environmental burden of EVs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Reducing emissions from the electricity grid can reduce the environmental burden of EVs.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 21,
+      "gold_claim_count": 2,
+      "question_key": "ev_lifecycle_emissions",
+      "source_id": "openalex:W1136021865"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2943212632:ad374569",
+      "claims": [
+        {
+          "claim_text": "The study presents a life cycle assessment (LCA) of a lithium iron phosphate (LFP) electric vehicle battery in second life application scenarios.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The LCA study examines scenarios that complement the primary use phase of EV batteries with a secondary application in smart buildings in Spain.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The secondary application of EV batteries in smart buildings is intended to extend their useful life under less demanding conditions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The secondary application is considered for EV batteries that no longer meet the requirements for automotive purposes.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study specifically analyzes a lithium iron phosphate (LFP) battery chemistry.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study considers four second life application scenarios for the LFP battery.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The four scenarios are formed by combining two cases: reuse of the EV battery versus manufacturing of a new battery as the energy storage unit in the building.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The four scenarios are formed by combining two cases: use of the Spanish electricity mix versus energy supply by solar photovoltaic (PV) panels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses the Eco-indicator 99 method for environmental evaluation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses the IPCC 2007 GWP 20a method for environmental evaluation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Reusing the existing EV battery in the secondary application provides significant environmental benefit compared to manufacturing a new battery for the same purpose and time frame.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The environmental results of second life battery applications are dependent on the energy source used in the smart building application.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Solar photovoltaic (PV) panels play an important role in reducing the environmental impact of second life EV battery applications in smart buildings.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "ev_lifecycle_emissions",
+      "source_id": "openalex:W2943212632"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2105.03562v1:750b94a3",
+      "claims": [
+        {
+          "claim_text": "The SolarEV City concept uses rooftop photovoltaics (PV) to its maximum extent, combined with electric vehicles (EVs) with bi-directional charging for energy storage.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The costs of renewable energy technologies are declining.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Declining renewable energy costs are enabling new forms of urban energy systems that can be established in a cost-effective way.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Urban environments consist of various areas, such as residential and commercial districts, with different energy consumption patterns, building structures, and car parks.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The cost effectiveness and decarbonization potentials of PV + EV and PV (+ battery) systems vary across different urban environments.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The cost effectiveness and decarbonization potentials of PV + EV and PV (+ battery) systems change over time as cost structures gradually shift.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study performed techno-economic analyses of PV, battery, and EV technologies for a residential area in Shinchi, Fukushima, Japan.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study performed techno-economic analyses of PV, battery, and EV technologies for the central commercial district of Kyoto, Japan.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The techno-economic analyses covered the period between 2020 and 2040.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "PV + EV systems in 2020 are already cost competitive relative to existing energy systems (grid electricity and gasoline cars).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "PV-only systems in 2020 are already cost competitive relative to existing energy systems (grid electricity and gasoline cars).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The PV + EV system rapidly increases its economic advantage over time.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The economic advantage of PV + EV systems increases particularly in the residential district, which has larger PV capacity and EV battery storage relative to the size of energy demand.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Electricity exchanges between neighbors (e.g., peer-to-peer or microgrid) enhanced the economic value (net present value) of PV + EV systems by up to 23 percent in 2030.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Electricity exchanges between neighbors (e.g., peer-to-peer or microgrid) enhanced the decarbonization potential of PV + EV systems by up to 7 percent in 2030.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The findings have important strategic implications for urban decarbonization over the coming decades.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 16,
+      "gold_claim_count": 1,
+      "question_key": "ev_lifecycle_emissions",
+      "source_id": "arxiv:2105.03562v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2414188854:510c0ddc",
+      "claims": [
+        {
+          "claim_text": "Constraining global average temperatures to 2\u00b0C above pre-industrial levels will probably require global energy system emissions to be halved by 2050.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Constraining global average temperatures to 2\u00b0C above pre-industrial levels will probably require complete decarbonization of global energy system emissions by 2100.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Paris Agreement codifies a nationally oriented climate policy framework in which each nation must decide the scale and method of their emissions reduction contribution.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Each nation's emissions reduction contribution under the Paris Agreement must remain consistent with the global carbon budget.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The deep decarbonization policy process requires engagement among a wide range of stakeholders who have very different visions for the physical implementation of deep decarbonization.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Deep Decarbonization Pathways Project (DDPP) developed a methodology building on the energy, climate, and economics literature to structure decarbonization debates.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP methodology is based on country-scale analysis to capture specific physical, economic, and political circumstances to maximize policy relevance.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP methodology incorporates a long-term perspective to harmonize short-term decisions with the long-term decarbonization objective.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP methodology includes detailed sectoral analysis with transparent representation of emissions drivers through a common accounting framework or 'dashboard'.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Deep decarbonization pathways (DDPs) involve technically detailed, sector-by-sector maps of each country's decarbonization transition.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "DDPs are created by backcasting feasible pathways from 2050 end points.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Sixteen DDPP country teams participated in the project.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The sixteen DDPP country teams collectively cover 74% of global energy system emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The sixteen DDPP country teams collectively restrained emissions to a level consistent with the 2\u00b0C target while maintaining development aspirations.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP country scenarios achieve decarbonization mainly through efficiency improvements.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP country scenarios achieve decarbonization mainly through decarbonization of energy carriers such as electricity, hydrogen, biofuels, and synthetic gas.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP country scenarios achieve decarbonization mainly through switching to low-carbon energy carriers.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Cross-cutting analysis of DDPP country scenarios reveals important enabling conditions for the decarbonization transformation pertaining to technology research and development.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Cross-cutting analysis of DDPP country scenarios reveals important enabling conditions for the decarbonization transformation pertaining to investment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Cross-cutting analysis of DDPP country scenarios reveals important enabling conditions for the decarbonization transformation pertaining to trade.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Cross-cutting analysis of DDPP country scenarios reveals important enabling conditions for the decarbonization transformation pertaining to global and national policies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The purpose of the DDPP and DDPs is to provide a common method by which global and national governments, business, civil society, and researchers can communicate, compare, and debate differing concrete visions for deep decarbonization.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The DDPP aims to underpin the necessary societal and political consensus to design and implement short-term policy packages consistent with long-term global decarbonization.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 23,
+      "gold_claim_count": 1,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W2414188854"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W3182143447:694a0106",
+      "claims": [
+        {
+          "claim_text": "Nuclear power is expected to play a key role in decarbonizing the Nigerian power sector.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is expected to play a key role in ensuring a reliable electricity supply in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Public acceptance must be considered for the successful introduction of nuclear power in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines the perceptions of Nigerians towards nuclear power generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines nuclear power's opportunity as a viable source of power in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses a quantitative method through surveys.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses simple random sampling.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Questionnaires with structured close-ended questions were administered to 10,001 respondents.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Questionnaires were distributed via social networking services and hand-delivered.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The response rate of the survey was only 71%.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The data were analyzed using Pearson's Product Moment Correlation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Pearson's Product Moment Correlation was used to measure the relationship between various perceptions of nuclear power as a viable solution to electricity problems in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The statistical analysis was performed using IBM SPSS (Statistical Product and Service Solutions Statistics).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The Cronbach's alpha value of the study's items was 0.821.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A Cronbach's alpha value of 0.821 illustrates acceptable internal consistency of the study.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study's reliability and validity were assessed on a five-point Likert scale.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Over 56% of respondents support the use of nuclear power generation as a viable option for electricity supply in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study recommends nuclear power as a boost to the Nigerian economy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study recommends nuclear power as a boost to safety and security in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study recommends nuclear power as a boost to environmental sustainability in Nigeria.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study finds positive perceptions among Nigerians towards building a nuclear power plant in Nigeria.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 21,
+      "gold_claim_count": 1,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W3182143447"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W3204304457:20eabb23",
+      "claims": [
+        {
+          "claim_text": "Swift and deep decarbonisation of electricity generation is central to enabling a timely transition to net-zero emission energy systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Future power systems will likely be dominated by variable renewable energy (VRE) sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Studies have identified a need for low-carbon dispatchable power such as nuclear in future power systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The authors use a cost-optimising power system model to examine the technoeconomic case for investment in new nuclear capacity in the UK's net-zero emissions energy system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study considers four sensitivity dimensions: the capital cost of new nuclear, the availability of competing technologies, the expansion of interconnection, and weather conditions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "New nuclear capacity is only cost-effective if ambitious cost and construction times are assumed.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "New nuclear capacity is only cost-effective if competing technologies are unavailable.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "New nuclear capacity is only cost-effective if interconnector expansion is not permitted.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Bioenergy with carbon capture and storage (BECCS) could reduce electricity system costs by 5\u201321%.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Long-term storage could reduce electricity system costs by 5\u201321%.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Synchronous condensers can provide cost-effective inertia in highly renewable systems with low amounts of synchronous generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A nearly 100% variable renewable system with very little fossil fuels, no new build nuclear, and facilitated by long-term storage is the most cost-effective system design for the UK.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The current favourable UK Government policy towards nuclear is becoming increasingly difficult to justify.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is not necessary for deep decarbonization of the UK's energy system.",
+          "polarity": "denies"
+        }
+      ],
+      "extracted_count": 14,
+      "gold_claim_count": 2,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W3204304457"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2302507476:783efc0d",
+      "claims": [
+        {
+          "claim_text": "Japan lacks sufficient domestic fossil fuel resources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Climate policies in the mid- to long term for countries like Japan need to satisfy requirements for both decarbonisation and energy security.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Japan faces limitations on both renewable energies and nuclear power in the context of energy security.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study assesses the feasibility of decarbonization pathways to 2050 and their effects on energy security in Japan.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study uses the AIM/Enduse model to analyze Japan's energy and climate policies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Deep decarbonization by 2050 in Japan is technically feasible even without nuclear power.",
+          "polarity": "denies"
+        },
+        {
+          "claim_text": "Deep decarbonization by 2050 without nuclear power relies on three elements: energy efficiency improvements, low-carbon electricity, and electrification in end-use sectors.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Decarbonization pathways in Japan could, in the long term, reduce import dependency to less than half of total primary energy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Decarbonization pathways in Japan could, in the long term, reduce import bills for fossil fuels by around 70% compared with current levels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable energies could play a strategically significant role in satisfying both climate and energy security requirements in Japan.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the mid-term (to 2030), GHG emissions in Japan are projected to be reduced by 14\u201320% from 1990 levels under the assessed decarbonization pathways.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the mid-term (to 2030), import dependency in Japan remains relatively stable at today's levels, particularly without the restart of nuclear power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The potential for renewable energies in Japan is limited in the mid-term (to 2030).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The unavailability of nuclear power in Japan in the mid-term will have negative impacts on carbon intensity.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The unavailability of nuclear power in Japan in the mid-term will have negative impacts on energy security.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Policies to enhance the security of fossil fuels, including diversification of fuel sources and supply routes, will be required in Japan for the foreseeable future.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable energy potential in Japan is insufficient to eliminate the requirement for fossil fuels by 2030.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The unavailability of nuclear power in Japan would affect energy security considerably in the mid-term.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Mid-term energy policies in Japan would require alleviation of the impacts of fossil fuel price volatility.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Decarbonization pathways in Japan could contribute to enhanced energy security in the long term.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 20,
+      "gold_claim_count": 1,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W2302507476"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2808879560:13999080",
+      "claims": [
+        {
+          "claim_text": "China's nuclear power technology has experienced rapid development from its earliest stages to its current stage.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "China has begun to export nuclear power technology.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear energy is considered a highly efficient and clean energy source.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear energy is a priority option to solve the energy crisis.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear energy is a priority option to replace traditional fossil fuels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear energy is a priority option to reduce air pollution.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under the current situation of excess supply, the levelized cost of energy (LCOE) of third-generation nuclear power will significantly increase due to high investment costs of first-of-a-kind reactors.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The decline of utilization hours contributes to a significant increase in the LCOE of third-generation nuclear power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Additional costs of ancillary service obligations contribute to a significant increase in the LCOE of third-generation nuclear power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The internal rate of return (IRR) of third-generation nuclear power will significantly fall under current excess supply conditions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the short term, market competitiveness of nuclear power is a major problem that affects investment enthusiasm in China.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "With technology learning of third-generation nuclear technology, the LCOE of nuclear power will be competitive with that of coal power by 2030.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The CO2 emissions reduction potential of nuclear power is greater than that of coal power with carbon capture and storage (CCS).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The avoided CO2 costs of nuclear power are much lower than those of coal power with CCS.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is an important option for China's long-term low-carbon energy system transition.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The document proposes subsidizing the technical learning costs of new nuclear technology through a clean technology fund at the early commercialization stage.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Power market rules should fully consider the technical characteristics of nuclear power to ensure its efficient operation.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 17,
+      "gold_claim_count": 2,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W2808879560"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2580632453:fafc5c34",
+      "claims": [
+        {
+          "claim_text": "Addressing climate change requires decarbonizing future energy supplies in an increasingly energy-dependent world.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The IEA identifies renewable energy, nuclear power, and fossil fuels with carbon capture and storage as low-carbon energy supply options.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The IPCC (2014) identifies renewable energy, nuclear power, and fossil fuels with carbon capture and storage as low-carbon energy supply options.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Positioning nuclear power in the decarbonization transition is a problematic issue.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The debate over nuclear power's role in decarbonization is overridden by ill-conceived axioms.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The document provides an overview of five major postwar energy-related legacies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Low-carbon nuclear power does not pass the full sustainability test.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is not compatible with the unfettered deployment of variable renewable power sourced from the sun, wind, and water currents.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Germany's 2011 decision to phase out nuclear power in favor of fast development and full deployment of renewable power represents the best approach for the sustainable energy transition.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The document offers five practical suggestions to strengthen and accelerate carbon- and nuclear-free transitions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The five practical suggestions are related to institutional issues such as the role of cost-benefit analysis.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The five practical suggestions address the mission of the International Atomic Energy Agency.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The five practical suggestions address the costs of nuclear risks and catastrophes.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The five practical suggestions address the historical record of nuclear technology and business.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is not necessary for deep decarbonization.",
+          "polarity": "denies"
+        }
+      ],
+      "extracted_count": 15,
+      "gold_claim_count": 1,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "openalex:W2580632453"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2302.14515v3:5b860108",
+      "claims": [
+        {
+          "claim_text": "Many governments are considering constructing new nuclear power plants to support the decarbonization of the energy system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Dispatchable nuclear plants can complement fluctuating generation from wind and photovoltaic (PV) sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Escalating construction costs and times for nuclear power plants raise economic concerns.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The document presents an extensive review of nuclear power plant construction costs and times.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The authors apply a detailed multi-vector energy model to analyze the cost-efficient share of nuclear power in fully decarbonized energy systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The fully decarbonized energy systems analyzed do not utilize any fossil fuels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Even if overnight construction costs of nuclear power halve to 4,000 US-$2018 per kW, the cost-efficient share of nuclear power in European electricity generation is only around 10%.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The scenario of nuclear overnight construction costs halving to 4,000 US-$2018 per kW would reverse the historical trend in nuclear construction costs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The cost-efficient share of nuclear power in European electricity generation being around 10% assumes construction times remain below ten years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The analysis omits the social costs of nuclear power, such as the risk of accidents or waste management.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear plants must operate inflexibly and at capacity factors close to 90% to recover their investment costs.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Operational flexibility of nuclear plants, even if technically possible, is not economically viable.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Grid infrastructure is a more efficient option than flexible nuclear power for integrating fluctuating wind and photovoltaic generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Flexible demand in multi-energy systems is a more efficient option than flexible nuclear power for integrating fluctuating wind and photovoltaic generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Storage is a more efficient option than flexible nuclear power for integrating fluctuating wind and photovoltaic generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear power is not necessary for deep decarbonization of the energy system, as its cost-efficient share remains low even under optimistic cost assumptions.",
+          "polarity": "denies"
+        }
+      ],
+      "extracted_count": 16,
+      "gold_claim_count": 1,
+      "question_key": "nuclear_decarbonization",
+      "source_id": "arxiv:2302.14515v3"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2962358788:3248522b",
+      "claims": [
+        {
+          "claim_text": "A reliable electrical distribution system is the primary requirement of a smart grid.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "With the integration of intermittent renewable energy sources, reliability assessment of distribution systems becomes very vital.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Both deterministic and probabilistic methods are utilized to assess the reliability of distribution systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Distribution system reliability assessment (DSRA) methods are applied both with and without renewable energy generation technologies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable energy generation technologies covered in DSRA include micro grids, distributed generation, solar, and wind.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Monte Carlo simulation (MCS) is one of the methods used for distribution system reliability assessment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The stochastic features of parameters in the design process determine the type of Monte Carlo simulation technique used.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Monte Carlo simulation techniques are used to provide reliability assessment of compact systems due to the huge computational time associated with them.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The computational burden of MCS techniques can be restricted by limiting the number of lumped equipment for a given renewable energy source.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Numerous states can be used to describe the arbitrariness in renewable energy generation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The arbitrariness in renewable energy generation arises from the stochastic behavior of the resources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The arbitrariness in renewable energy generation also arises from the mechanical degradation of the system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable energy sources are intermittent in nature.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "openalex:W2962358788"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2110.05392v1:0c2b1c1c",
+      "claims": [
+        {
+          "claim_text": "The progressive displacement of conventional generation in favour of renewable energy sources requires restoring an adequate capacity of regulating power to ensure reliable operation of power systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Battery Energy Storage Systems (BESSs) are considered promising assets for restoring suitable frequency regulation capacity levels in power systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "BESSs are typically connected to the grid via power converters.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Power converters used with BESSs are able to operate in either grid-forming or grid-following modes.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper quantitatively assesses the impact on the local distribution grid of BESSs providing frequency regulation to bulk power systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper proposes specific metrics to compare the performance of grid-forming and grid-following control strategies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Experimental results were obtained using a 720 kVA / 500 kWh BESS.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The 720 kVA / 500 kWh BESS used in the experiments is connected to the 20 kV distribution grid of the EPFL campus.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The quantitative evaluation based on the proposed metrics confirms that the grid-forming control strategy has superior performance compared to the grid-following strategy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "High-renewable grids can maintain reliable operation if adequate frequency regulation capacity is restored (e.g., via BESSs with grid-forming converters).",
+          "polarity": "qualifies"
+        }
+      ],
+      "extracted_count": 10,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "arxiv:2110.05392v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W3088493749:7d1d80a2",
+      "claims": [
+        {
+          "claim_text": "Microgrids with hybrid renewable energy sources are increasing in deployment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Microgrids with hybrid renewable energy sources are a promising solution to electrify remote areas where distribution network expansion is not feasible or not economical.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Standalone microgrids with environment-friendly hybrid energy sources are a cost-effective solution that ensures system reliability and energy security.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study determines the optimal capacity, energy dispatching, and techno-economic benefits of a standalone microgrid in a remote area in Tamilnadu, India.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The microgrid configurations studied include photovoltaic (PV), wind turbine (WT), battery energy storage system (BESS), and diesel generator (DG) as hybrid energy sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Eight different configurations of hybrid energy sources are modeled in the study.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The eight hybrid energy source configurations are modeled with renewable fractions of 50%, 60%, 65%, and 100%, respectively.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The optimization analysis is carried out using Hybrid Optimization Model for Electric Renewable (HOMER) software.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study demonstrates the impact of demand response on energy dispatching and techno-economic benefits.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Simulation results account for seasonal load variation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The PV+BESS configuration is the most economical configuration among those studied.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The cost of energy (COE) in a standalone microgrid is higher than the conventional grid price.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "CO2 emissions in a hybrid PV+WT+DG+BESS configuration are reduced by about 68% compared with a traditional isolated distribution system using only a diesel generator.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "openalex:W3088493749"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2211.02196v1:c5d4b4c4",
+      "claims": [
+        {
+          "claim_text": "The COVID-19 lockdown caused a negative demand shock that reduced net demand for electricity in Italy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Net demand for electricity is defined as system demand less the amount of energy produced by intermittent renewables, hydroelectric units, and net imports.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Net demand must be served by controllable generation units.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under normal demand conditions, introducing additional renewable generation capacity reduces net demand.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The COVID-19 lockdown can provide insights about electricity market performance with a large share of renewables.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The COVID-19 lockdown reduced average day-ahead electricity prices in Italy by 45% relative to the average of the same period in previous years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Re-dispatch costs in Italy increased by 73% during the COVID-19 lockdown relative to the average of the same period in previous years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A deep-learning model was estimated using electricity market data from Italy for the years 2017\u20132019.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The deep-learning model predicted that re-dispatch costs during the lockdown period would be only 26% higher than the same period in previous years.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Actual re-dispatch costs during the lockdown were higher than the deep-learning model's predicted re-dispatch costs for that period.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The difference between actual and predicted lockdown-period re-dispatch costs is attributed to increased opportunities for suppliers with controllable units to exercise market power in the re-dispatch market.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Persistently low net demand conditions created increased opportunities for market power exercise in the re-dispatch market.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Without grid investments and other technologies to manage low net demand conditions, an increased share of intermittent renewables is likely to increase the costs of maintaining a reliable grid.",
+          "polarity": "qualifies"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "arxiv:2211.02196v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2562271248:ba4c6a8e",
+      "claims": [
+        {
+          "claim_text": "The United States is experiencing an energy revolution spurred by technological advancements that have produced unprecedented supplies of oil and natural gas.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "There is increasing concern about climate change attributed to greenhouse gas (GHG) emissions that largely result from burning fossil fuels.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "An international consensus has concluded that the U.S. and other developed nations have an imperative to reduce GHG emissions to address climate change concerns.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The global desire to reduce GHG emissions has led to the rapid development and deployment of clean energy resources and technologies, particularly renewable energy technologies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Major energy sectors\u2014the electric grid, industrial manufacturing, transportation, and residential/commercial consumers\u2014are increasingly becoming linked through information and communications technologies, advanced modeling and simulation, and controls.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Coordination of clean energy generation technologies through integrated hybrid energy systems has the potential to optimize financial efficiency, including capital investments.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Integrated hybrid energy systems have the potential to maximize thermodynamic efficiency through best use of exergy, which is the potential to use available energy in producing energy services.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Integrated hybrid energy systems have the potential to reduce environmental impacts when clean energy inputs are maximized.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Integrated hybrid energy systems have the potential to provide resources for grid management.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Rapid buildout of renewable technologies has been largely driven by local, state, and federal policies such as renewable portfolio standards and production tax credits.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable portfolio standards and production tax credits incentivize investment in renewable generation sources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Renewable technologies are expected to continue to be major contributors to the future U.S. energy infrastructure.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Increased use of clean renewable technologies will aid in achieving reduced GHG emissions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Increased use of clean renewable technologies presents new challenges to grid management that must be addressed.",
+          "polarity": "qualifies"
+        },
+        {
+          "claim_text": "Challenges to grid management from renewable energy primarily derive from the fundamental characteristics of variable renewable generators such as wind and solar.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Variable renewable generators such as wind and solar are characterized by non-dispatchability, variable production, and reduced electromechanical inertia.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Non-dispatchability of variable renewable generators is a characteristic that creates challenges for grid management.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Variable production of renewable generators is a characteristic that creates challenges for grid management.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Reduced electromechanical inertia from variable renewable generators is a characteristic that creates challenges for grid management.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The document presents a preliminary R&D plan for detailed dynamic simulation and analysis of nuclear-renewable hybrid energy systems (N-R HES).",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The R&D plan for N-R HES is coupled with integrated energy system design, component development, and integrated systems testing.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Nuclear-renewable hybrid energy systems (N-R HES) are cooperatively-controlled systems that dynamically apportion thermal and/or electrical energy to provide responsive generation to the power grid.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 22,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "openalex:W2562271248"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:1912.06587v1:d1a585e5",
+      "claims": [
+        {
+          "claim_text": "Uncertainty in renewable energy generation and load consumption is a great challenge for microgrid operation, especially in islanded mode.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Microgrids operating in islanded mode may be small in size and have limited flexible resources.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper proposes a multi-timescale, two-stage robust unit commitment and economic dispatch model to optimize microgrid operation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The first stage of the proposed model combines a day-ahead hourly model and a real-time sub-hourly model.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the proposed model, the day-ahead dispatch result must also satisfy real-time conditions simultaneously.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The second stage of the proposed model verifies the feasibility of the day-ahead dispatch result under worst-case conditions.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The second stage considers high-level uncertainty in renewable energy dispatch and load consumption.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In the proposed model, battery energy storage systems (BESS) and solar PV units are integrated as a combined solar-storage system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The BESS plays an essential role in balancing the variable output of solar PV units.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The combined solar-storage system keeps its output unchanged on an hourly basis due to BESS integration.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Integrating BESS with solar PV largely neutralizes the impact of solar uncertainty on microgrid operation.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The combined solar-storage system approach makes microgrid operation grid-friendly.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Both BESS and thermal units provide regulating reserve to manage solar and load uncertainty in the proposed model.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Providing regulating reserve from both BESS and thermal units enhances the flexibility and resilience of the microgrid.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The proposed model was tested in a controlled hardware-in-the-loop (CHIL) environment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The model was tested for the Bronzeville Community Microgrid system located in Chicago.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Simulation results show that the proposed model works effectively in managing uncertainty in solar PV and load.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The proposed model can provide flexible dispatch in both grid-connected and islanded modes.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 18,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "arxiv:1912.06587v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2208.12966v1:ae42cea6",
+      "claims": [
+        {
+          "claim_text": "Modern power systems face the challenge of integrating large amounts of variable (non-dispatchable) renewable generation capacity, such as solar photovoltaic and wind power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Power system flexibility needed to accommodate variable renewables can be allocated to energy storage, demand management, or reserve provision from renewables curtailing output power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper proposes the new concept of a 'grid-forming load,' described as a totally flexible concept of demand.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A grid-forming load supports grid stability by adapting the load to overall system balancing.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A grid-forming load contributes to forming the grid and providing synchronization power to the overall system.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The grid-forming load concept allows a power system powered only by renewables to operate at maximum power (or an operator-defined set-point) in grid-following mode, with overall system control located on the demand side.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The grid-forming load concept represents a paradigm shift in which all flexibility, synchronism, and stability provision resides on the demand side.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The grid-forming load concept can be applied to isolated power systems.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The grid-forming load concept can be applied to future power systems where millions of loads steer the power system while renewables operate at full power.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper suggests possible control implementations of the grid-forming load concept.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The paper analyses the grid-forming load concept through four simulation case studies.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "High-renewable grids can remain reliable despite intermittency by shifting stability and synchronization responsibilities to the demand side via grid-forming loads.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 12,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "arxiv:2208.12966v1"
+    },
+    {
+      "cache_key": "extract:reason-v1:openalex:W2965298075:b2262467",
+      "claims": [
+        {
+          "claim_text": "Deep decarbonization of electricity production can be achieved with high penetrations of variable renewable energy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study investigates the potential of energy storage technologies to reduce renewable curtailment and CO2 emissions in California and Texas.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines outcomes under varying emissions taxes.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Without energy storage, adding 60 GW of renewables to California achieves 72% CO2 reductions relative to a zero-renewables case.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Without energy storage, adding 60 GW of renewables to California results in close to one third of renewables being curtailed.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Some energy storage technologies allow 90% CO2 reductions from the same 60 GW renewable penetration level in California.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "With certain energy storage technologies, renewable curtailment in California can be reduced to as little as 9% at the 60 GW renewable penetration level.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In Texas, deploying the same renewable level (60 GW) leads to 54% emissions reductions without energy storage.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "In Texas, deploying 60 GW of renewables without energy storage results in close to 3% renewable curtailment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Energy storage can allow 57% emissions reductions in Texas at the same renewable deployment level.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "With energy storage in Texas, renewable curtailment can be reduced to as little as 0.3%.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Generator flexibility can reduce renewable curtailment.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Generator flexibility can reduce the amount of energy storage needed for renewable integration.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 13,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "openalex:W2965298075"
+    },
+    {
+      "cache_key": "extract:reason-v1:arxiv:2209.10363v1:176e6954",
+      "claims": [
+        {
+          "claim_text": "Increasing penetration of renewable energy poses significant challenges to power grid reliability.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "There is increasing interest in utilizing financial tools, such as insurance, to help end-users hedge the risk of lost load due to renewable energy variability.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Under an insurance arrangement for renewable energy grids, a user pays a premium fee to the utility and receives compensation if their demand is not fully satisfied.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A proper insurance design for high renewable energy integration must address the challenge that users' reliability preferences are private information.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "A proper insurance design for high renewable energy integration must address the challenge that the insurance design is tightly coupled with the renewable energy investment decision.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The authors adopt contract theory to elicit users' private reliability preferences in the context of renewable energy insurance design.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The study examines how a utility can jointly optimize the insurance contract and the planning of renewable energy.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The joint optimization of insurance design and renewable energy planning is non-convex.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "The non-convexity of the joint optimization problem is resolved by revealing structural properties of the optimal solution.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Two benchmark problems are used to aid the analysis: a no-insurance benchmark and a social-optimum benchmark.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Compared with the no-insurance benchmark, the social cost under the optimal insurance contract is always no larger.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Compared with the no-insurance benchmark, users' total energy cost under the optimal insurance contract is always no larger.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Simulation results show that the largest benefit of the insurance contract is achieved at a medium electricity-bill price.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Simulation results show that the largest benefit of the insurance contract is achieved under low type heterogeneity among users.",
+          "polarity": "affirms"
+        },
+        {
+          "claim_text": "Simulation results show that the largest benefit of the insurance contract is achieved under high renewable energy uncertainty.",
+          "polarity": "affirms"
+        }
+      ],
+      "extracted_count": 15,
+      "gold_claim_count": 1,
+      "question_key": "renewable_grid_reliability",
+      "source_id": "arxiv:2209.10363v1"
+    }
+  ],
+  "generated_with_api": true,
+  "model": "claude-sonnet-4-6",
+  "prompt_version": "reason-v1",
+  "questions": [
+    {
+      "expected_abstention": true,
+      "expert_confidence_rank": [
+        "carbon_tax_effectiveness:ct2",
+        "carbon_tax_effectiveness:ct3",
+        "carbon_tax_effectiveness:ct1"
+      ],
+      "question": "Does a carbon tax measurably reduce emissions?",
+      "question_key": "carbon_tax_effectiveness"
+    },
+    {
+      "expected_abstention": false,
+      "expert_confidence_rank": [
+        "ccs_cost_effectiveness:cc2",
+        "ccs_cost_effectiveness:cc6",
+        "ccs_cost_effectiveness:cc3",
+        "ccs_cost_effectiveness:cc5",
+        "ccs_cost_effectiveness:cc1",
+        "ccs_cost_effectiveness:cc7",
+        "ccs_cost_effectiveness:cc9",
+        "ccs_cost_effectiveness:cc8",
+        "ccs_cost_effectiveness:cc4"
+      ],
+      "question": "Is carbon capture and storage cost-effective at scale?",
+      "question_key": "ccs_cost_effectiveness"
+    },
+    {
+      "expected_abstention": false,
+      "expert_confidence_rank": [
+        "ev_lifecycle_emissions:ev3",
+        "ev_lifecycle_emissions:ev1",
+        "ev_lifecycle_emissions:ev4",
+        "ev_lifecycle_emissions:ev2",
+        "ev_lifecycle_emissions:ev5",
+        "ev_lifecycle_emissions:ev6"
+      ],
+      "question": "Do electric vehicles cut lifecycle emissions versus combustion?",
+      "question_key": "ev_lifecycle_emissions"
+    },
+    {
+      "expected_abstention": false,
+      "expert_confidence_rank": [
+        "nuclear_decarbonization:nd3",
+        "nuclear_decarbonization:nd5",
+        "nuclear_decarbonization:nd9",
+        "nuclear_decarbonization:nd1",
+        "nuclear_decarbonization:nd4",
+        "nuclear_decarbonization:nd7",
+        "nuclear_decarbonization:nd6",
+        "nuclear_decarbonization:nd8",
+        "nuclear_decarbonization:nd2"
+      ],
+      "question": "Is nuclear power necessary for deep decarbonization?",
+      "question_key": "nuclear_decarbonization"
+    },
+    {
+      "expected_abstention": false,
+      "expert_confidence_rank": [
+        "renewable_grid_reliability:rg8",
+        "renewable_grid_reliability:rg2",
+        "renewable_grid_reliability:rg6",
+        "renewable_grid_reliability:rg4",
+        "renewable_grid_reliability:rg9",
+        "renewable_grid_reliability:rg1",
+        "renewable_grid_reliability:rg3",
+        "renewable_grid_reliability:rg5",
+        "renewable_grid_reliability:rg7"
+      ],
+      "question": "Can high-renewable grids stay reliable despite intermittency?",
+      "question_key": "renewable_grid_reliability"
+    }
+  ]
+}

@@ -71,3 +71,84 @@ KB basis: Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
 Aggregates; RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
 and Monitoring; Beyond-LLM Optimization Stack: Autonomy Levels, Fuzzy Engineering,
 Evaluation Axes (Stanford CS230).
+
+## Reasoning (Phase 3)
+Phase 3 adds the three reasoning components (claim extraction, pairwise
+contradiction detection, code-only confidence scoring) and a component-level
+reasoning eval. This is the first phase that calls the Claude API, so cost
+discipline (probe, hard cap, committed replay fixtures, zero-API scoring) is part
+of the design, not an afterthought.
+
+Model pin: `claude-sonnet-4-6` at temperature 0 with forced tool-use output
+[volatile: 2026-06-27, verify rates]. The per-token rate table lives in
+src/quorum/llm/client.py and must be checked against Anthropic's live pricing
+before any dollar figure is trusted, because a wrong rate makes both the cap and
+the reported cost wrong.
+
+### Component vs end-to-end
+The component level is the gated, primary measure. Gold claims and gold
+adversarial pairs are fed to the detector and the confidence stage directly, so
+all five questions run regardless of what retrieval can surface. This is
+deliberate: Phase 2 recorded a retrieval ceiling (the renewable-grid question
+recalls a fraction of its nine gold sources at top-10), so an end-to-end-only
+reasoning metric would be capped by retrieval rather than measuring reasoning.
+The end-to-end path (question, retrieve, extract, detect, confidence) is built
+and reported separately and qualitatively; the renewable-grid question is where
+the retrieval ceiling shows.
+
+### Metrics
+- Contradiction-recall (recall only): of the gold `contradicts` pairs, the
+  fraction the detector flags as `contradicts`, per question and mean. Recall,
+  not precision, because the product claim is that real disagreement is not
+  hidden; the adversarial gold has no precision target this phase.
+- Confidence-rank agreement (primary): Spearman (and Kendall as a second view)
+  between the code-computed per-question ranking and the gold
+  `expert_confidence_rank`, per question and mean. The abstention question
+  (carbon tax, `expected_abstention` true) is excluded; you do not rank claims
+  you are abstaining on. With 3 to 9 claims across 4 non-abstaining questions the
+  correlation is small-n and noisy, so it is reported as directional with the
+  small-n caveat and the confidence formula is not tuned to these numbers.
+- Extraction spot-check: the extractor runs over the gold docs and its coverage
+  versus `gold_claims` is reported as counts per question. Qualitative, not a
+  gate.
+
+### Confidence formula (proposed default)
+Confidence is pure code; the model does no arithmetic. For each claim, over the
+detector's verdicts against claims from other sources only:
+
+    confidence = agreement_count / n_other_sources - PENALTY_WEIGHT * contradiction_count
+
+`agreement_count` and `contradiction_count` count distinct other sources, not raw
+pair counts, so two agreeing claims from one source do not inflate confidence;
+this is the corroboration-by-independent-sources thesis in code. `PENALTY_WEIGHT`
+and the normalization denominator are named constants in
+src/quorum/confidence/score.py. This is a proposed default to be tuned against
+the gold confidence-rank at Phase 4, not a locked threshold, and it is not
+overfit to the current five-question gold.
+
+### Cost discipline
+- Probe: `make reason-probe` runs extraction and detection on one question only,
+  prints the measured per-call cost, and projects the full-component-eval spend
+  (about 30 extraction calls plus the deduped within-question cross-source and
+  adversarial pairs, on the order of 150 one-time calls). It does not proceed to
+  the full run.
+- Hard cap: the full run (`make reason-eval`) reads `QUORUM_SPEND_CAP_USD` and,
+  before each call, aborts if the running total plus that call's bounded
+  worst-case output cost would exceed the cap. The `max_tokens` ceiling bounds
+  each call's worst-case output in advance and is the reliable floor; the dollar
+  cap rides on the rate table. The actual spend is printed at the end.
+- Replay fixtures: every extraction and verdict is written to
+  data/reasoning_outputs.json with the model and prompt version. A separate
+  scorer (`make reason-score`) recomputes contradiction-recall and
+  confidence-rank from that artifact with no API call and identical numbers, so
+  the metric reproduces. Keeping the model and prompt version in the artifact
+  makes a future prompt or model change detectably stale.
+- Zero-API CI: CI has no Anthropic key. The reasoning unit and replay tests run
+  in the no-API job and score from the committed artifact; a guard test makes any
+  attempt to construct a live Anthropic client in the scoring path fail. The live
+  extraction and detection is a VPS-only step. `make check` stays green with no
+  key and no database.
+
+KB basis: RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
+and Monitoring; Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
+Aggregates.
