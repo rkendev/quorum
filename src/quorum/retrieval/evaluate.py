@@ -29,6 +29,7 @@ from .sparse import N_SPARSE
 ROOT = Path(__file__).resolve().parents[3]
 GOLD_PATH = ROOT / "examples" / "quorum_v1" / "fixtures" / "golden_core_template.jsonl"
 RESULTS_PATH = ROOT / "data" / "retrieval_eval_results.json"
+SNAPSHOT_MANIFEST_PATH = ROOT / "data" / "snapshot_manifest.json"
 
 RECALL_K = (5, 10, 20)
 EVAL_TOP_K = 20
@@ -53,6 +54,13 @@ def recall_at_k(ranked_source_ids: list[str], gold_sources: list[str], k: int) -
     top = set(ranked_source_ids[:k])
     hit = sum(1 for g in gold_sources if g in top)
     return hit / len(gold_sources)
+
+
+def corpus_snapshot_id(path: Path = SNAPSHOT_MANIFEST_PATH) -> str | None:
+    """The frozen corpus snapshot id from the manifest, or None if absent."""
+    if not path.exists():
+        return None
+    return json.loads(path.read_text()).get("snapshot_id")
 
 
 def run_eval(
@@ -86,6 +94,7 @@ def run_eval(
             "recall_k": list(RECALL_K),
             "embedding_model": MODEL_NAME,
             "embedding_model_revision": MODEL_REVISION,
+            "corpus_snapshot_id": corpus_snapshot_id(),
         },
         "questions": questions,
     }
