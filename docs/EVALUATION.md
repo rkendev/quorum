@@ -149,6 +149,20 @@ overfit to the current five-question gold.
   extraction and detection is a VPS-only step. `make check` stays green with no
   key and no database.
 
+### Model pin (Sonnet vs Opus on the hard pairs)
+The Sonnet 4.6 run was honest but modest, weakest on the renewable-grid
+contradiction pairs. Switching the pin to Opus 4.8 is a one-line config change,
+so it was probed before deciding. Over the 14 gold `contradicts` pairs, Opus
+recall was 0.500 versus Sonnet 0.571 (Opus 0/3 on renewable-grid versus Sonnet
+1/3), at about 1.66 times the per-call cost (a full eval projects to about $1.62
+versus Sonnet's $0.918). Both models miss almost the same pairs and both label
+them `unrelated`: a shared scope-judgment behavior, not a capability gap Opus
+closes. The pin stays on `claude-sonnet-4-6`; the renewable weakness is a Phase 4
+prompt and label item (tighten the detector's scope guidance, or revisit those
+gold labels), not a model-tier swap. The client omits `temperature` for the Opus
+and Fable families (which reject sampling parameters), so the pin flip stays a
+one-line change if Phase 4 decides differently.
+
 KB basis: RAG Evaluation Pipeline and Hallucination Guardrails; GenAI Evaluation
 and Monitoring; Minimal RAG Evaluation Pipeline: Dataset, Three Metrics, Tracked
 Aggregates.
