@@ -1,0 +1,41 @@
+# Quorum Phase 4 eval thresholds (committed, locked).
+#
+# Baselines recomputed from the committed Phase 4 artifacts at entry (ab0f9d0):
+#   context_recall_at_10 mean   = 0.509   (data/retrieval_eval_results.json)
+#   confidence_rank_spearman    = 0.455   (data/reasoning_outputs.json + gold)
+#   confidence_rank_kendall     = 0.333   (companion view, report-only)
+#   contradiction_recall        = 1.000   (4 positives, all already caught)
+#
+# Floor rule: floor = baseline minus margin (margin = 0.05 absolute), rounded
+# down to a round number. context_recall_at_10: 0.509 - 0.05 = 0.459 -> 0.45.
+# This is regression-style protection (a locked floor below the current value),
+# not a quality target: the gate is green-by-construction on these frozen
+# artifacts and bites only when scorer code, the confidence formula, the gold,
+# or the artifacts change.
+#
+# Status per metric:
+#   gated   - recomputed and floored; below floor fails `make eval-gate`.
+#   report  - recomputed and printed; never fails the gate (noisy or
+#             non-discriminating on the thin gold).
+#   pending - reserved slot, not computed; gated at Phase 5 once generation
+#             exists.
+#
+# Only context-recall is gated in v1. confidence_rank_spearman and
+# contradiction_recall flip to gated after gold expansion (v1.1) stabilizes
+# them. citation_coverage and abstention_correctness are Phase 5 (generation).
+margin: 0.05
+metrics:
+  context_recall_at_10:
+    status: gated
+    floor: 0.45
+    baseline: 0.509
+  confidence_rank_spearman:
+    status: report
+    baseline: 0.455
+  contradiction_recall:
+    status: report
+    baseline: 1.000
+  citation_coverage:
+    status: pending
+  abstention_correctness:
+    status: pending
