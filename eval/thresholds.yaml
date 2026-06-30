@@ -5,9 +5,12 @@
 #   confidence_rank_spearman    = 0.455   (data/reasoning_outputs.json + gold)
 #   confidence_rank_kendall     = 0.333   (companion view, report-only)
 #   contradiction_recall        = 1.000   (4 positives, all already caught)
-# Phase 5a generation baseline (data/generation_outputs.json):
-#   citation_coverage           = 1.000   (37/37 cited-question assertions resolve)
+# Generation baseline (data/generation_outputs.json), regenerated at Phase 5b
+# under generate-v2 (house-style on the answer surface):
+#   citation_coverage           = 1.000   (39/39 cited-question assertions resolve)
 #   abstention_correctness      = 1.000   (5/5; carbon_tax abstains, rest answer)
+# The floor is unchanged (0.95): the house-style change is wording only, not a
+# grounding change, so coverage stays 1.000 by construction.
 #
 # Floor rule: floor = baseline minus margin (margin = 0.05 absolute), rounded
 # down to a round number. context_recall_at_10: 0.509 - 0.05 = 0.459 -> 0.45.

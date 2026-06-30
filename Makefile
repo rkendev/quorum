@@ -1,7 +1,9 @@
-.PHONY: check lattice precommit migrate ingest load label-generate label-import eval-retrieval sweep-mmr reason-probe reason-eval reason-score answer-probe answer answer-eval answer-score eval eval-gate
+.PHONY: check lattice precommit migrate ingest load label-generate label-import eval-retrieval sweep-mmr reason-probe reason-eval reason-score answer-probe answer answer-eval answer-score eval eval-gate serve
 check:
 	uv run ruff check .
 	uv run pytest -q
+serve:
+	uv run uvicorn quorum.api.app:app --host 0.0.0.0 --port 8080
 lattice:
 	uv run pytest tests/ -q
 precommit:

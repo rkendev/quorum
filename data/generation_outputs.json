@@ -10,7 +10,7 @@
       "dropped_assertions": 0,
       "mode": "component",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Does a carbon tax measurably reduce emissions?",
       "question_key": "carbon_tax_effectiveness",
       "token_usage": {}
@@ -29,7 +29,7 @@
           "source_ids": [
             "openalex:W3003344051"
           ],
-          "text": "One source affirms that CCS is the most promising strategy to mitigate anthropogenic CO2 emissions and can be deployed cost-effectively at large scale, especially when paired with revenue-generating uses like CO2-enhanced oil recovery (EOR)."
+          "text": "One source affirms that CCS is the most promising strategy to mitigate anthropogenic CO2 emissions and can be deployed cost-effectively at large scale, especially when paired with revenue-generating uses such as CO2-enhanced oil recovery."
         },
         {
           "source_ids": [
@@ -41,42 +41,47 @@
           "source_ids": [
             "openalex:W1807119897"
           ],
-          "text": "Natural gas combined cycle with CCS delivers the lowest levelised cost of electricity and lowest cost of CO2 avoided among low-carbon power options compared, beating renewables-plus-storage on cost."
+          "text": "Natural gas combined cycle with CCS delivers the lowest levelised cost of electricity and the lowest cost of CO2 avoided among low-carbon power options compared, beating renewables-plus-storage on cost."
         },
         {
           "source_ids": [
             "arxiv:1911.12331v1"
           ],
-          "text": "However, one source disputes the cost-effectiveness of CCS at scale in the power sector, finding that in a cost-optimised 2050 zero-carbon power system, CCS plays only a minor role because of its limited carbon-capture efficiency, with storage and renewables preferred instead."
+          "text": "However, one source disputes the cost-effectiveness of CCS at scale, finding that in a cost-optimised 2050 zero-carbon power system, CCS plays only a minor role because of its limited carbon-capture efficiency, with storage and renewables preferred instead. This directly contradicts the findings above."
         },
         {
           "source_ids": [
-            "openalex:W3003344051",
-            "arxiv:2308.08953v1",
             "openalex:W1807119897",
             "arxiv:1911.12331v1"
           ],
-          "text": "There is a direct disagreement between sources on CCS's role in future power systems: one finds CCS cost-competitive and central to decarbonization, while another finds it marginal in an optimised zero-carbon system."
+          "text": "There is a direct disagreement between sources: one finds CCS cost-effective and dominant among low-carbon power options, while another finds renewables and storage preferred over CCS in a cost-optimised zero-carbon system."
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.08953v1",
+            "arxiv:1911.12331v1"
+          ],
+          "text": "Similarly, one source affirms CCS is a cost-competitive component of European decarbonization, while another finds CCS plays only a minor role in a cost-optimised zero-carbon power system."
         },
         {
           "source_ids": [
             "openalex:W2509211279"
           ],
-          "text": "Regarding BECCS (bioenergy with CCS) specifically, one source argues that large-scale BECCS would require a net subsidy rather than paying for itself, and that mid-century climate mitigation under this approach becomes a net burden on general tax revenues."
+          "text": "Regarding bioenergy with CCS (BECCS) specifically, large-scale deployment would require a net subsidy rather than paying for itself, and mid-century climate mitigation under this approach becomes a net burden on general tax revenues."
         },
         {
           "source_ids": [
             "openalex:W2509211279",
-            "openalex:W3003344051",
-            "arxiv:2308.08953v1"
+            "openalex:W3003344051"
           ],
-          "text": "This directly contradicts the claim that CCS can be deployed cost-effectively at large scale, at least in the BECCS variant."
+          "text": "This assessment of BECCS as requiring subsidies stands in tension with the claim that CCS can be deployed cost-effectively at large scale."
         },
         {
           "source_ids": [
-            "openalex:W3111351785"
+            "openalex:W3111351785",
+            "arxiv:2308.08953v1"
           ],
-          "text": "BECCS deployment is essentially absent in practice, and current policy incentives do not cover its operating costs, indicating it is not yet cost-effective at scale without major policy reform."
+          "text": "BECCS deployment is essentially absent in practice, and current policy incentives do not cover its operating costs, indicating it is not yet cost-effective at scale without major policy reform. This conflicts with the characterization of CCS as a cost-competitive decarbonization component."
         },
         {
           "source_ids": [
@@ -96,13 +101,13 @@
       "dropped_assertions": 0,
       "mode": "component",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Is carbon capture and storage cost-effective at scale?",
       "question_key": "ccs_cost_effectiveness",
       "token_usage": {
-        "cost_usd": 0.017835,
-        "input_tokens": 1630,
-        "output_tokens": 863,
+        "cost_usd": 0.019647,
+        "input_tokens": 1844,
+        "output_tokens": 941,
         "replayed": false
       }
     },
@@ -114,26 +119,26 @@
           "source_ids": [
             "openalex:W2783169952"
           ],
-          "text": "Electrified drivetrains (such as PHEVs) outperform conventional gasoline vehicles in lifecycle greenhouse gas emissions across a wide range of usage scenarios."
+          "text": "Electrified drivetrains such as plug-in hybrid electric vehicles (PHEVs) outperform conventional gasoline vehicles in lifecycle greenhouse gas emissions across a wide range of usage scenarios."
         },
         {
           "source_ids": [
             "openalex:W2789310212",
             "openalex:W1136021865"
           ],
-          "text": "However, the emissions benefit of EVs over combustion vehicles is not guaranteed \u2014 it depends critically on the cleanliness of the electricity grid, with EVs only reducing emissions and pollution when a high share of the electricity mix is renewable."
+          "text": "However, the emissions benefit of EVs over combustion vehicles is not guaranteed; it depends heavily on the cleanliness of the electricity grid, with the advantage being reduced or eliminated where the grid is fossil-fuel heavy."
         },
         {
           "source_ids": [
             "openalex:W1136021865"
           ],
-          "text": "EV lifecycle emissions are dominated by the use phase and are substantially higher where the grid is fossil-fuel heavy, meaning the EV advantage over combustion vehicles depends on grid cleanliness."
+          "text": "EV lifecycle emissions are dominated by the use phase, and are substantially higher in regions with fossil-fuel-intensive electricity generation."
         },
         {
           "source_ids": [
             "openalex:W1136021865"
           ],
-          "text": "Battery manufacturing represents a large contributor to EV lifecycle emissions, imposing an upfront emissions burden relative to conventional combustion vehicles."
+          "text": "Battery manufacturing represents a large contributor to EV lifecycle emissions, creating an upfront emissions burden relative to combustion vehicles."
         },
         {
           "source_ids": [
@@ -153,13 +158,13 @@
       "dropped_assertions": 0,
       "mode": "component",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Do electric vehicles cut lifecycle emissions versus combustion?",
       "question_key": "ev_lifecycle_emissions",
       "token_usage": {
-        "cost_usd": 0.010461,
-        "input_tokens": 1282,
-        "output_tokens": 441,
+        "cost_usd": 0.010923,
+        "input_tokens": 1496,
+        "output_tokens": 429,
         "replayed": false
       }
     },
@@ -169,52 +174,39 @@
       "assertions": [
         {
           "source_ids": [
-            "openalex:W2414188854",
+            "openalex:W2414188854"
+          ],
+          "text": "Several studies conclude that nuclear power is not necessary for deep decarbonization. Deep decarbonization consistent with 2\u00b0C can be achieved primarily through energy efficiency, decarbonized energy carriers, and electrification, without singling out nuclear power as a required component."
+        },
+        {
+          "source_ids": [
             "openalex:W2302507476"
           ],
-          "text": "Multiple studies conclude that deep decarbonization is technically feasible without nuclear power, relying instead on energy efficiency, decarbonized energy carriers, and electrification."
+          "text": "Deep decarbonization by 2050 is technically feasible even without nuclear power, relying on efficiency, low-carbon electricity, and electrification."
         },
         {
           "source_ids": [
             "openalex:W3204304457"
           ],
-          "text": "A nearly 100% variable-renewable system with no new-build nuclear has been identified as the most cost-effective net-zero design, suggesting new nuclear is not necessary for deep decarbonization."
-        },
-        {
-          "source_ids": [
-            "openalex:W3204304457"
-          ],
-          "text": "New nuclear capacity is cost-effective only under narrow assumptions, such as very low cost and build time, no competing technologies, and no interconnector expansion."
-        },
-        {
-          "source_ids": [
-            "arxiv:2302.14515v3"
-          ],
-          "text": "Even under optimistic cost assumptions, the cost-efficient share of nuclear in a fully decarbonized European system is only about 10%, with grid infrastructure, flexible demand, and storage being preferred options."
+          "text": "A nearly 100% variable-renewable system with no new-build nuclear is the most cost-effective net-zero design, suggesting new nuclear is not necessary for deep decarbonization."
         },
         {
           "source_ids": [
             "openalex:W2580632453"
           ],
-          "text": "One study argues that nuclear power fails a full sustainability test and is incompatible with full renewable deployment, concluding that a nuclear-free renewable transition (as pursued in Germany) is the best approach."
+          "text": "Nuclear power fails the full sustainability test and is incompatible with full renewable deployment, making a nuclear-free renewable transition the preferred approach according to one source."
         },
         {
           "source_ids": [
             "openalex:W2808879560"
           ],
-          "text": "In contrast, nuclear power has been identified as an important option for a long-term low-carbon energy transition, with greater CO\u2082-reduction potential and lower avoided-CO\u2082 cost than coal with CCS."
-        },
-        {
-          "source_ids": [
-            "openalex:W2808879560"
-          ],
-          "text": "However, nuclear power's near-term market competitiveness is a major problem due to high investment costs and declining utilization rates."
+          "text": "On the other side, nuclear power is described as an important option for a long-term low-carbon energy transition, with greater CO2-reduction potential and lower avoided-CO2 cost than coal with carbon capture and storage."
         },
         {
           "source_ids": [
             "openalex:W3182143447"
           ],
-          "text": "In the Nigerian context specifically, nuclear power has been argued to play a key role in decarbonizing the power sector and ensuring reliable electricity supply."
+          "text": "Nuclear power is also characterized as playing a key role in decarbonizing the power sector and ensuring reliable electricity supply, at least in the Nigerian context."
         },
         {
           "source_ids": [
@@ -223,21 +215,39 @@
             "openalex:W2302507476",
             "openalex:W2580632453"
           ],
-          "text": "There is a direct disagreement between sources on whether nuclear is necessary: one source affirms nuclear's key role in decarbonization (in the Nigerian context), while others deny that nuclear is necessary, finding that renewable-based systems can achieve net-zero without it."
+          "text": "There is a direct disagreement between sources: one affirms nuclear is key for decarbonizing the power sector and reliable supply, while others deny it is necessary, arguing that renewable-based systems can achieve net-zero without new nuclear."
         },
         {
           "source_ids": [
             "openalex:W2808879560",
             "openalex:W2580632453"
           ],
-          "text": "There is also a disagreement between sources on nuclear's value as a low-carbon option: one source affirms nuclear's strong CO\u2082-reduction potential and role in the energy transition, while another argues it fails sustainability criteria and should be excluded in favor of full renewable deployment."
+          "text": "There is also a disagreement between sources on nuclear's value as a low-carbon option: one source affirms nuclear has strong CO2-reduction potential and lower avoided-CO2 cost than coal with CCS, while another denies nuclear passes the full sustainability test and argues it is incompatible with full renewable deployment."
         },
         {
           "source_ids": [
-            "openalex:W3204304457",
+            "openalex:W2808879560",
+            "openalex:W3204304457"
+          ],
+          "text": "There is a further disagreement on cost-effectiveness: one source affirms nuclear is a valuable long-term low-carbon option, while another finds that a nearly 100% variable-renewable system with no new nuclear is the most cost-effective net-zero design."
+        },
+        {
+          "source_ids": [
+            "openalex:W3204304457"
+          ],
+          "text": "Several qualifications temper both sides of the debate. New nuclear capacity is cost-effective only under narrow assumptions, specifically very low cost and build time, no competing technologies, and no interconnector expansion."
+        },
+        {
+          "source_ids": [
             "openalex:W2808879560"
           ],
-          "text": "Similarly, one source finds a 100% renewable system without new nuclear to be the most cost-effective net-zero design, while another affirms nuclear as an important long-term low-carbon option \u2014 a direct disagreement on nuclear's cost-effectiveness relative to alternatives."
+          "text": "In the near term, nuclear power's market competitiveness is a major problem due to high investment cost and declining utilization."
+        },
+        {
+          "source_ids": [
+            "arxiv:2302.14515v3"
+          ],
+          "text": "Even under optimistic cost assumptions, the cost-efficient share of nuclear in a fully decarbonized European system is only about 10%, with grid infrastructure, flexible demand, and storage being preferred over nuclear expansion."
         }
       ],
       "ceiling": null,
@@ -245,13 +255,13 @@
       "dropped_assertions": 0,
       "mode": "component",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Is nuclear power necessary for deep decarbonization?",
       "question_key": "nuclear_decarbonization",
       "token_usage": {
-        "cost_usd": 0.018168,
-        "input_tokens": 1581,
-        "output_tokens": 895,
+        "cost_usd": 0.019995,
+        "input_tokens": 1795,
+        "output_tokens": 974,
         "replayed": false
       }
     },
@@ -264,13 +274,13 @@
             "arxiv:2211.02196v1",
             "openalex:W2562271248"
           ],
-          "text": "High-renewable grids can remain reliable, but doing so requires complementary technologies and grid investments rather than renewables alone."
+          "text": "High-renewable grids can maintain reliability, but doing so requires complementary technologies and investments rather than simply adding more intermittent generation."
         },
         {
           "source_ids": [
             "openalex:W2962358788"
           ],
-          "text": "Distribution-system reliability under intermittent renewables can be rigorously assessed using established deterministic and probabilistic methods such as Monte Carlo simulation."
+          "text": "Distribution-system reliability under intermittent renewables can be rigorously assessed using established deterministic and probabilistic methods, such as Monte Carlo simulation."
         },
         {
           "source_ids": [
@@ -282,7 +292,7 @@
           "source_ids": [
             "arxiv:1912.06587v1"
           ],
-          "text": "Battery storage paired with solar PV under a robust dispatch model can largely neutralize the impact of solar intermittency, keeping high-renewable microgrid operation reliable and grid-friendly."
+          "text": "Battery storage paired with solar PV under a strong dispatch model can largely neutralize the impact of solar intermittency, keeping high-renewable microgrid operation reliable and grid-friendly."
         },
         {
           "source_ids": [
@@ -294,7 +304,7 @@
           "source_ids": [
             "openalex:W3088493749"
           ],
-          "text": "Standalone hybrid-renewable microgrids (PV/wind/battery energy storage systems) can ensure system reliability and energy security, though their cost of energy exceeds conventional grid prices."
+          "text": "Standalone hybrid-renewable microgrids combining PV, wind, and battery energy storage can ensure system reliability and energy security, though their cost of energy exceeds conventional grid prices."
         },
         {
           "source_ids": [
@@ -313,7 +323,7 @@
             "openalex:W2562271248",
             "arxiv:2208.12966v1"
           ],
-          "text": "There is a notable disagreement in the literature regarding whether a fully renewable grid is feasible without additional dispatchable resources: one source argues that the non-dispatchability of variable renewables poses a grid-management challenge requiring additional coordination (e.g., nuclear-renewable hybrid systems) to maintain reliable energy services, while another source affirms that with grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated."
+          "text": "There is a notable disagreement between two sources on whether a fully renewable grid is feasible without additional coordination. One source holds that the non-dispatchability of variable renewables poses a grid-management challenge requiring additional coordination, such as nuclear-renewable hybrid systems, to maintain reliable energy services. A second source, by contrast, affirms that with grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated."
         }
       ],
       "ceiling": null,
@@ -321,13 +331,13 @@
       "dropped_assertions": 0,
       "mode": "component",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Can high-renewable grids stay reliable despite intermittency?",
       "question_key": "renewable_grid_reliability",
       "token_usage": {
-        "cost_usd": 0.01482,
-        "input_tokens": 1490,
-        "output_tokens": 690,
+        "cost_usd": 0.015492,
+        "input_tokens": 1704,
+        "output_tokens": 692,
         "replayed": false
       }
     }
@@ -347,7 +357,7 @@
       "dropped_assertions": 0,
       "mode": "end_to_end",
       "model": "claude-sonnet-4-6",
-      "prompt_version": "generate-v1",
+      "prompt_version": "generate-v2",
       "question": "Can high-renewable grids stay reliable despite intermittency?",
       "question_key": "renewable_grid_reliability",
       "token_usage": {}
@@ -355,5 +365,5 @@
   },
   "generated_with_api": true,
   "model": "claude-sonnet-4-6",
-  "prompt_version": "generate-v1"
+  "prompt_version": "generate-v2"
 }

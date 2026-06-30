@@ -1,0 +1,36 @@
+# Quorum pgvector app: Postgres 16 + pgvector on a persistent volume, single
+# region. Deploy from the repo root: fly deploy -c deploy/fly.pgvector.toml
+# POSTGRES_PASSWORD is a Fly secret (`fly secrets set`), never committed here.
+# The corpus is seeded once after deploy via `make load` (see docs/RUNBOOK.md).
+
+app = "quorum-pgvector"
+primary_region = "iad"
+
+[build]
+  image = "pgvector/pgvector:pg16"
+
+[env]
+  POSTGRES_DB = "quorum"
+  POSTGRES_USER = "quorum"
+  PGDATA = "/var/lib/postgresql/data/pgdata"
+
+# Postgres listens on 5432, reachable from the API app over the private network
+# at quorum-pgvector.internal. Not exposed publicly.
+[[services]]
+  protocol = "tcp"
+  internal_port = 5432
+
+  [[services.ports]]
+    port = 5432
+
+# Durable storage for the corpus (documents, chunks, embeddings) and the
+# live_spend ledger. The volume must be created once before first deploy:
+#   fly volumes create pgdata --size 3 --region iad -a quorum-pgvector
+[mounts]
+  source = "pgdata"
+  destination = "/var/lib/postgresql/data"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"
+  cpus = 1
