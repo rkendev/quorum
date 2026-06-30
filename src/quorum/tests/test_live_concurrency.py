@@ -219,6 +219,94 @@ def test_precheck_refuses_when_only_a_partial_wave_fits(tmp_path, monkeypatch):
     assert "demo budget reached" in outcome.detail
 
 
+def test_per_request_cap_reserves_the_inflight_wave(tmp_path, monkeypatch):
+    # The fix: the per-request client cap is the remaining durable budget held back
+    # by (LIVE_CONCURRENCY - 1) worst-case calls, so a raced in-flight wave cannot
+    # push the request's actual spend past the remaining budget.
+    per_call = _per_call()
+    cap = 5.0
+    seed = cap - 2.0  # remaining = 2.0, comfortably above a full wave
+    factory, maker = _sqlite_factory(tmp_path)
+    with maker() as s:
+        spend.record_live_spend(s, question_key="seed", cost_usd=seed)
+
+    captured = {}
+
+    def _factory(cap_arg):
+        captured["cap"] = cap_arg
+        return _StubClient(cap_arg)
+
+    def _fake_live(question, *, client, session, **kw):
+        client.cumulative_cost_usd = 0.04
+        return answer_mod.Answer(
+            question_key="live:q",
+            question=question,
+            mode="end_to_end",
+            abstained=False,
+            confidence=0.5,
+            assertions=[answer_mod.Assertion("grounded", ["openalex:W1"])],
+        )
+
+    monkeypatch.setattr(answer_mod, "live_answer", _fake_live)
+    answer_mod.serve_answer(
+        NOVEL_Q,
+        api_key_present=True,
+        session_factory=factory,
+        spend_cap_usd=cap,
+        client_factory=_factory,
+    )
+    remaining = cap - seed
+    expected = remaining - (answer_mod.LIVE_CONCURRENCY - 1) * per_call
+    assert abs(captured["cap"] - expected) < 1e-9
+    assert captured["cap"] >= per_call - 1e-12  # widened pre-check keeps it positive
+
+
+def _install_fake_transport(client, *, cost_tokens):
+    """Give a live-mode client a fake SDK transport: fixed output usage, no input."""
+
+    class _Block:
+        type = "tool_use"
+        name = "emit_verdict"
+        input = {"verdict": "unrelated"}
+
+    class _Resp:
+        content = [_Block()]
+        usage = type("U", (), {"input_tokens": 0, "output_tokens": cost_tokens})()
+
+    class _Msgs:
+        def create(self, **kw):
+            time.sleep(0.01)  # hold the slot so the wave overlaps and races _check_cap
+            return _Resp()
+
+    client._client = type("C", (), {"messages": _Msgs()})()
+
+
+def test_client_cap_overshoot_is_bounded_by_one_inflight_wave():
+    # The per-call backstop is raced by at most LIVE_CONCURRENCY concurrent calls,
+    # so a shared client can overshoot its own cap by at most
+    # (LIVE_CONCURRENCY - 1) worst-case calls. That is exactly the amount
+    # serve_answer reserves, so the two together keep the durable total within cap.
+    from quorum.llm.client import DEFAULT_MODEL, RATES, LLMClient, SpendCapExceeded
+
+    n = answer_mod.LIVE_CONCURRENCY
+    max_tokens = 100
+    worst = max_tokens * RATES[DEFAULT_MODEL]["output_usd_per_token"]
+    cap = 5 * worst
+    client = LLMClient(model=DEFAULT_MODEL, max_tokens=max_tokens, spend_cap_usd=cap, api_key="x")
+    _install_fake_transport(client, cost_tokens=max_tokens)
+    tool = {"name": "emit_verdict"}
+
+    def call():
+        try:
+            client.complete_tool(system="s", user="u", tool=tool, cache_key="k", kind="detect")
+        except SpendCapExceeded:
+            pass
+
+    run_bounded([call for _ in range(n * 5)], limit=n)
+    assert client.cumulative_cost_usd > cap - worst  # it spent up to near the cap
+    assert client.cumulative_cost_usd <= cap + (n - 1) * worst + 1e-9  # overshoot bounded
+
+
 def test_precheck_allows_full_wave_and_records_actual_spend(tmp_path, monkeypatch):
     per_call = _per_call()
     cap = 5.0
