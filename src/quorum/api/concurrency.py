@@ -36,6 +36,7 @@ def run_bounded(thunks: list[Callable[[], T]], *, limit: int) -> list[T]:
         raise ValueError("limit must be >= 1")
     if not thunks:
         return []
+    # Every slot is overwritten before return (one per future), so no None leaks.
     results: list[T] = [None] * len(thunks)  # type: ignore[list-item]
     with ThreadPoolExecutor(max_workers=limit) as pool:
         futures = [pool.submit(thunk) for thunk in thunks]
