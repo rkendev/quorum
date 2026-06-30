@@ -149,6 +149,57 @@ def test_spend_cap_at_limit_disables_live_path(tmp_path, monkeypatch):
     assert "demo budget reached" in outcome.detail
 
 
+def test_live_pipeline_error_degrades_without_500_and_records_spend(tmp_path, monkeypatch):
+    # An unexpected mid-pipeline failure (e.g. model overload after retries, or a
+    # truncated tool response) must not 500 and must not lose already-incurred
+    # spend: the durable ledger records it and the endpoint degrades gracefully.
+    factory, maker = _sqlite_factory(tmp_path)
+
+    def _kaboom(question, *, client, session, **kw):
+        client.cumulative_cost_usd = 0.02  # spent on an extract/detect call already
+        raise ValueError("model overloaded after the SDK retries")
+
+    monkeypatch.setattr(answer_mod, "live_answer", _kaboom)
+
+    outcome = answer_mod.serve_answer(
+        NOVEL_Q,
+        api_key_present=True,
+        session_factory=factory,
+        spend_cap_usd=5.0,
+        client_factory=_StubClient,
+    )
+    assert outcome.source == "unavailable"
+    assert "errored" in outcome.detail
+    with maker() as s:
+        assert abs(spend.total_spend_usd(s) - 0.02) < 1e-9
+
+
+def test_live_cap_exceeded_midcall_reports_budget_and_records(tmp_path, monkeypatch):
+    # A cap hit partway through reports the budget reason (not a grounding
+    # abstention) and still persists the spend already incurred.
+    from quorum.llm.client import SpendCapExceeded
+
+    factory, maker = _sqlite_factory(tmp_path)
+
+    def _cap(question, *, client, session, **kw):
+        client.cumulative_cost_usd = 0.015
+        raise SpendCapExceeded("next call would breach the cap")
+
+    monkeypatch.setattr(answer_mod, "live_answer", _cap)
+
+    outcome = answer_mod.serve_answer(
+        NOVEL_Q,
+        api_key_present=True,
+        session_factory=factory,
+        spend_cap_usd=5.0,
+        client_factory=_StubClient,
+    )
+    assert outcome.source == "unavailable"
+    assert "demo budget reached" in outcome.detail
+    with maker() as s:
+        assert abs(spend.total_spend_usd(s) - 0.015) < 1e-9
+
+
 def test_live_path_records_spend_when_budget_available(tmp_path, monkeypatch):
     factory, maker = _sqlite_factory(tmp_path)
 

@@ -27,6 +27,7 @@ from sqlalchemy.orm import Session
 from ..confidence.score import score_claims
 from ..generate.answer import (
     ABSTAIN_NO_GROUNDED_EVIDENCE,
+    ABSTENTION_CONFIDENCE_THRESHOLD,
     GENERATE_PROMPT_VERSION,
     GENERATION_MODEL,
     Answer,
@@ -36,7 +37,7 @@ from ..generate.answer import (
     synthesize_answer,
 )
 from ..generate.score import GENERATION_ARTIFACT, load_generation_artifact
-from ..llm.client import LLMClient, SpendCapExceeded
+from ..llm.client import RATES, LLMClient, SpendCapExceeded
 from . import spend
 
 # Bounds on the live pipeline's fan-out, mirroring the reasoning end-to-end arm so
@@ -56,6 +57,19 @@ UNAVAILABLE_NO_DB = "live generation unavailable: corpus database not reachable"
 UNAVAILABLE_BUDGET = (
     "live generation unavailable: demo budget reached (gold questions still replay)"
 )
+UNAVAILABLE_LIVE_ERROR = (
+    "live generation unavailable: the pipeline errored (gold questions still replay)"
+)
+
+
+def worst_case_call_usd(model: str, max_tokens: int) -> float:
+    """Output-cost ceiling of one call, from the rate table and the token ceiling.
+
+    Computed directly so the pre-call budget check does not have to construct an
+    SDK client (and read the key) just to read a constant.
+    """
+    return max_tokens * RATES[model]["output_usd_per_token"]
+
 
 SourceFactory = Callable[[], "AbstractContextSession"]
 
@@ -193,17 +207,22 @@ def live_answer(
 
     # Preserve the 5a abstention threshold: synthesize_answer abstains in code when
     # max claim confidence does not clear the threshold, before any generation call.
-    if question_confidence(score_claims(claims, verdicts)) <= 0.0:
+    confidence = question_confidence(score_claims(claims, verdicts))
+    if confidence <= ABSTENTION_CONFIDENCE_THRESHOLD:
         return abstention_answer(
             qk,
             question,
             mode="end_to_end",
             reason=ABSTAIN_NO_GROUNDED_EVIDENCE,
-            confidence=0.0,
+            confidence=round(confidence, 4),
         )
 
     try:
         return synthesize_answer(question, qk, claims, verdicts, client=client, mode="end_to_end")
+    except SpendCapExceeded:
+        # A cap hit is a budget condition, not a grounding one: let it surface so
+        # the caller reports "demo budget reached", not an abstention.
+        raise
     except RuntimeError:
         # Grounding removed every assertion (or the call truncated): the 5a
         # invariant raises rather than emit a contentless answer. On the live
@@ -262,7 +281,7 @@ def serve_answer(
 
     try:
         with session_factory() as session:
-            projected = _build_client(spend_cap_usd).worst_case_next_cost_usd()
+            projected = worst_case_call_usd(model, max_tokens)
             state = spend.budget_state(
                 session, spend_cap_usd=spend_cap_usd, projected_call_usd=projected
             )
@@ -276,28 +295,52 @@ def serve_answer(
             try:
                 ans = live_answer(question, client=client, session=session)
             except SpendCapExceeded:
+                # The cap tripped partway through; persist what was spent and
+                # report the budget reason.
                 _record(session, client, _live_question_key(question))
                 return AnswerOutcome("unavailable", None, detail=UNAVAILABLE_BUDGET)
+            except Exception:
+                # Any other live failure (model overload after the SDK retries, a
+                # truncated/unparseable tool response, etc.) must never 500 and
+                # must never lose already-incurred spend: persist what the client
+                # accrued, then degrade gracefully. A DB error here is handled by
+                # the outer SQLAlchemyError branch.
+                _record(session, client, _live_question_key(question))
+                return AnswerOutcome("unavailable", None, detail=UNAVAILABLE_LIVE_ERROR)
             _record(session, client, ans.question_key)
             return AnswerOutcome("live", ans)
     except SQLAlchemyError:
-        # Corpus database not reachable: never a 500, just the unavailable shape.
+        # Corpus database not reachable (or it dropped mid-request): never a 500,
+        # just the unavailable shape.
         return AnswerOutcome("unavailable", None, detail=UNAVAILABLE_NO_DB)
 
 
 def _record(session: Session, client: LLMClient, question_key: str) -> None:
-    """Persist this request's actual live spend into the durable ledger."""
+    """Persist this request's actual live spend into the durable ledger.
+
+    Best-effort: a failed write must not mask the answer or turn an already
+    graceful path into a 500. A DB outage at record time is re-raised so the
+    outer SQLAlchemyError branch can report it; any other write failure is
+    swallowed after rolling back, since the spend total is advisory, not a
+    correctness invariant of the response.
+    """
     if client.cumulative_cost_usd <= 0:
         return
+    from sqlalchemy.exc import SQLAlchemyError
+
     input_tokens = sum(c.input_tokens for c in client.calls if not c.replayed)
     output_tokens = sum(c.output_tokens for c in client.calls if not c.replayed)
-    spend.record_live_spend(
-        session,
-        question_key=question_key,
-        cost_usd=client.cumulative_cost_usd,
-        input_tokens=input_tokens,
-        output_tokens=output_tokens,
-    )
+    try:
+        spend.record_live_spend(
+            session,
+            question_key=question_key,
+            cost_usd=client.cumulative_cost_usd,
+            input_tokens=input_tokens,
+            output_tokens=output_tokens,
+        )
+    except SQLAlchemyError:
+        session.rollback()
+        raise
 
 
 @contextmanager
