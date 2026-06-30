@@ -29,7 +29,7 @@ The stack is two services on one internal compose network
 - `api`: the FastAPI app serving `/answer` and `/healthz`, built from
   `deploy/Dockerfile`. The pinned embedding model is baked into the image, so
   query embedding and `make load` run offline. Published only to
-  `127.0.0.1:8080`; the host's nginx proxies to it.
+  `127.0.0.1:8080`; the host's Caddy proxies to it.
 
 ## V1. Secrets: the VPS-local `.env` (never committed)
 
@@ -54,12 +54,17 @@ unset the durable cap cannot be enforced.
 ## V2. Inspect, then bring the stack up
 
 Inspect first: confirm what reverse proxy is running and which of :80/:443 are
-free (this host runs nginx for other demos), list existing sslip.io vhosts, and
-check free RAM (stop an idle docker stack if memory is tight). Choose the Quorum
-host, for example `quorum.85-215-55-99.sslip.io`.
+free, list existing sslip.io vhosts, and check free RAM (stop an idle docker stack
+if memory is tight). On this VPS the front is Caddy (it owns :80/:443 and fronts
+the other sslip.io demos); pick the Quorum host, for example
+`quorum.85-215-55-99.sslip.io`.
+
+`--env-file .env` is required: compose looks for the interpolation env file next to
+the compose file (`deploy/`), not at the repo root, so the `${POSTGRES_*}`
+references resolve to blanks without it.
 
 ```bash
-docker compose -f deploy/docker-compose.prod.yml up -d --build
+docker compose --env-file .env -f deploy/docker-compose.prod.yml up -d --build
 ```
 
 The `db` service comes up healthy first (`depends_on: condition:
@@ -73,8 +78,9 @@ chunks, embeddings, and indexes from the frozen `data/corpus_snapshot.jsonl` wit
 the baked embedding revision and no network call, and it is idempotent.
 
 ```bash
-docker compose -f deploy/docker-compose.prod.yml exec api uv run alembic upgrade head
-docker compose -f deploy/docker-compose.prod.yml exec api \
+docker compose --env-file .env -f deploy/docker-compose.prod.yml exec api \
+  uv run alembic upgrade head
+docker compose --env-file .env -f deploy/docker-compose.prod.yml exec api \
   uv run quorum-ingest --from-snapshot data/corpus_snapshot.jsonl
 ```
 
@@ -82,22 +88,23 @@ docker compose -f deploy/docker-compose.prod.yml exec api \
 inside the api container, which has the snapshot, the migrations, and the baked
 model.)
 
-## V4. Wire the public front (nginx vhost + TLS)
+## V4. Wire the public front (Caddy vhost + auto-TLS)
 
-Reuse the host's existing nginx; do not rip it out or fight it for ports. Install
-the committed vhost template and obtain the cert.
+Reuse the host's existing Caddy; do not rip it out or fight it for ports. Caddy
+owns :80/:443 and obtains/renews the Let's Encrypt cert automatically, so there is
+no certbot step. Append the committed `deploy/Caddyfile` block (substituting the
+chosen host) to the host's `/etc/caddy/Caddyfile`, validate, and reload.
 
 ```bash
-# Replace QUORUM_HOST in the template with the chosen sslip.io host.
-sudo cp deploy/nginx/quorum.conf /etc/nginx/sites-available/quorum.conf
-sudo sed -i "s/QUORUM_HOST/quorum.85-215-55-99.sslip.io/g" \
-  /etc/nginx/sites-available/quorum.conf
-sudo ln -sf /etc/nginx/sites-available/quorum.conf /etc/nginx/sites-enabled/quorum.conf
-sudo nginx -t && sudo systemctl reload nginx
-
-# Issue the cert and let certbot rewrite the vhost for 443.
-sudo certbot --nginx -d quorum.85-215-55-99.sslip.io
+# Append the Quorum vhost block to the existing Caddyfile.
+sudo tee -a /etc/caddy/Caddyfile < deploy/Caddyfile
+sudo caddy validate --config /etc/caddy/Caddyfile
+sudo systemctl reload caddy
 ```
+
+If the host uses nginx instead, `deploy/nginx/quorum.conf` is the equivalent
+template (`certbot --nginx -d <host>` for the cert). On this VPS the front is
+Caddy.
 
 ## V5. Live verification checklist
 
@@ -136,13 +143,13 @@ verification output and send it back as the deploy confirmation.
 
 ```bash
 # Stop the stack, KEEP the data volume (corpus + spend ledger survive).
-docker compose -f deploy/docker-compose.prod.yml down
+docker compose --env-file .env -f deploy/docker-compose.prod.yml down
 
 # Bring it back unchanged.
-docker compose -f deploy/docker-compose.prod.yml up -d
+docker compose --env-file .env -f deploy/docker-compose.prod.yml up -d
 
 # Reset the demo budget deliberately (truncate the durable ledger).
-docker compose -f deploy/docker-compose.prod.yml exec db \
+docker compose --env-file .env -f deploy/docker-compose.prod.yml exec db \
   psql -U quorum -d quorum -c 'TRUNCATE live_spend'
 ```
 
