@@ -310,16 +310,26 @@ def serve_answer(
             # the per-call cap in the client is raced by an in-flight wave. So the
             # pre-launch check reserves room for a whole worst-case wave before any
             # live call starts: a burst cannot push the durable total past the cap.
-            projected = LIVE_CONCURRENCY * worst_case_call_usd(model, max_tokens)
+            per_call = worst_case_call_usd(model, max_tokens)
+            projected = LIVE_CONCURRENCY * per_call
             state = spend.budget_state(
                 session, spend_cap_usd=spend_cap_usd, projected_call_usd=projected
             )
             if not state.live_allowed:
                 return AnswerOutcome("unavailable", None, detail=UNAVAILABLE_BUDGET)
 
-            # The per-call cap on this request's client is the remaining durable
-            # budget, so a multi-call pipeline aborts before it can breach the cap.
-            per_request_cap = state.remaining_usd
+            # The per-call cap on this client is the remaining durable budget, held
+            # back by one in-flight wave minus one call. The client's pre-call check
+            # is raced by up to LIVE_CONCURRENCY concurrent calls, so it can overshoot
+            # its own cap by at most (LIVE_CONCURRENCY - 1) worst-case calls; reserving
+            # exactly that much keeps the request's actual spend within the remaining
+            # durable budget, so a concurrent burst cannot breach the durable cap. The
+            # widened pre-check above guarantees this stays >= one call's worth. With
+            # no cap configured remaining is None (unbounded) and no reserve applies.
+            remaining = state.remaining_usd
+            per_request_cap = (
+                remaining - (LIVE_CONCURRENCY - 1) * per_call if remaining is not None else None
+            )
             client = _build_client(per_request_cap)
             try:
                 ans = live_answer(question, client=client, session=session)
