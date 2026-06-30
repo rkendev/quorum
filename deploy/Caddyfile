@@ -1,0 +1,19 @@
+# Quorum vhost for the host's existing Caddy (the proxy that already owns :80 and
+# :443 and fronts the other sslip.io demos on this VPS). Caddy obtains and renews
+# the Let's Encrypt cert automatically, so there is no certbot step.
+#
+# This is the front actually used for the VPS self-host (see ADR-0009 and
+# docs/RUNBOOK.md). `deploy/nginx/quorum.conf` is kept as the equivalent template
+# for a host that fronts with nginx instead; on this VPS the front is Caddy.
+#
+# Install (Part B): append this block to the host's /etc/caddy/Caddyfile,
+# substituting the chosen sslip.io host, then `caddy validate` and reload:
+#   caddy validate --config /etc/caddy/Caddyfile
+#   systemctl reload caddy
+#
+# No secrets live here.
+
+quorum.85-215-55-99.sslip.io {
+	reverse_proxy 127.0.0.1:8080
+	encode gzip
+}
