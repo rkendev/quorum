@@ -33,6 +33,7 @@ quorum-retrieve = "quorum.retrieval.cli:main"
 quorum-eval-retrieval = "quorum.retrieval.evaluate:main"
 quorum-sweep-mmr = "quorum.retrieval.sweep:main"
 quorum-reason = "quorum.reasoning.cli:main"
+quorum-answer = "quorum.generate.cli:main"
 quorum-eval = "quorum.eval.harness:main"
 
 [build-system]

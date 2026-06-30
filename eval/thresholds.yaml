@@ -5,13 +5,16 @@
 #   confidence_rank_spearman    = 0.455   (data/reasoning_outputs.json + gold)
 #   confidence_rank_kendall     = 0.333   (companion view, report-only)
 #   contradiction_recall        = 1.000   (4 positives, all already caught)
+# Phase 5a generation baseline (data/generation_outputs.json):
+#   citation_coverage           = 1.000   (37/37 cited-question assertions resolve)
+#   abstention_correctness      = 1.000   (5/5; carbon_tax abstains, rest answer)
 #
 # Floor rule: floor = baseline minus margin (margin = 0.05 absolute), rounded
 # down to a round number. context_recall_at_10: 0.509 - 0.05 = 0.459 -> 0.45.
-# This is regression-style protection (a locked floor below the current value),
-# not a quality target: the gate is green-by-construction on these frozen
-# artifacts and bites only when scorer code, the confidence formula, the gold,
-# or the artifacts change.
+# citation_coverage: 1.000 - 0.05 = 0.95 (already round). This is regression-style
+# protection (a locked floor below the current value), not a quality target: the
+# gate is green-by-construction on these frozen artifacts and bites only when
+# scorer code, the confidence formula, the gold, or the artifacts change.
 #
 # Status per metric:
 #   gated   - recomputed and floored; below floor fails `make eval-gate`.
@@ -20,9 +23,10 @@
 #   pending - reserved slot, not computed; gated at Phase 5 once generation
 #             exists.
 #
-# Only context-recall is gated in v1. confidence_rank_spearman and
-# contradiction_recall flip to gated after gold expansion (v1.1) stabilizes
-# them. citation_coverage and abstention_correctness are Phase 5 (generation).
+# context-recall and citation_coverage are gated in v1. confidence_rank_spearman
+# and contradiction_recall flip to gated after gold expansion (v1.1) stabilizes
+# them. abstention_correctness is report-only at one gold positive (carbon_tax);
+# it flips to gated at gold expansion once there is more than one abstention case.
 margin: 0.05
 metrics:
   context_recall_at_10:
@@ -36,6 +40,9 @@ metrics:
     status: report
     baseline: 1.000
   citation_coverage:
-    status: pending
+    status: gated
+    floor: 0.95
+    baseline: 1.000
   abstention_correctness:
-    status: pending
+    status: report
+    baseline: 1.000
