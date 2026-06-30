@@ -176,6 +176,37 @@ def test_synthesize_raises_on_empty_tool_output():
         )
 
 
+def test_synthesize_raises_when_all_assertions_dropped():
+    # The model emits assertions but every one is ungrounded, so grounding
+    # removes them all. That must surface, not commit a confident answer that
+    # grounds nothing (which the coverage floor cannot catch).
+    rows = {r.question_key: r for r in load_gold_rows()}
+    row = rows["ev_lifecycle_emissions"]
+
+    class UngroundedClient:
+        model = harness.PINNED_GENERATE_MODEL
+        prompt_version = harness.PINNED_GENERATE_PROMPT_VERSION
+        max_tokens = 2048
+        calls: list = []
+
+        def complete_tool(self, **kwargs):
+            return {
+                "assertions": [
+                    {"text": "fabricated", "source_ids": ["openalex:GHOST"]},
+                    {"text": "uncited", "source_ids": []},
+                ]
+            }
+
+    with pytest.raises(RuntimeError, match="failed the grounding invariant"):
+        synthesize_answer(
+            row.question,
+            row.question_key,
+            row.gold_claims,
+            _agreeing_verdicts(row.gold_claims),
+            client=UngroundedClient(),
+        )
+
+
 # --- abstention threshold is structural, not tuned ------------------------
 
 

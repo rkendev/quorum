@@ -277,14 +277,24 @@ def synthesize_answer(
     raw_assertions = result.get("assertions", [])
     kept, dropped = _enforce_grounding(raw_assertions, resolvable)
 
-    # An answerable question that yields no assertions and dropped none is not a
-    # real answer: the forced tool call came back empty, which in practice means
-    # the response was truncated at max_tokens mid-call. Surface it loudly rather
-    # than committing a confident-looking but empty answer.
-    if not raw_assertions:
+    # A non-abstaining answer that grounds nothing is not a real answer, and the
+    # coverage floor cannot catch it (it contributes zero assertions, so it reads
+    # as vacuously covered). Surface it loudly rather than commit a confident
+    # answer with no grounded content. Two ways it happens:
+    #   - empty tool result: the forced call came back with no assertions, in
+    #     practice a response truncated at max_tokens mid-call.
+    #   - all dropped: the model emitted assertions but every one cited nothing or
+    #     a source outside the supplied claims, so grounding removed them all.
+    if not kept:
+        if not raw_assertions:
+            raise RuntimeError(
+                f"generation for {question_key!r} returned no assertions; the call was "
+                f"likely truncated at max_tokens={client.max_tokens}. Raise --max-tokens and retry."
+            )
         raise RuntimeError(
-            f"generation for {question_key!r} returned no assertions; the call was "
-            f"likely truncated at max_tokens={client.max_tokens}. Raise --max-tokens and retry."
+            f"generation for {question_key!r} emitted {dropped} assertions but every one "
+            "failed the grounding invariant (uncited or outside the supplied claims); "
+            "no grounded answer could be formed."
         )
 
     usage: dict[str, Any] = {}
