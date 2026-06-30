@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import json
 import os
+import threading
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
@@ -124,6 +125,10 @@ class LLMClient:
     cumulative_cost_usd: float = field(default=0.0, init=False)
     calls: list[ToolCall] = field(default_factory=list, init=False)
     _client: Any = field(default=None, init=False, repr=False)
+    # Guards the spend accumulator and the call log so the live path can fan out
+    # concurrent calls on one shared client without losing or double-counting
+    # cost. The SDK call itself runs outside the lock so calls stay parallel.
+    _lock: Any = field(default_factory=threading.Lock, init=False, repr=False)
 
     def __post_init__(self) -> None:
         if self.spend_cap_usd is None:
@@ -189,10 +194,12 @@ class LLMClient:
             if cache_key not in self.replay:
                 raise KeyError(f"replay store has no entry for {cache_key!r}")
             stored = self.replay[cache_key]
-            self.calls.append(ToolCall(kind, cache_key, 0, 0, 0.0, replayed=True))
+            with self._lock:
+                self.calls.append(ToolCall(kind, cache_key, 0, 0, 0.0, replayed=True))
             return dict(stored)
 
-        self._check_cap()
+        with self._lock:
+            self._check_cap()
         kwargs: dict[str, Any] = dict(
             model=self.model,
             max_tokens=self.max_tokens,
@@ -207,10 +214,13 @@ class LLMClient:
         parsed = parse_tool_use(response.content, tool_name)
         usage = response.usage
         cost = call_cost_usd(usage.input_tokens, usage.output_tokens, self.model)
-        self.cumulative_cost_usd += cost
-        self.calls.append(
-            ToolCall(kind, cache_key, usage.input_tokens, usage.output_tokens, cost, replayed=False)
-        )
+        with self._lock:
+            self.cumulative_cost_usd += cost
+            self.calls.append(
+                ToolCall(
+                    kind, cache_key, usage.input_tokens, usage.output_tokens, cost, replayed=False
+                )
+            )
         return parsed
 
     def cost_summary(self) -> dict[str, Any]:
