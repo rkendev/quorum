@@ -1,4 +1,4 @@
-.PHONY: check lattice precommit migrate ingest load label-generate label-import eval-retrieval sweep-mmr reason-probe reason-eval reason-score eval eval-gate
+.PHONY: check lattice precommit migrate ingest load label-generate label-import eval-retrieval sweep-mmr reason-probe reason-eval reason-score answer-probe answer answer-eval answer-score eval eval-gate
 check:
 	uv run ruff check .
 	uv run pytest -q
@@ -26,6 +26,14 @@ reason-eval:
 	uv run quorum-reason eval
 reason-score:
 	uv run quorum-reason score-only
+answer-probe:
+	uv run quorum-answer probe
+answer:
+	uv run quorum-answer ask
+answer-eval:
+	uv run quorum-answer run
+answer-score:
+	uv run quorum-answer score
 eval:
 	uv run quorum-eval report
 eval-gate:

@@ -270,3 +270,96 @@ report-only metrics.
 `make eval-gate` runs in the existing no-key, no-database job alongside the unit
 and lattice tests. It recomputes from the committed artifacts, so CI never calls
 the model or stands up Postgres. The build and integration jobs are unchanged.
+
+## Generation and abstention (Phase 5a)
+Phase 5a adds the generation surface: a citation-grounded answer step and a
+code-driven abstention, plus the two generation-dependent metrics wired into the
+Phase 4 harness. It is a paid-API phase, kept spend-bounded; the metrics
+recompute from a committed artifact at zero cost thereafter.
+
+### The generation step
+`quorum.generate` takes a question and its reasoned context (the claims with
+source_ids, the cross-source contradiction verdicts, and the pure-code confidence
+score) and produces a structured answer: the answer text decomposed into atomic
+assertions, each carrying the source_id(s) it is grounded in, an `abstained`
+flag, and the confidence value. The model is the pinned `claude-sonnet-4-6` at
+temperature 0 through the existing `quorum.llm` client; the prompt version is
+`generate-v1`, recorded on the output so a future prompt or model change is
+detectably stale. Component generation is primary: each gold question is fed its
+gold reasoned context directly (gold claims plus the committed verdicts from
+data/reasoning_outputs.json), so every answerable question exercises the metrics
+regardless of the retrieval ceiling, and only the generation call is new spend.
+
+### Grounding invariant (enforced in code, not trusted to the model)
+A non-abstaining answer keeps only assertions that carry at least one source_id
+and whose every source_id resolves to a supplied claim's source. Assertions that
+cite nothing, or cite a source outside the supplied claims, are dropped, and the
+dropped count is recorded on the answer; a fact outside the reasoned context is
+never admitted. An empty tool result (the symptom of a response truncated at
+max_tokens) is raised loudly rather than committed as an empty answer.
+
+### Abstention threshold (value and rationale, untuned)
+A question is answered only if its locked confidence score clears the threshold
+constant `ABSTENTION_CONFIDENCE_THRESHOLD = 0.0`, read as: the question's best
+claim must have strictly positive cross-source corroboration (max claim
+confidence > 0). The value is the confidence formula's natural zero, the point at
+which no independent source corroborates a claim net of the contradiction
+penalty. It is structural, not fitted to the single gold abstention case: a
+single-source question can never exceed it, because n_other_sources is 0 for every
+claim and the agreement term is forced to 0. The gold carbon_tax question is
+exactly that case (one gold source, max claim confidence 0.000), so it abstains;
+the four multi-source questions clear the zero (0.286 to 0.833) and answer. The
+confidence formula stays locked; the threshold only reads it, and it is not tuned
+to carbon_tax.
+
+### Component vs end-to-end, and the renewable honest ceiling
+Component generation is the primary, gated arm. The end-to-end (retrieval-fed)
+arm is reported separately, and the renewable-grid question is its honest-ceiling
+demonstration: Phase 2 retrieval reaches none of its nine gold sources at top-10
+(0/9), so the system has no grounded evidence and abstains with "insufficient
+grounded evidence" rather than answering from ungrounded context. That abstention
+is driven by the committed retrieval artifact and the gold, so it recomputes with
+no API call. An answerable end-to-end path is deferred to a later phase; component
+is where the metrics live this phase.
+
+### The two metrics, recomputed from the artifact
+The full run writes data/generation_outputs.json keyed by question, recording the
+model, prompt version, the structured answer, the abstained flag, the confidence,
+and the token usage. Both scorers read the answers from that artifact and reload
+the truth (the corpus source ids from the frozen snapshot, the abstention labels
+from the gold), so the numbers reproduce with no API and no database.
+
+- citation-coverage (gated): over the cited (non-abstaining component) questions,
+  the fraction of answer assertions whose every source_id resolves to a real
+  corpus source. Measured baseline 1.000 (37/37), so the floor is 1.000 minus the
+  0.05 margin = 0.95, recorded in eval/thresholds.yaml the same way as
+  context-recall. Because generation drops ungrounded assertions, the committed
+  artifact is 1.000 by construction; the floor is a live regression target that
+  bites if a future generation run admits an uncited or fabricated citation.
+- abstention-correctness (report-only): the system abstains on carbon_tax
+  (expected_abstention true) and answers the rest; baseline 1.000 (5/5). It stays
+  report-only at one gold positive and flips to gated at gold expansion, once
+  there is more than one abstention case to discriminate on.
+
+### Spend discipline (probe-bounded, then zero)
+`make answer-probe` generates one answerable question, measures its cost, projects
+the full run (the answerable count, the only calls the run makes), and stops. The
+full run (`make answer-eval`) honors QUORUM_SPEND_CAP_USD (it aborts before a
+breaching call) and the per-call max_tokens ceiling. The committed run spent about
+six cents over four live generation calls; everything downstream (`make eval`,
+`make eval-gate`, `make answer-score`, `make answer` with `--replay`) recomputes
+from the committed artifact at zero cost. The one-time generation run is not in
+CI; it is a gated manual/VPS step, and the no-API guard keeps CI from ever calling
+the model.
+
+### Gate status
+The gate stays forward-looking regression protection, green-by-construction on the
+frozen artifacts. citation-coverage now adds a live regression target on
+generation: the gate fails if coverage drops below 0.95, and it fails on a stale
+or missing generation artifact (wrong or absent model/prompt version) the same way
+the reasoning and retrieval arms already do.
+
+### MCP restraint
+This phase introduces no external tool surface, so no `.mcp.json` is added;
+docs/adr/ADR-0007 records the deliberate restraint and points back to the
+ADR-0006 triggers that would justify one.

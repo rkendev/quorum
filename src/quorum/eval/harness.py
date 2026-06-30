@@ -27,6 +27,9 @@ from typing import Any, Optional
 
 import yaml
 
+from ..generate.answer import GENERATE_PROMPT_VERSION as PINNED_GENERATE_PROMPT_VERSION
+from ..generate.answer import GENERATION_MODEL as PINNED_GENERATE_MODEL
+from ..generate.score import score_generation
 from ..ingest.embeddings import MODEL_NAME as PINNED_EMBED_MODEL
 from ..ingest.embeddings import MODEL_REVISION as PINNED_EMBED_REVISION
 from ..llm.client import DEFAULT_MODEL as PINNED_CLAUDE_MODEL
@@ -37,6 +40,7 @@ from ..retrieval.evaluate import score_artifact
 ROOT = Path(__file__).resolve().parents[3]
 RETRIEVAL_ARTIFACT = ROOT / "data" / "retrieval_eval_results.json"
 REASONING_ARTIFACT = ROOT / "data" / "reasoning_outputs.json"
+GENERATION_ARTIFACT = ROOT / "data" / "generation_outputs.json"
 SNAPSHOT_MANIFEST = ROOT / "data" / "snapshot_manifest.json"
 THRESHOLDS_PATH = ROOT / "eval" / "thresholds.yaml"
 
@@ -80,7 +84,9 @@ class MetricRow:
     note: str = ""
 
 
-def _metric_value(key: str, recall: dict, reasoning: dict) -> Optional[float]:
+def _metric_value(
+    key: str, recall: dict, reasoning: dict, generation: Optional[dict]
+) -> Optional[float]:
     """The recomputed value for a metric key, or None if not yet computed."""
     if key == "context_recall_at_10":
         return recall["mean"][PRIMARY_RECALL_K]
@@ -88,7 +94,12 @@ def _metric_value(key: str, recall: dict, reasoning: dict) -> Optional[float]:
         return reasoning["confidence_rank"]["spearman_mean"]
     if key == "contradiction_recall":
         return reasoning["contradiction_recall"]["mean"]
-    # citation_coverage, abstention_correctness: reserved, not computed.
+    if generation is not None:
+        if key == "citation_coverage":
+            return generation["citation_coverage"]["coverage"]
+        if key == "abstention_correctness":
+            return generation["abstention_correctness"]["accuracy"]
+    # Generation artifact absent: the two generation metrics stay uncomputed.
     return None
 
 
@@ -96,20 +107,22 @@ def build_report(
     retrieval_artifact: dict[str, Any],
     reasoning_artifact: dict[str, Any],
     thresholds: dict[str, Any],
+    generation_artifact: Optional[dict[str, Any]] = None,
 ) -> dict[str, Any]:
     """Recompute every available metric and hold it against the thresholds.
 
-    Pure given its inputs: the metric values come from the Phase 2 and Phase 3
-    scorers over the passed artifacts, so the same artifacts give the same report
-    on every call.
+    Pure given its inputs: the metric values come from the Phase 2, Phase 3, and
+    Phase 5a scorers over the passed artifacts, so the same artifacts give the
+    same report on every call.
     """
     recall = score_artifact(retrieval_artifact)
     reasoning = score_outputs(reasoning_artifact)
+    generation = score_generation(generation_artifact) if generation_artifact is not None else None
 
     rows: list[MetricRow] = []
     for key, cfg in thresholds["metrics"].items():
         status = cfg["status"]
-        value = _metric_value(key, recall, reasoning)
+        value = _metric_value(key, recall, reasoning, generation)
         row = MetricRow(key=key, status=status, value=value)
         if status == "gated":
             row.floor = cfg["floor"]
@@ -122,6 +135,7 @@ def build_report(
         "metrics": rows,
         "recall": recall,
         "reasoning": reasoning,
+        "generation": generation,
         "confidence_rank_kendall": reasoning["confidence_rank"]["kendall_mean"],
         "extraction_spot_check": reasoning["extraction_spot_check"],
         "model": reasoning_artifact.get("model"),
@@ -166,6 +180,7 @@ def check_staleness(
     retrieval_artifact: Optional[dict[str, Any]],
     reasoning_artifact: Optional[dict[str, Any]],
     snapshot_manifest: Optional[dict[str, Any]],
+    generation_artifact: Optional[dict[str, Any]] = None,
 ) -> list[Check]:
     """Per-artifact provenance guard against the pinned model and revisions.
 
@@ -188,6 +203,22 @@ def check_staleness(
                 ok,
                 f"model={model} prompt={prompt} "
                 f"(pinned {PINNED_CLAUDE_MODEL} / {PINNED_PROMPT_VERSION})",
+            )
+        )
+
+    # generation_outputs.json: pinned generation model + prompt version.
+    if generation_artifact is None:
+        checks.append(Check("staleness:generation-artifact", False, "missing generation artifact"))
+    else:
+        model = generation_artifact.get("model")
+        prompt = generation_artifact.get("prompt_version")
+        ok = model == PINNED_GENERATE_MODEL and prompt == PINNED_GENERATE_PROMPT_VERSION
+        checks.append(
+            Check(
+                "staleness:generation-artifact",
+                ok,
+                f"model={model} prompt={prompt} "
+                f"(pinned {PINNED_GENERATE_MODEL} / {PINNED_GENERATE_PROMPT_VERSION})",
             )
         )
 
@@ -248,6 +279,7 @@ def run_gate(
     *,
     retrieval_path: Path = RETRIEVAL_ARTIFACT,
     reasoning_path: Path = REASONING_ARTIFACT,
+    generation_path: Path = GENERATION_ARTIFACT,
     snapshot_path: Path = SNAPSHOT_MANIFEST,
     thresholds_path: Path = THRESHOLDS_PATH,
 ) -> GateResult:
@@ -260,18 +292,29 @@ def run_gate(
     thresholds = load_thresholds(thresholds_path)
     retrieval_artifact = _load_json(retrieval_path)
     reasoning_artifact = _load_json(reasoning_path)
+    generation_artifact = _load_json(generation_path)
     snapshot_manifest = _load_json(snapshot_path)
 
     result = GateResult()
 
     # Staleness first: a stale or missing artifact invalidates the metrics. A
     # failure here is recorded as a check, so it folds into result.passed.
-    result.checks.extend(check_staleness(retrieval_artifact, reasoning_artifact, snapshot_manifest))
+    result.checks.extend(
+        check_staleness(
+            retrieval_artifact, reasoning_artifact, snapshot_manifest, generation_artifact
+        )
+    )
 
-    # Gated metric floors. Only recompute if both artifacts loaded; otherwise the
-    # staleness failures above already fail the gate.
-    if retrieval_artifact is not None and reasoning_artifact is not None:
-        report = build_report(retrieval_artifact, reasoning_artifact, thresholds)
+    # Gated metric floors. Only recompute if all required artifacts loaded;
+    # otherwise the staleness failures above already fail the gate.
+    if (
+        retrieval_artifact is not None
+        and reasoning_artifact is not None
+        and generation_artifact is not None
+    ):
+        report = build_report(
+            retrieval_artifact, reasoning_artifact, thresholds, generation_artifact
+        )
         result.report = report
         for row in report["metrics"]:
             if row.status != "gated":
@@ -332,6 +375,25 @@ def format_report(report: dict[str, Any]) -> str:
         f"{_fmt_value(report['confidence_rank_kendall'])} "
         f"(small-n, directional; not gated)"
     )
+    gen = report.get("generation")
+    if gen is not None:
+        cc = gen["citation_coverage"]
+        ab = gen["abstention_correctness"]
+        lines.append("")
+        lines.append("  generation metrics (recomputed from data/generation_outputs.json)")
+        lines.append(
+            f"    citation-coverage   {cc['coverage']:.3f}  "
+            f"({cc['covered']}/{cc['assertions']} cited-question assertions resolve) [gated]"
+        )
+        lines.append(
+            f"    abstention-correct  {ab['accuracy']:.3f}  "
+            f"({ab['correct']}/{ab['total']} questions; carbon_tax abstains) [report-only]"
+        )
+        thr = gen.get("abstention_confidence_threshold")
+        if thr is not None:
+            lines.append(
+                f"    abstention threshold = {thr} (max claim confidence > threshold to answer)"
+            )
     lines.append("")
     lines.append("  extraction spot-check (gold vs extracted claim counts, qualitative)")
     lines.append(f"    {'question':<28}{'sources':>8}{'gold':>7}{'extracted':>11}")
@@ -380,7 +442,8 @@ def main(argv: Optional[list[str]] = None) -> int:
     thresholds = load_thresholds()
     retrieval_artifact = _load_json(RETRIEVAL_ARTIFACT)
     reasoning_artifact = _load_json(REASONING_ARTIFACT)
-    report = build_report(retrieval_artifact, reasoning_artifact, thresholds)
+    generation_artifact = _load_json(GENERATION_ARTIFACT)
+    report = build_report(retrieval_artifact, reasoning_artifact, thresholds, generation_artifact)
     print(format_report(report))
     return 0
 
