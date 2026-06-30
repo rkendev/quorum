@@ -122,7 +122,8 @@ mismatches labeled as head-to-head contradictions. The review was symmetric
 across the detector's behavior: of the 8 pairs the detector had flagged, 4 were
 also downgraded, and all 6 it had missed were over-calls. Downgrading on both
 sides of the detector's verdict is what keeps the correction rubric-driven and
-not score-driven. Full reasoning is in gold_set_issues_3.txt (Cowork).
+not score-driven. Full reasoning is recorded in the design-phase gold-set review notes, kept
+outside this repository.
 
 The 10 over-calls were relabeled (8 to `unrelated`, 2 to `agrees`); claims and
 per-question confidence ranks were untouched. The corrected contested core has
