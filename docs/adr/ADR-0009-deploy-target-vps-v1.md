@@ -21,10 +21,11 @@ infrastructure spend is $0 because the host is already paid for and running.
 v1 deploys self-hosted on the VPS via `deploy/docker-compose.prod.yml`: a
 `pgvector/pgvector:pg16` database on a named volume and the API built from
 `deploy/Dockerfile`, both on an internal compose network. Only the API is
-published, and only to `127.0.0.1:8080`; the host's existing nginx terminates TLS
-at a sslip.io host and reverse-proxies to it (`deploy/nginx/quorum.conf`,
-certbot/Let's Encrypt). The pgvector container is never published to a public
-interface.
+published, and only to `127.0.0.1:8080`; the host's existing Caddy terminates TLS
+at a sslip.io host and reverse-proxies to it (`deploy/Caddyfile`, Caddy auto-TLS
+via Let's Encrypt). The pgvector container is never published to a public
+interface. (`deploy/nginx/quorum.conf` is retained as the equivalent template for
+an nginx-fronted host; the front actually used on this VPS is Caddy.)
 
 The Fly assets stay as the documented cloud-later path. `deploy/fly.api.toml`,
 `deploy/fly.pgvector.toml`, and `deploy/Dockerfile` are retained unchanged. The
