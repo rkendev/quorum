@@ -19,9 +19,15 @@ Two invariants are enforced in code, not trusted to the model:
   dropped (a fact outside the reasoned context is not admitted). The count of
   dropped assertions is recorded on the answer.
 
-The model + prompt version (``generate-v1``) are recorded on the output so a
+The model + prompt version (``generate-v2``) are recorded on the output so a
 future prompt or model change makes the committed artifact detectably stale, the
 same discipline the reasoning artifact already carries.
+
+generate-v2 adds the house-style constraint (no em-dashes, no banned words) to
+the prompt so the answer surface itself is house-clean. The constraint is loaded
+from the single banned-word source (tools/banned_words.py via
+:mod:`quorum.generate.house_style`) and folded into the system prompt; it changes
+only the answer wording, never the grounding invariant or the abstention rule.
 """
 
 from __future__ import annotations
@@ -32,11 +38,13 @@ from typing import Any, Optional
 
 from ..confidence.score import ClaimScore, score_claims
 from ..llm.client import DEFAULT_MODEL, LLMClient
+from .house_style import house_style_instruction
 
 # Pinned generation prompt version, recorded on data/generation_outputs.json and
 # checked by the harness staleness guard. The model pin reuses the client default
 # (claude-sonnet-4-6), so the same pin flip carries the generation step too.
-GENERATE_PROMPT_VERSION = "generate-v1"
+# Bumped v1 -> v2 when the house-style constraint was added to the prompt.
+GENERATE_PROMPT_VERSION = "generate-v2"
 GENERATION_MODEL = DEFAULT_MODEL
 
 # Abstention threshold on the LOCKED confidence score.
@@ -110,6 +118,11 @@ _SYSTEM = (
     "each side; do not paper over a contradiction.\n"
     "- Keep each assertion atomic so its citation is unambiguous."
 )
+
+
+def _system_prompt() -> str:
+    """Base grounding rules plus the generate-v2 house-style constraint."""
+    return f"{_SYSTEM}\n\n{house_style_instruction()}"
 
 
 @dataclass(frozen=True)
@@ -272,7 +285,11 @@ def synthesize_answer(
     cache_key = generation_cache_key(question_key, claims, client.prompt_version)
     calls_before = len(client.calls)
     result = client.complete_tool(
-        system=_SYSTEM, user=user, tool=EMIT_ANSWER_TOOL, cache_key=cache_key, kind="generate"
+        system=_system_prompt(),
+        user=user,
+        tool=EMIT_ANSWER_TOOL,
+        cache_key=cache_key,
+        kind="generate",
     )
     raw_assertions = result.get("assertions", [])
     kept, dropped = _enforce_grounding(raw_assertions, resolvable)

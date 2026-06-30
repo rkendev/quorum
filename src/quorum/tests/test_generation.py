@@ -393,7 +393,7 @@ def test_gate_fails_on_wrong_generation_model(tmp_path):
 
 def test_gate_fails_on_wrong_generation_prompt_version(tmp_path):
     stale = copy.deepcopy(_artifact())
-    stale["prompt_version"] = "generate-v2"
+    stale["prompt_version"] = "generate-v0-unpinned"  # not the pinned generation prompt version
     stale_path = _write(tmp_path / "generation_wrong_prompt.json", stale)
     result = harness.run_gate(
         retrieval_path=harness.RETRIEVAL_ARTIFACT,

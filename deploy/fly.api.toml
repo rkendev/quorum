@@ -1,0 +1,39 @@
+# Quorum API app (FastAPI + the live/replay /answer endpoint). Single region.
+# Deploy from the repo root: fly deploy -c deploy/fly.api.toml
+# Secrets (ANTHROPIC_API_KEY, DATABASE_URL) are set with `fly secrets set`, never
+# committed here. See docs/RUNBOOK.md.
+
+app = "quorum-api"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+  HF_HOME = "/app/.hf_cache"
+  # Durable demo budget for the live path. The cumulative spend is persisted in
+  # Postgres, so this is a ceiling, not a per-process reset.
+  QUORUM_SPEND_CAP_USD = "5.0"
+  QUORUM_RATE_LIMIT_PER_MIN = "20"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/healthz"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "30s"
+
+# Pinned machine: the embedding model needs headroom, so 2 GB rather than the
+# 256 MB default.
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "2gb"
+  cpus = 1

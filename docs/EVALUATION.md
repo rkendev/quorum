@@ -363,3 +363,71 @@ the reasoning and retrieval arms already do.
 This phase introduces no external tool surface, so no `.mcp.json` is added;
 docs/adr/ADR-0007 records the deliberate restraint and points back to the
 ADR-0006 triggers that would justify one.
+
+## Live answer and deploy (Phase 5b)
+Phase 5b puts the pipeline behind a live HTTP endpoint and writes the deploy
+assets, without running the deploy (that is a gated manual step after merge,
+documented in docs/RUNBOOK.md).
+
+### The /answer endpoint: live versus replay
+`POST /answer` takes a question and returns the structured answer (the assertions
+with their source_ids, the confidence, the `abstained` flag) plus a `source`
+marker:
+
+- `replay`: the question matches a committed gold question, so the answer in
+  data/generation_outputs.json is served verbatim. No API key, no database, no
+  spend. The carbon-tax gold question replays its abstention; the four answerable
+  gold questions replay their cited answers.
+- `live`: a novel question runs the full pipeline end to end (embed the query,
+  hybrid retrieve from pgvector, extract claims, detect cross-source
+  contradictions, score confidence in code, then synthesize a cited answer or
+  abstain). The 5a invariants are preserved: the abstention threshold is
+  unchanged, and the grounding invariant still drops ungrounded assertions and
+  refuses a contentless answer (on the live surface that surfaces as an
+  abstention, never a fabricated answer).
+- `unavailable`: the live path could not run (no API key, no reachable database,
+  or the demo budget is reached) and there is no committed answer to fall back to.
+  The endpoint returns this graceful shape rather than a 500. A gold question is
+  always answerable from replay regardless.
+
+### Cost and abuse guards
+- Durable cumulative spend cap: the running USD total of live generation spend is
+  persisted in a Postgres table (`live_spend`), not a per-process counter. Before
+  a live call the endpoint checks `total + projected_worst_case` against
+  `QUORUM_SPEND_CAP_USD`; over the cap, the live path is disabled and the request
+  falls back. Each live call's actual cost is appended to the table, so a restart
+  or redeploy re-reads the budget instead of resetting it.
+- Per-call max_tokens ceiling: reused from 5a (2048), bounding each call's
+  worst-case output cost in advance.
+- Per-IP rate limit: `QUORUM_RATE_LIMIT_PER_MIN` requests per minute per client
+  IP, returning HTTP 429 over the limit. In-process and per-machine.
+- `/healthz` exposes the live diagnostics: database reachability, key presence,
+  the spend cap, the durable total, the remaining budget, and the derived
+  `live_enabled` state.
+
+### generate-v2 (house style on the answer surface)
+The generation prompt gains the house-style constraint (no em-dashes, no banned
+words), and its version constant is bumped to `generate-v2`. The banned-word list
+is loaded from the single source (tools/banned_words.py) and folded into the
+prompt, so the prompt and the guard never drift and the list still lives in one
+file. The committed data/generation_outputs.json was regenerated once under
+generate-v2 (probe-confirmed under the cap, about seven cents over four live
+calls); the answer text is now house-clean, verified by the same banned-word guard
+over the artifact. citation-coverage stays 1.000 (39/39) and abstention-
+correctness stays 1.000 (5/5); the floor is unchanged at 0.95, since the change is
+wording only, not grounding. The harness staleness guard is pinned to
+generate-v2, so the prior artifact would read as stale.
+
+### The gate is unchanged
+The regression gate is the same forward-looking protection: it recomputes from the
+committed artifacts with no key and no database, and it bites only when the scorer
+code, the confidence formula, the gold, or the artifacts change. The live endpoint
+and the spend ledger add no model call or database to CI: the `/answer` tests use
+the key-absent, replay, and stubbed-total paths, so CI never calls the model or
+stands up Postgres. Deploy is not in CI.
+
+### MCP restraint at deploy
+The deployed app reads its own Postgres directly as application infrastructure,
+not as a model-driven external tool surface, so still no `.mcp.json`;
+docs/adr/ADR-0008 records the decision and supersedes the "revisit at deploy" line
+in ADR-0007.
