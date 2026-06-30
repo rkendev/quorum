@@ -23,6 +23,9 @@ ENV HF_HOME=/app/.hf_cache \
     PORT=8080
 
 # Dependency layer first for caching: resolve against the committed lockfile.
+# torch is pinned to the PyTorch CPU wheel index in pyproject.toml / uv.lock, so
+# this frozen sync pulls torch-*+cpu and none of the CUDA/nvidia runtime wheels
+# (the VPS is CPU-only). No GPU build step is needed.
 COPY pyproject.toml uv.lock README.md ./
 RUN uv sync --frozen --no-dev --no-install-project
 

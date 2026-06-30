@@ -45,9 +45,18 @@ from . import spend
 # advance, on top of the per-call max_tokens ceiling and the durable spend cap.
 LIVE_MAX_SOURCES = 6
 LIVE_MAX_CLAIMS_PER_SOURCE = 3
-LIVE_MAX_PAIRS = 60
+# Pair cap for the live interactive path only (the eval/gold pair set is untouched).
+# Cut from 60 in Phase 6a: the live answer fans out less, so its wall time and its
+# worst-case spend both drop, while the pairs kept are still the earliest in the
+# deterministic claim order (highest-ranked sources first).
+LIVE_MAX_PAIRS = 24
 LIVE_K_OUT = 10
 DEFAULT_MAX_TOKENS = 2048
+
+# Bounded fan-out for the live path: at most this many extraction or contradiction
+# calls run concurrently on one shared client. The durable spend pre-check reserves
+# room for a full wave of this size before any live call starts (see serve_answer).
+LIVE_CONCURRENCY = 8
 
 # Graceful reasons for the unavailable shape (no 500).
 UNAVAILABLE_NO_KEY = (
@@ -153,6 +162,7 @@ def live_answer(
     max_sources: int = LIVE_MAX_SOURCES,
     max_claims_per_source: int = LIVE_MAX_CLAIMS_PER_SOURCE,
     max_pairs: int = LIVE_MAX_PAIRS,
+    concurrency: int = LIVE_CONCURRENCY,
 ) -> Answer:
     """Run the full pipeline for a novel question and return an answer or abstention.
 
@@ -169,18 +179,27 @@ def live_answer(
     from ..contradiction.detect import detect_pair
     from ..reasoning.corpus import load_doc_texts
     from ..retrieval.pipeline import dedup_source_ids, retrieve
+    from .concurrency import run_bounded
 
     qk = _live_question_key(question)
     results = retrieve(question, k_out=k_out, session=session)
     ranked = dedup_source_ids(results)
     doc_texts = load_doc_texts()
 
+    # One extraction call per source, run concurrently. Bind text/sid per thunk so
+    # each closure captures its own source; run_bounded returns results in source
+    # order, so the assembled claim list is identical to the sequential version.
+    sourced = [(sid, doc_texts.get(sid, "")) for sid in ranked[:max_sources]]
+    sourced = [(sid, text) for sid, text in sourced if text]
+    extractions = run_bounded(
+        [
+            (lambda text=text, sid=sid: extract_claims(text, sid, client=client, question=question))
+            for sid, text in sourced
+        ],
+        limit=concurrency,
+    )
     claims: list[Any] = []
-    for sid in ranked[:max_sources]:
-        text = doc_texts.get(sid, "")
-        if not text:
-            continue
-        extracted = extract_claims(text, sid, client=client, question=question)
+    for extracted in extractions:
         claims.extend(extracted[:max_claims_per_source])
 
     if not claims:
@@ -203,7 +222,13 @@ def live_answer(
         for j in range(i + 1, len(claims))
         if claims[i].source_id != claims[j].source_id
     ][:max_pairs]
-    verdicts = [detect_pair(a, b, client=client) for a, b in pairs]
+    # One detector call per pair, run concurrently with the same bounded pool.
+    # run_bounded preserves input order, so verdicts[i] is the verdict for pairs[i]
+    # exactly as the sequential comprehension produced.
+    verdicts = run_bounded(
+        [(lambda a=a, b=b: detect_pair(a, b, client=client)) for a, b in pairs],
+        limit=concurrency,
+    )
 
     # Preserve the 5a abstention threshold: synthesize_answer abstains in code when
     # max claim confidence does not clear the threshold, before any generation call.
@@ -281,7 +306,11 @@ def serve_answer(
 
     try:
         with session_factory() as session:
-            projected = worst_case_call_usd(model, max_tokens)
+            # The live path now fans out up to LIVE_CONCURRENCY calls at once, and
+            # the per-call cap in the client is raced by an in-flight wave. So the
+            # pre-launch check reserves room for a whole worst-case wave before any
+            # live call starts: a burst cannot push the durable total past the cap.
+            projected = LIVE_CONCURRENCY * worst_case_call_usd(model, max_tokens)
             state = spend.budget_state(
                 session, spend_cap_usd=spend_cap_usd, projected_call_usd=projected
             )
