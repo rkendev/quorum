@@ -9,6 +9,7 @@ staying under the documented ~10 req/s limit.
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
 
@@ -18,6 +19,11 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 BASE_URL = "https://api.openalex.org/works"
 SELECT_FIELDS = "id,doi,title,abstract_inverted_index,publication_date"
 PAGE_SIZE = 100
+
+# OpenAlex polite-pool contact. Read from the environment so no personal address
+# is committed; the neutral default keeps the polite-pool behavior offline.
+MAILTO_ENV = "QUORUM_OPENALEX_MAILTO"
+DEFAULT_MAILTO = "rkendev@users.noreply.github.com"
 
 
 @dataclass
@@ -113,7 +119,8 @@ def fetch_query(
 
 def fetch_openalex(api_key: str, queries: list[str], base_filter: str, cap: int) -> list[RawDoc]:
     docs: list[RawDoc] = []
-    headers = {"User-Agent": "quorum/0.1 (mailto:rkendev@users.noreply.github.com)"}
+    mailto = os.environ.get(MAILTO_ENV) or DEFAULT_MAILTO
+    headers = {"User-Agent": f"quorum/0.1 (mailto:{mailto})"}
     with httpx.Client(headers=headers) as client:
         for query in queries:
             docs.extend(fetch_query(client, api_key, query, base_filter, cap))
