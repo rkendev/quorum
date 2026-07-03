@@ -1,0 +1,873 @@
+question_id: electrolysis_efficiency_cost
+question: What round-trip efficiency and cost does hydrogen production by water electrolysis achieve?
+candidates:
+- source_id: openalex:W2948526196
+  title: Perspectives on Low-Temperature Electrolysis and Potential for Renewable Hydrogen at Scale
+  abstract: 'Hydrogen is an important part of any discussion on sustainability and reduction in emissions
+    across major energy sectors. In addition to being a feedstock and process gas for many industrial
+    processes, hydrogen is emerging as a fuel alternative for transportation applications. Renewable sources
+    of hydrogen are therefore required to increase in capacity. Low-temperature electrolysis of water
+    is currently the most mature method for carbon-free hydrogen generation and is reaching relevant scales
+    to impact the energy landscape. However, costs still need to be reduced to be economical with traditional
+    hydrogen sources. Operating cost reductions are enabled by the recent availability of low-cost sources
+    of renewable energy, and the potential exists for a large reduction in capital cost withmaterial and
+    manufacturing optimization. This article focuses on the current status and development needs by component
+    for the low-temperature electrolysis options.
+
+    '
+  claims:
+  - claim_id: el1
+    claim_text: Low-temperature water electrolysis is currently the most mature method for carbon-free
+      hydrogen generation, but its costs still need to be reduced to become economical relative to traditional
+      (fossil) hydrogen sources.
+    polarity: qualifies
+- source_id: arxiv:2507.06796v1
+  title: 'Optimisation of Electrolyser Operation: Integrating External Heat'
+  abstract: 'Integrating external heat into electrolysers can reduce the electrical power demand for carbon-neutral
+    hydrogen production. Efficient operation requires detailed models that incorporate heat availability
+    and its effect on startup costs. This paper advances existing operational models by endogenously modelling
+    startup costs and direct heat integration, based on a piecewise linear approximation of the electrochemical
+    equations. We analyse the impact of low- and high-temperature heat integration on the efficiency and
+    profitability of hydrogen production for solid oxide and proton exchange membrane electrolysis technologies.
+
+    '
+  claims: []  # off-topic: electrolyser operation optimization with external heat integration, no round-trip efficiency/cost figure given
+- source_id: openalex:W2400024430
+  title: A comparative technoeconomic analysis of renewable hydrogen production using solar energy
+  abstract: 'Solar H<sub>2</sub>production cost ($ kg<sup>−1</sup>) techno-economic landscape for photoelectrochemical
+    (PEC) and photovoltaic-electrolysis (PV-E). References include conventional H<sub>2</sub>production,
+    robust outdoor material (artificial grass) and solar cell.
+
+    '
+  claims:
+  - claim_id: el2
+    claim_text: A comparative techno-economic analysis benchmarks solar hydrogen production cost ($/kg)
+      for photoelectrochemical versus photovoltaic-electrolysis routes against conventional hydrogen production.
+    polarity: qualifies
+- source_id: openalex:W2989592648
+  title: Hydrogen from solar energy, a clean energy carrier from a sustainable source of energy
+  abstract: 'Solar energy is going to play a crucial role in the future energy scenario of the world that
+    conducts interests to solar-to-hydrogen as a means of achieving a clean energy carrier. Hydrogen is
+    a sustainable energy carrier, capable of substituting fossil fuels and decreasing carbon dioxide (CO2)
+    emission to save the world from global warming. Hydrogen production from ubiquitous sustainable solar
+    energy and an abundantly available water is an environmentally friendly solution for globally increasing
+    energy demands and ensures long-term energy security. Among various solar hydrogen production routes,
+    this study concentrates on solar thermolysis, solar thermal hydrogen via electrolysis, thermochemical
+    water splitting, fossil fuels decarbonization, and photovoltaic-based hydrogen production with special
+    focus on the concentrated photovoltaic (CPV) system. Energy management and thermodynamic analysis
+    of CPV-based hydrogen production as the near-term sustainable option are developed. The capability
+    of three electrolysis systems including alkaline water electrolysis (AWE), polymer electrolyte membrane
+    electrolysis, and solid oxide electrolysis for coupling to solar systems for H2 production is discussed.
+    Since the cost of solar hydrogen has a very large range because of the various employed technologies,
+    the challenges, pros and cons of the different methods, and the commercialization processes are also
+    noticed. Among three electrolysis technologies considered for postulated solar hydrogen economy, AWE
+    is found the most mature to integrate with the CPV system. Although substantial progresses have been
+    made in solar hydrogen production technologies, the review indicates that these systems require further
+    maturation to emulate the produced grid-based hydrogen.
+
+    '
+  claims:
+  - claim_id: el3
+    claim_text: Among alkaline (AWE), polymer electrolyte membrane (PEM), and solid oxide electrolysis
+      systems evaluated for coupling with concentrated photovoltaic solar hydrogen production, AWE is
+      found to be the most mature technology, though the cost of solar hydrogen varies over a very large
+      range across technologies.
+    polarity: qualifies
+- source_id: arxiv:2202.02711v1
+  title: Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution
+    Networks
+  abstract: 'Deep energy decarbonization cannot be achieved without high penetration of renewables. At
+    higher renewable energy penetrations, the variability and intermittent nature of solar photovoltaic
+    (PV) electricity can cause ramping issues with existing fossil fuel generation, requiring longer term
+    energy storage to increase the reliability of grid operation. A proton exchange membrane electrolyzer
+    can produce H2and serves as a utility controllable load. The produced H2 can then be stored and converted
+    back into electricity, or mixed with natural gas, or used as transportation fuel, or chemical feedstock.
+    This paper considers the perspective of the distribution system operator that operates the distributed
+    energy resources on a standard IEEE 33-node distribution network considering the technical and physical
+    constraints with the goal of minimizing total investment and operation cost. Different case studies,
+    at very high PV penetrations are considered to show the challenges and path to net-zero emission energy
+    production using H2 energy. Sensitivity of utility PV costs and electrolyzer capital costs on producing
+    H2 at $1/kg are presented showing that the distribution network could produce 100% renewable electricity
+    and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030
+    with accelerated cost declines.
+
+    '
+  claims: []  # off-topic: electrolyzer capital-cost sensitivity for distribution-network H2 at $1/kg, off-topic here (system LCOE study, not efficiency figure)
+- source_id: openalex:W2897964116
+  title: Potential for hydrogen and Power-to-Liquid in a low-carbon EU energy system using cost optimization
+  abstract: 'Hydrogen represents a versatile energy carrier with net zero end use emissions. Power-to-Liquid
+    (PtL) includes the combination of hydrogen with CO2 to produce liquid fuels and satisfy mostly transport
+    demand. This study assesses the role of these pathways across scenarios that achieve 80–95% CO2 reduction
+    by 2050 (vs. 1990) using the JRC-EU-TIMES model. The gaps in the literature covered in this study
+    include a broader spatial coverage (EU28+) and hydrogen use in all sectors (beyond transport). The
+    large uncertainty in the possible evolution of the energy system has been tackled with an extensive
+    sensitivity analysis. 15 parameters were varied to produce more than 50 scenarios. Results indicate
+    that parameters with the largest influence are the CO2 target, the availability of CO2 underground
+    storage and the biomass potential. Hydrogen demand increases from 7 mtpa today to 20–120 mtpa (2.4–14.4
+    EJ/yr), mainly used for PtL (up to 70 mtpa), transport (up to 40 mtpa) and industry (25 mtpa). Only
+    when CO2 storage was not possible due to a political ban or social acceptance issues, was electrolysis
+    the main hydrogen production route (90% share) and CO2 use for PtL became attractive. Otherwise, hydrogen
+    was produced through gas reforming with CO2 capture and the preferred CO2 sink was underground. Hydrogen
+    and PtL contribute to energy security and independence allowing to reduce energy related import cost
+    from 420 bln€/yr today to 350 or 50 bln€/yr for 95% CO2 reduction with and without CO2 storage. Development
+    of electrolyzers, fuel cells and fuel synthesis should continue to ensure these technologies are ready
+    when needed. Results from this study should be complemented with studies with higher spatial and temporal
+    resolution. Scenarios with global trading of hydrogen and potential import to the EU were not included.
+
+    '
+  claims: []  # off-topic: hydrogen/Power-to-Liquid potential in EU cost-optimized energy system, no electrolysis efficiency/cost figure
+- source_id: openalex:W3201994217
+  title: 'Hydrogen production, storage, utilisation and environmental impacts: a review'
+  abstract: 'Abstract Dihydrogen (H 2 ), commonly named ‘hydrogen’, is increasingly recognised as a clean
+    and reliable energy vector for decarbonisation and defossilisation by various sectors. The global
+    hydrogen demand is projected to increase from 70 million tonnes in 2019 to 120 million tonnes by 2024.
+    Hydrogen development should also meet the seventh goal of ‘affordable and clean energy’ of the United
+    Nations. Here we review hydrogen production and life cycle analysis, hydrogen geological storage and
+    hydrogen utilisation. Hydrogen is produced by water electrolysis, steam methane reforming, methane
+    pyrolysis and coal gasification. We compare the environmental impact of hydrogen production routes
+    by life cycle analysis. Hydrogen is used in power systems, transportation, hydrocarbon and ammonia
+    production, and metallugical industries. Overall, combining electrolysis-generated hydrogen with hydrogen
+    storage in underground porous media such as geological reservoirs and salt caverns is well suited
+    for shifting excess off-peak energy to meet dispatchable on-peak demand.
+
+    '
+  claims: []  # off-topic: broad review of hydrogen production/storage/utilisation impacts, no specific efficiency/cost figure
+- source_id: openalex:W3086632582
+  title: 'Process Integration of Green Hydrogen: Decarbonization of Chemical Industries'
+  abstract: 'Integrated water electrolysis is a core principle of new process configurations for decarbonized
+    heavy industries. Water electrolysis generates H2 and O2 and involves an exchange of thermal energy.
+    In this manuscript, we investigate specific traditional heavy industrial processes that have previously
+    been performed in nitrogen-rich air environments. We show that the individual process streams may
+    be holistically integrated to establish new decarbonized industrial processes. In new process configurations,
+    CO2 capture is facilitated by avoiding inert gases in reactant streams. The primary energy required
+    to drive electrolysis may be obtained from emerging renewable power sources (wind, solar, etc.) which
+    have enjoyed substantial industrial development and cost reductions over the last decade. The new
+    industrial designs uniquely harmonize the intermittency of renewable energy, allowing chemical energy
+    storage. We show that fully integrated electrolysis promotes the viability of decarbonized industrial
+    processes. Specifically, new process designs uniquely exploit intermittent renewable energy for CO2
+    conversion, enabling thermal integration, H2 and O2 utilization, and sub-process harmonization for
+    economic feasibility. The new designs are increasingly viable for decarbonizing ferric iron reduction,
+    municipal waste incineration, biomass gasification, fermentation, pulp production, biogas upgrading,
+    and calcination, and are an essential step forward in reducing anthropogenic CO2 emissions.
+
+    '
+  claims: []  # off-topic: green hydrogen process integration for chemical industry decarbonization, no efficiency/cost figure
+- source_id: openalex:W3207784619
+  title: Challenges and prospects of renewable hydrogen-based strategies for full decarbonization of stationary
+    power applications
+  abstract: 'The exponentially growing contribution of renewable energy sources in the electricity mix
+    requires large systems for energy storage to tackle resources intermittency. In this context, the
+    technologies for hydrogen production offer a clean and versatile alternative to boost renewables penetration
+    and energy security. Hydrogen production as a strategy for the decarbonization of the energy sources
+    mix has been investigated since the beginning of the 1990s. The stationary sector, i.e. all parts
+    of the economy excluding the transportation sector, accounts for almost three-quarters of greenhouse
+    gases (GHG) emissions (mass of CO 2 -eq) in the world associated with power generation . While several
+    publications focus on the hybridization of renewables with traditional energy storage systems or in
+    different pathways of hydrogen use (mainly power-to-gas), this study provides an insightful analysis
+    of the state of art and evolution of renewable hydrogen-based systems (RHS) to power the stationary
+    sector. The analysis started with a thorough review of RHS deployments for power-to-power stationary
+    applications, such as in power generation, industry, residence, commercial building , and critical
+    infrastructure. Then, a detailed evaluation of relevant techno-economic parameters such as levelized
+    cost of energy (LCOE), hydrogen roundtrip efficiency (HRE), loss of power supply probability (LPSP),
+    self-sufficiency ratio (SSR), or renewable fraction (f RES ) is provided. Subsequently, lab-scale
+    plants and pilot projects together with current market trends and commercial uptake of RHS and fuel
+    cell systems are examined. Finally, the future techno-economic barriers and challenges for short and
+    medium-term deployment of RHS are identified and discussed.
+
+    '
+  claims:
+  - claim_id: el4
+    claim_text: A techno-economic review of renewable hydrogen-based systems for stationary power directly
+      evaluates hydrogen roundtrip efficiency (HRE) alongside levelized cost of energy (LCOE) as key metrics,
+      but concludes significant techno-economic barriers remain for near/medium-term deployment.
+    polarity: qualifies
+- source_id: openalex:W2965843055
+  title: Economic Viability and Environmental Efficiency Analysis of Hydrogen Production Processes for
+    the Decarbonization of Energy Systems
+  abstract: 'The widespread penetration of hydrogen in mainstream energy systems requires hydrogen production
+    processes to be economically competent and environmentally efficient. Hydrogen, if produced efficiently,
+    can play a pivotal role in decarbonizing the global energy systems. Therefore, this study develops
+    a framework which evaluates hydrogen production processes and quantifies deficiencies for improvement.
+    The framework integrates slack-based data envelopment analysis (DEA), with fuzzy analytical hierarchy
+    process (FAHP) and fuzzy technique for order of preference by similarity to ideal solution (FTOPSIS).
+    The proposed framework is applied to prioritize the most efficient and sustainable hydrogen production
+    in Pakistan. Eleven hydrogen production alternatives were analyzed under five criteria, including
+    capital cost, feedstock cost, O&amp;M cost, hydrogen production, and CO2 emission. FAHP obtained the
+    initial weights of criteria while FTOPSIS determined the ultimate weights of criteria for each alternative.
+    Finally, slack-based DEA computed the efficiency of alternatives. Among the 11, three alternatives
+    (wind electrolysis, PV electrolysis, and biomass gasification) were found to be fully efficient and
+    therefore can be considered as sustainable options for hydrogen production in Pakistan. The rest of
+    the eight alternatives achieved poor efficiency scores and thus are not recommended.
+
+    '
+  claims:
+  - claim_id: el5
+    claim_text: In a Pakistan case study using data envelopment analysis, wind electrolysis and PV electrolysis
+      are found to be among the few 'fully efficient' hydrogen production alternatives out of 11 assessed,
+      based on capital, feedstock, and O&M cost together with CO2 emissions criteria.
+    polarity: affirms
+- source_id: arxiv:2406.00665v3
+  title: 'Integrating solid direct air capture systems with green hydrogen production: Economic synergy
+    of sector coupling'
+  abstract: 'In the global pursuit of sustainable energy solutions, mitigating carbon dioxide (CO2) emissions
+    stands as a pivotal challenge. With escalating atmospheric CO2 levels, the imperative of direct air
+    capture (DAC) systems becomes evident. Simultaneously, green hydrogen (GH) emerges as a pivotal medium
+    for renewable energy. Nevertheless, the substantial expenses associated with these technologies impede
+    widespread adoption, primarily due to significant installation costs and underutilized operational
+    advantages when deployed independently. Integration through sector coupling enhances system efficiency
+    and sustainability, while shared power sources and energy storage devices offer additional economic
+    benefits. In this study, we assess the economic viability of polymer electrolyte membrane electrolyzers
+    versus alkaline electrolyzers within the context of sector coupling. Our findings indicate that combining
+    GH production with solid DAC systems yields significant economic advantages, with approximately a
+    10% improvement for PEM electrolyzers and a 20% enhancement for alkaline electrolyzers. These results
+    highlight a substantial opportunity to improve the efficiency and economic viability of renewable
+    energy and green hydrogen initiatives, thereby facilitating the broader adoption of cleaner technologies.
+
+    '
+  claims:
+  - claim_id: el6
+    claim_text: Coupling green hydrogen production with solid direct air capture systems yields an economic
+      improvement of about 10% for PEM electrolyzers and about 20% for alkaline electrolyzers compared
+      to standalone operation.
+    polarity: qualifies
+- source_id: arxiv:2312.10823v1
+  title: 'Power and Hydrogen Hybrid Transmission for Renewable Energy Systems: An Integrated Expansion
+    Planning Strategy'
+  abstract: 'The increasing interest in hydrogen as a clean energy source has led to extensive research
+    into its transmission, storage, and integration with bulk power systems. With the evolution of hydrogen
+    technologies towards greater efficiency, and cost-effectiveness, it becomes essential to examine the
+    operation and expansion of grids that include both electric power and hydrogen facilities. This paper
+    introduces an expansion strategy for electric power and hydrogen transmission systems, tailored for
+    future renewable energy-enriched grids. Our proposed transmission expansion planning with hydrogen
+    facilities (TEP-H) model integrates daily operations of both electric power and hydrogen transmissions.
+    The fuel cells and electrolyzers are used for electrical-hydrogen energy conversion, and related constraints
+    are considered in TEP-H. We applied TEP-H to the Texas 123-bus backbone transmission grid (TX-123BT),
+    for various renewable penetration levels and hydrogen technology development assumptions. It gave
+    us insights on the scenarios that hydrogen transmission become feasible and economically beneficial.
+    We also compared the performance of TX-123BT system with the hybrid transmission investment and the
+    pure electrical transmission investment obtained by a traditional transmission expansion planning
+    (TEP-T) model. The numerical results indicate that future renewable grids can have lower total cost
+    with TEP-H if future electrical-hydrogen energy conversion efficiency is high.
+
+    '
+  claims: []  # off-topic: power-and-hydrogen hybrid transmission expansion planning, no electrolysis efficiency/cost figure
+- source_id: openalex:W2897299245
+  title: Hydrogen as a Long-Term Large-Scale Energy Storage Solution to Support Renewables
+  abstract: 'This paper presents a case study of using hydrogen for large-scale long-term storage application
+    to support the current electricity generation mix of South Australia state in Australia, which primarily
+    includes gas, wind and solar. For this purpose two cases of battery energy storage and hybrid battery-hydrogen
+    storage systems to support solar and wind energy inputs were compared from a techno-economical point
+    of view. Hybrid battery-hydrogen storage system was found to be more cost competitive with unit cost
+    of electricity at $0.626/kWh (US dollar) compared to battery-only energy storage systems with a $2.68/kWh
+    unit cost of electricity. This research also found that the excess stored hydrogen can be further
+    utilised to generate extra electricity. Further utilisation of generated electricity can be incorporated
+    to meet the load demand by either decreasing the base load supply from gas in the present scenario
+    or exporting it to neighbouring states to enhance economic viability of the system. The use of excess
+    stored hydrogen to generate extra electricity further reduced the cost to $0.494/kWh.
+
+    '
+  claims:
+  - claim_id: el7
+    claim_text: A hybrid battery-hydrogen storage system achieves a unit electricity cost of $0.626/kWh,
+      cheaper than a battery-only system's $2.68/kWh, and further utilization of excess stored hydrogen
+      for extra electricity reduces the cost to $0.494/kWh.
+    polarity: qualifies
+- source_id: openalex:W2809684303
+  title: Pathways to electrochemical solar-hydrogen technologies
+  abstract: 'Several application fields can benefit from solar-hydrogen technologies <italic>via</italic>
+    specific short-term and long-term pathways.
+
+    '
+  claims: []  # off-topic: reviews electrochemical solar-hydrogen technology pathways, no round-trip efficiency/cost figure
+- source_id: arxiv:2404.11995v1
+  title: Cost and CO2 emissions co-optimisation of green hydrogen production in a grid-connected renewable
+    energy system
+  abstract: 'Green hydrogen is essential for producing renewable fuels that are needed in sectors that
+    are hard to electrify directly. Hydrogen production in a grid-connected hybrid renewable energy plant
+    necessitates smart planning to meet long-term hydrogen trading agreements while minimising costs and
+    emissions. Previous research analysed economic and environmental impact of hydrogen production based
+    on full foresight of renewable energy availabilty, electricity price, and CO2 intensity in the electricity
+    grid. However, the full foresight assumption is impractical in day-to-day operation, often leading
+    to underestimations of both the cost and CO2 emissions associated with hydrogen production. Therefore,
+    this research introduces a novel long-term planner that uses historical data and short-term forecasts
+    to plan hydrogen production in the day-to-day operation of a grid-connected hybrid renewable energy
+    plant. The long-term planner co-minimises cost and CO2 emissions to determine the hydrogen production
+    for the next day taking into account the remaining hydrogen production and the time remaining until
+    the end of the delivery period, which can be a week, a month, or a year. Extended delivery periods
+    provide operation flexibility, enabling cost and CO2 emissions reductions. Significant reductions
+    in CO2 emissions can be achieved with relatively small increases in the levelised cost. Under day-to-day
+    operation, the levelised cost of hydrogen is marginally higher than that of the full foresight; the
+    CO2 emissions can be up to 60% higher. Despite a significant portion of the produced hydrogen not
+    meeting the criteria for green hydrogen designation under current rules, CO2 emissions are lower than
+    those from existing alternative hydrogen production methods. These results underscore the importance
+    of balancing cost considerations with environmental impacts in operational decision-making.
+
+    '
+  claims: []  # off-topic: cost/CO2 co-optimization of green hydrogen in a grid-connected system, no efficiency figure specified
+- source_id: openalex:W3185007382
+  title: 'Hydrogen-based systems for integration of renewable energy in power systems: Achievements and
+    perspectives'
+  abstract: 'This paper is a critical review of selected real-world energy storage systems based on hydrogen,
+    ranging from lab-scale systems to full-scale systems in continuous operation. 15 projects are presented
+    with a critical overview of their concept and performance. A review of research related to power electronics,
+    control systems and energy management strategies has been added to integrate the findings with outlooks
+    usually described in separate literature. Results show that while hydrogen energy storage systems
+    are technically feasible, they still require large cost reductions to become commercially attractive.
+    A challenge that affects the cost per unit of energy is the low energy efficiency of some of the system
+    components in real-world operating conditions. Due to losses in the conversion and storage processes,
+    hydrogen energy storage systems lose anywhere between 60 and 85% of the incoming electricity with
+    current technology. However, there are currently very few alternatives for long-term storage of electricity
+    in power systems so the interest in hydrogen for this application remains high from both industry
+    and academia. Additionally, it is expected that the share of intermittent renewable energy in power
+    systems will increase in the coming decades. This could lead to technology development and cost reductions
+    within hydrogen technology if this technology is needed to store excess renewable energy. Results
+    from the reviewed projects indicate that the best solution from a technical viewpoint consists in
+    hybrid systems where hydrogen is combined with short-term energy storage technologies like batteries
+    and supercapacitors. In these hybrid systems the advantages with each storage technology can be fully
+    exploited to maximize efficiency if the system is specifically tailored to the given situation. The
+    disadvantage is that this will obviously increase the complexity and total cost of the energy system.
+    Therefore, control systems and energy management strategies are important factors to achieve optimal
+    results, both in terms of efficiency and cost. By considering the reviewed projects and evaluating
+    operation modes and control systems, new hybrid energy systems could be tailored to fit each situation
+    and to reduce energy losses.
+
+    '
+  claims:
+  - claim_id: el8
+    claim_text: A critical review of 15 real-world hydrogen energy storage projects finds that, due to
+      conversion and storage losses, these systems lose between 60% and 85% of the incoming electricity
+      with current technology, i.e. round-trip efficiency of roughly 15-40%.
+    polarity: denies
+  - claim_id: el9
+    claim_text: Despite technical feasibility, hydrogen energy storage systems still require large cost
+      reductions to become commercially attractive, though few alternatives exist for long-term electricity
+      storage at scale.
+    polarity: qualifies
+- source_id: openalex:W3133642465
+  title: Large-scale compressed hydrogen storage as part of renewable electricity storage systems
+  abstract: 'Storing energy in the form of hydrogen is a promising green alternative. Thus, there is a
+    high interest to analyze the status quo of the different storage options. This paper focuses on the
+    large-scale compressed hydrogen storage options with respect to three categories: storage vessels,
+    geological storage, and other underground storage alternatives. In this study, we investigated a wide
+    variety of compressed hydrogen storage technologies, discussing in fair detail their theory of operation,
+    potential, and challenges. The analysis confirms that a techno-economic chain analysis is required
+    to evaluate the viability of one storage option over another for a case by case. Some of the discussed
+    technologies are immature; however, this does not rule out these technologies; rather, it portrays
+    the research opportunities in the field and the foreseen potential of these technologies. Furthermore,
+    we see that hydrogen would have a significant role in balancing intermittent renewable electricity
+    production.
+
+    '
+  claims: []  # off-topic: large-scale compressed hydrogen storage engineering review, no electrolysis efficiency/cost figure
+- source_id: arxiv:2404.12974v1
+  title: Quantifying seasonal hydrogen storage demands under cost and market uptake uncertainties in energy
+    system transformation pathways
+  abstract: 'Climate neutrality paradigms put electricity systems at the core of a clean energy supply.
+    At the same time, indirect electrification, with a potential uptake of hydrogen or derived fuel economy,
+    plays a crucial role in decarbonising the energy supply and industrial processes. Besides energy markets
+    coordinating the transition, climate and energy policy targets require fundamental changes and expansions
+    in the energy transmission, import, distribution, and storage infrastructures. While existing studies
+    identify relevant demands for hydrogen, critical decisions involve imports versus domestic fuel production
+    and investments in new or repurposing existing pipeline and storage infrastructure. Linking the pan-European
+    energy system planning model SCOPE SD with the multiperiod European gas market model IMAGINE, the
+    case study analysis and its transformation pathway results indicate extensive network development
+    of hydrogen infrastructure, including expansion beyond refurbished methane infrastructure. However,
+    the ranges of future hydrogen storage costs and market uptake restrictions expose and quantify the
+    uncertainty of its role in Europes transformation. The study finds that rapidly planning the construction
+    of hydrogen storage and pipeline infrastructure is crucial to achieving the required capacity by 2050.
+
+    '
+  claims: []  # off-topic: seasonal hydrogen storage demand under uncertainty, no electrolysis efficiency/cost figure
+- source_id: arxiv:2103.03442v1
+  title: Sector coupling via hydrogen to lower the cost of energy system decarbonization
+  abstract: 'There is growing interest in hydrogen (H$_2$) use for long-duration energy storage in a future
+    electric grid dominated by variable renewable energy (VRE) resources. Modelling the role of H$_2$
+    as grid-scale energy storage, often referred as "power-to-gas-to-power (P2G2P)" overlooks the cost-sharing
+    and emission benefits from using the deployed H$_2$ production and storage assets to also supply H$_2$
+    for decarbonizing other end-use sectors where direct electrification may be challenged. Here, we develop
+    a generalized modelling framework for co-optimizing energy infrastructure investment and operation
+    across power and transportation sectors and the supply chains of electricity and H$_2$, while accounting
+    for spatio-temporal variations in energy demand and supply. Applying this sector-coupling framework
+    to the U.S. Northeast under a range of technology cost and carbon price scenarios, we find a greater
+    value of power-to-H$_2$ (P2G) versus P2G2P routes. P2G provides flexible demand response, while the
+    extra cost and efficiency penalties of P2G2P routes make the solution less attractive for grid balancing.
+    The effects of sector-coupling are significant, boosting VRE generation by 12-55% with both increased
+    capacities and reduced curtailments and reducing the total system cost (or levelized costs of energy)
+    by 6-14% under 96% decarbonization scenarios. Both the cost savings and emission reductions from sector
+    coupling increase with H$_2$ demand for other end-uses, more than doubling for a 96% decarbonization
+    scenario as H$_2$ demand quadraples. Moreover, we found that the deployment of carbon capture and
+    storage is more cost-effective in the H$_2$ sector because of the lower cost and higher utilization
+    rate. These findings highlight the importance of using an integrated multi-sector energy system framework
+    with multiple energy vectors in planning energy system decarbonization pathways.
+
+    '
+  claims: []  # off-topic: sector coupling via hydrogen to lower system decarbonization cost, no electrolysis-specific efficiency figure
+- source_id: openalex:W2951522974
+  title: 'Hydrogen Storage for Mobility: A Review'
+  abstract: 'Numerous reviews on hydrogen storage have previously been published. However, most of these
+    reviews deal either exclusively with storage materials or the global hydrogen economy. This paper
+    presents a review of hydrogen storage systems that are relevant for mobility applications. The ideal
+    storage medium should allow high volumetric and gravimetric energy densities, quick uptake and release
+    of fuel, operation at room temperatures and atmospheric pressure, safe use, and balanced cost-effectiveness.
+    All current hydrogen storage technologies have significant drawbacks, including complex thermal management
+    systems, boil-off, poor efficiency, expensive catalysts, stability issues, slow response rates, high
+    operating pressures, low energy densities, and risks of violent and uncontrolled spontaneous reactions.
+    While not perfect, the current leading industry standard of compressed hydrogen offers a functional
+    solution and demonstrates a storage option for mobility compared to other technologies.
+
+    '
+  claims: []  # off-topic: reviews hydrogen storage technologies for mobility, not electrolysis efficiency/cost
+- source_id: arxiv:2211.11097v2
+  title: Annual Benefit Analysis of Integrating the Seasonal Hydrogen Storage into the Renewable Power
+    Grids
+  abstract: 'There has been growing interest in integrating hydrogen storage into power grids with high
+    renewable penetration levels. The economic benefits and power grid reliability are both essential
+    for hydrogen storage integration. In this paper, an annual scheduling model (ASM) for energy hubs
+    (EH) coupled power grids is proposed to investigate the annual benefits of seasonal hydrogen storage
+    (SHS). Each energy hub consists of hydrogen storage, electrolyzers, and fuel cells. The electrical
+    and hydrogen energy can be exchanged on the bus with the energy hub. The physical constraints for
+    both grids and EHs are enforced in ASM. The proposed ASM considers the intra-season daily operation
+    of the EH coupled grids. Four typical daily profiles are used in ASM to represent the grid conditions
+    in four seasons, which reduces the computational burden. Besides, both the intra-season and cross-season
+    hydrogen exchange and storage are modeled in the ASM. Hence, the utilization of hydrogen storage is
+    optimized on a year-round level. Numerical simulations are conducted on the IEEE 24-bus system. The
+    simulation results indicate that seasonal hydrogen storage can effectively save the annual operation
+    cost and reduce renewable curtailments.
+
+    '
+  claims: []  # off-topic: annual benefit analysis of seasonal hydrogen storage integration, no electrolysis efficiency/cost figure
+- source_id: openalex:W2905218447
+  title: The role of hydrogen and fuel cells in the global energy system
+  abstract: 'Hydrogen has been ‘just around the corner’ for decades, but now offers serious alternatives
+    for decarbonising global heat, power and transport.
+
+    '
+  claims: []  # off-topic: broad review of hydrogen/fuel cells in the global energy system, no specific efficiency/cost figure
+- source_id: openalex:W3046715738
+  title: Techno-Economic Analysis on an Electrochemical Non-oxidative Deprotonation Process for Ethylene
+    Production from Ethane
+  abstract: 'This report has been prepared as part of a study for Light Water Reactor Sustainability (LWRS)
+    program to evaluate the technical and economic feasibility of integrating a light-water reactor (LWR)
+    nuclear power plant (NPP) with an electrochemical, nonoxidative deprotonation (ENDP) process for production
+    of ethylene from ethane. Process synthesis and modeling were utilized to assess the economic feasibility.
+    ENDP is a novel, early TRL (~1-2) process for producing ethylene and hydrogen via the electrochemical
+    dehydrogenation of ethane. It is currently being demonstrated at the laboratory scale at Idaho National
+    Laboratory (INL). Ethane is a plentiful feedstock that is separated as a condensate during natural
+    gas processing. The U.S. LWR NPP fleet is facing increasing financial challenges due to the expansion
+    of solar and wind power, as well as the low price of natural gas. Alternative strategies are being
+    sought to increase the revenues of NPPs and to find new applications for NPP heat and electricity
+    during periods of overgeneration. NPPs enable solar and wind generating-capacity buildout by providing
+    carbon-free baseload capacity needed for times when solar and wind are unable to generate. Overgeneration
+    occurs during periods when excess electricity is generated due to high solar- or wind-energy output.
+    During these times, NPPs are either paying to curtail wind and solar power or are flexibly operating
+    by turning down their reactor power and generation output. Flexible operations can have impacts on
+    NPP fuel cycles and maintenance while also decreasing revenue. An NPP could alternatively provide
+    carbon-free energy for process-heat steam, cooling water for cooling duties, and house-load electricity
+    to industrial processes, such as ENDP, as an alternative revenue-generating source. In conventional
+    chemical processes, energy and utilities are generated by utilizing fossil fuels, such as coal, fuel
+    oils, and natural gas, resulting in significant emissions of carbon dioxide greenhouse gases (GHGs).
+    Ethylene production via the current industry-standard process of steam cracking, for example, is energy
+    intensive and uses large furnaces burning large amounts of natural gas to “crack” feedstocks from
+    ethane and naphtha to heavy-gasoils into lighter olefinic molecules (such as ethylene, propylene,
+    etc). Steam cracking is a mature and optimized industrial process, but remains both capital and energy
+    intensive. Thus, the steam-cracking process is the subject of frequent process-intensification studies
+    to reduce the process-energy demand. The primary purpose of this report is to present a scaled modeling
+    and techno-economic analysis (TEA) of the novel ENDP process for producing ethylene and hydrogen from
+    ethane. This TEA provides the related chemical process and economic analysis for the production of
+    ethylene and hydrogen via the ENDP process and compares it with conventional industrial steam cracking
+    of ethane for ethylene production. Given that the ENDP process is still in the early research stage,
+    two ENDP cases are evaluated in this study: the projected current case 1 and the predicted future
+    case 2. Case 1 is based on current results obtained from laboratory results on button cells. Case
+    2 is a predicted future case assuming improvements to the ENDP process are made. The results are compared
+    with those of a reference conventional steam cracking process. The main difference between the two
+    ENDP cases is the single-pass ethylene yield. It is 13% in current case versus 40% in future case
+    at 500 °C operation temperature. The future case assumes that reasonable improvements to the ENDP
+    process will be made in order to enable higher ethane conversion and ethylene yield. Results shows
+    the overall energy and mass balance for the ENDP future predicted Case 2 integrated with a 1000 MWe
+    NPP. For an ethane feed of 111 metric ton (tonne) per hour, the ENDP plant produces 84 tonne/hour
+    ethylene, 7 tonne/hour of hydrogen and a stream of 20 tonne/hour of other C₃ to C₄ hydrocarbons which
+    can be sold as a co-product stream. This process requires 280 MWe power, 49 MWt steam, and 26 MWt
+    cooling duty from an NPP, and 52 MWt of refrigeration duty. The ENDP future case exhibits several
+    advantages over traditional steam cracking, including a 50% reduction in capital costs, a 20% decrease
+    in operating costs, a 77% reduction in process-energy required, and a more than 70% reduction in carbon
+    footprint. For the ENDP future case with an internal rate of return (IRR) of 12% and a selling price
+    of ethylene at $0.44/kg ($0.2/lb), the anticipated net present value (NPV) for this project is $270
+    MM and the discounted payback period is eight years of operation. It is worth noting that the current
+    industrial ethylene selling price is near $0.44/kg ($0.2/lbs) which is a historically record low price.
+    When the NPV is set equal to zero at an IRR of 12%, the minimum selling price (MSP) of ethylene is
+    $0.37/kg for Case 2. This MSP is the price at which the project will break even, which is 48% lower
+    than that of steam cracking ($0.71/kg), indicating a promising economic feasibility when compared
+    to the conventional steam-cracking process. The high MSP of the steam-cracking process is mainly due
+    to its high capital costs ($1,110M), which are more than three times higher than that of the ENDP
+    future case.
+
+    '
+  claims: []  # off-topic: techno-economics of electrochemical ethylene production, unrelated to water electrolysis for hydrogen
+- source_id: openalex:W3038586156
+  title: 'Power-to-hydrogen as seasonal energy storage: an uncertainty analysis for optimal design of
+    low-carbon multi-energy systems'
+  abstract: 'This study analyzes the factors leading to the deployment of Power-to-Hydrogen (PtH2) within
+    the optimal design of district-scale Multi-Energy Systems (MES). To this end, we utilize an optimization
+    framework based on a mixed integer linear program that selects, sizes, and operates technologies in
+    the MES to satisfy electric and thermal demands, while minimizing annual costs and CO2 emissions.
+    We conduct a comprehensive uncertainty analysis that encompasses the entire set of technology (e.g.
+    cost, efficiency, lifetime) and context (e.g. economic, policy, grid carbon footprint) input parameters,
+    as well as various climate-referenced districts (e.g. environmental data and energy demands) at a
+    European-scope. Minimum-emissions MES, with large amounts of renewable energy generation and high
+    ratios of seasonal thermal-to-electrical demand, optimally achieve zero operational CO2 emissions
+    by utilizing PtH2 seasonally to offset the long-term mismatch between renewable generation and energy
+    demand. PtH2 is only used to abate the last 5–10% emissions, and it is installed along with a large
+    battery capacity to maximize renewable self-consumption and completely electrify thermal demand with
+    heat pumps and fuel cells. However, this incurs additional cost. Additionally, we show that ‘traditional’
+    MES comprised of renewables and short-term energy storage are able to decrease emissions by 90% with
+    manageable cost increases. The impact of uncertainty on the optimal system design reveals that the
+    most influential parameter for PtH2 implementation is (1) heat pump efficiency as it is the main competitor
+    in providing renewable-powered heat in winter. Further, battery (2) capital cost and (3) lifetime
+    prove to be significant as the competing electrical energy storage technology. In the face of policy
+    uncertainties, a CO2 tax shows large potential to reduce emissions in district MES without cost implications.
+    The results illustrate the importance of capturing the dynamics and uncertainties of short- and long-term
+    energy storage technologies for assessing cost and CO2 emissions in optimal MES designs over districts
+    with different geographical scopes.
+
+    '
+  claims: []  # off-topic: power-to-hydrogen seasonal storage design uncertainty analysis, no electrolysis efficiency/cost figure
+- source_id: openalex:W3192381394
+  title: 'Industrial decarbonization via hydrogen: A critical and systematic review of developments, socio-technical
+    systems and policy options'
+  abstract: 'Industrial decarbonization is a daunting challenge given the relative lack of low-carbon
+    options available for “hard to decarbonize” industries such as iron and steel, cement, and chemicals.
+    Hydrogen, however, offers one potential solution to this dilemma given that is an abundant and energy
+    dense fuel capable of not just meeting industrial energy requirements, but also providing long-duration
+    energy storage. Despite the abundance and potential of hydrogen, isolating it and utilizing it for
+    industrial decarbonization remains logistically challenging and is, in many cases, expensive. Industrial
+    utilization of hydrogen is currently dominated by oil refining and chemical production with nearly
+    all of the hydrogen used in these applications coming from fossil fuels. The generation of low-carbon
+    or zero-carbon hydrogen for industrial applications requires new modes of hydrogen production that
+    either intrinsically produce no carbon emissions or are combined with carbon capture technologies.
+    This review takes a sociotechnical perspective to examine the full range of industries and industrial
+    processes for which hydrogen can support decarbonization and the technical, economic, social and political
+    factors that will impact hydrogen adoption.
+
+    '
+  claims: []  # off-topic: systematic review of industrial hydrogen decarbonization socio-technical factors, no efficiency/cost figure
+- source_id: openalex:W3171119529
+  title: The role of hydrogen in the transition from a petroleum economy to a low-carbon society
+  abstract: 'A radical decarbonization pathway for the Norwegian society towards 2050 is presented. The
+    paper focuses on the role of hydrogen in the transition, when present Norwegian petroleum export is
+    gradually phased out. The study is in line with EU initiatives to secure cooperation opportunities
+    with neighbouring countries to establish an international hydrogen market. Three analytical perspectives
+    are combined. The first uses energy models to investigate the role of hydrogen in an energy and power
+    market perspective, without considering hydrogen export. The second, uses an economic equilibrium
+    model to examine the potential role of hydrogen export in value creation. The third analysis is a
+    socio-technical case study on the drivers and barriers for hydrogen production in Norway. Main conclusions
+    are that access to renewable power and hydrogen are prerequisites for decarbonization of transport
+    and industrial sectors in Norway, and that hydrogen is a key to maintain a high level of economic
+    activity. Structural changes in the economy, impacts of new technologies, and key enablers and barriers
+    in this transition are discussed.
+
+    '
+  claims: []  # off-topic: discusses hydrogen's role in transition from petroleum economy, no efficiency/cost figure
+- source_id: openalex:W2179683481
+  title: Low-cost solution to the grid reliability problem with 100% penetration of intermittent wind,
+    water, and solar for all purposes
+  abstract: 'This study addresses the greatest concern facing the large-scale integration of wind, water,
+    and solar (WWS) into a power grid: the high cost of avoiding load loss caused by WWS variability and
+    uncertainty. It uses a new grid integration model and finds low-cost, no-load-loss, nonunique solutions
+    to this problem on electrification of all US energy sectors (electricity, transportation, heating/cooling,
+    and industry) while accounting for wind and solar time series data from a 3D global weather model
+    that simulates extreme events and competition among wind turbines for available kinetic energy. Solutions
+    are obtained by prioritizing storage for heat (in soil and water); cold (in ice and water); and electricity
+    (in phase-change materials, pumped hydro, hydropower, and hydrogen), and using demand response. No
+    natural gas, biofuels, nuclear power, or stationary batteries are needed. The resulting 2050-2055
+    US electricity social cost for a full system is much less than for fossil fuels. These results hold
+    for many conditions, suggesting that low-cost, reliable 100% WWS systems should work many places worldwide.
+
+    '
+  claims: []  # off-topic: 100% wind-water-solar grid reliability proposal, not electrolysis-specific
+- source_id: openalex:W2891238692
+  title: Decarbonisation of Urban Freight Transport Using Electric Vehicles and Opportunity Charging
+  abstract: 'The high costs of using electric vehicles (EVs) is hindering wide-spread adoption of an EV-centric
+    decarbonisation strategy for urban freight transport. Four opportunity charging (OC) strategies—during
+    breaks and shift changes, during loading activity, during unloading activity, or while driving on
+    highways—are evaluated towards reducing EV costs. The study investigates the effect of OC on the lifecycle
+    costs and carbon dioxide emissions of four cases of different urban freight transport operations.
+    Using a parametric vehicle model, the weight and battery capacity of operationally suitable fleets
+    were calculated for ten scenarios (i.e., one diesel vehicle scenario, two EV scenarios without OC,
+    and seven EV scenarios with four OC strategies and two charging technology types). A linearized energy
+    consumption model sensitive to vehicle load was used to calculate the fuel and energy used by fleets
+    for the transport operations. OC was found to significantly reduce lifecycle costs, and without any
+    strong negative influence on carbon dioxide emissions. Other strong influences on lifecycle costs
+    are the use of inductive technology, extension of service lifetime, and reduction of battery price.
+    Other strong influences on carbon dioxide emissions are the use of inductive technology and the emissions
+    factors of electricity production.
+
+    '
+  claims: []  # off-topic: urban freight electrification with EVs, unrelated to electrolysis
+- source_id: arxiv:2301.08454v1
+  title: 'Integrated Planning of Multi-energy Grids: Concepts and Challenges'
+  abstract: 'In order to meet ever-stricter climate targets and achieve the eventual decarbonization of
+    the energy supply of German industrial metropolises, the focus is on gradually phasing out nuclear
+    power, then coal and gas combined with the increased use of renewable energy sources and employing
+    hydrogen as a clean energy carrier. While complete electrification of the energy supply of households
+    and the transportation sector may be the ultimate goal, a transitional phase is necessary as such
+    massive as well as rapid expansion of the electrical distribution grid is infeasible. Additionally,
+    German industries have expressed their plans to use hydrogen as their primary strategy in meeting
+    carbon targets. This poses challenges to the existing electrical, gas, and heating distribution grids.
+    It becomes necessary to integrate the planning and developing procedures for these grids to maximize
+    efficiencies and guarantee security of supply during the transition. The aim of this paper is thus
+    to highlight those challenges and present novel concepts for the integrated planning of the three
+    grids as one multi-energy grid.
+
+    '
+  claims: []  # off-topic: multi-energy grid integrated planning concepts/challenges, no electrolysis efficiency/cost figure
+- source_id: openalex:W1807119897
+  title: The potential of renewables versus natural gas with CO 2 capture and storage for power generation
+    under CO 2 constraints
+  abstract: 'The costs of intermittent renewable energy systems (IRES) and power storage technologies
+    are compared on a level playing field to those of natural gas combined cycle power plants with CO2
+    capture and storage (NGCC–CCS). To account for technological progress over time, an “experience curve”
+    approach is used to project future levelised costs of electricity (LCOE) based on technology progress
+    ratios and deployment rates in worldwide energy scenarios, together with European energy and technology
+    cost estimates. Under base case assumptions, the LCOE in 2040 for baseload NGCC–CCS plants is estimated
+    to be 71 €2012/MWh. In contrast, the LCOE for electricity generated intermittently from IRES is estimated
+    at 68, 82, and 104 €2012/MWh for concentrated solar power, offshore wind, and photovoltaic systems,
+    respectively. Considering uncertainties in costs, deployment rates and geographical conditions, LCOE
+    ranges for IRES are wider than for NGCC–CCS. We also assess energy storage technologies versus NGCC–CCS
+    as backup options for IRES. Here, for base case assumptions NGCC–CCS with an LCOE of 90 €2012/MWh
+    in 2040 is more costly than pumped hydro storage (PHS) or compressed air and energy storage (CAES)
+    with LCOEs of 57 and 88 €2012/MWh, respectively. Projected costs for battery backup are 78, 149, and
+    321 €2012/MWh for Zn–Br, ZEBRA, and Li-ion battery systems, respectively. Finally, we compare four
+    stylised low-carbon systems on a common basis (including all ancillary costs for IRES). In the 2040
+    base case, the system employing only NGCC–CCS has the lowest LCOE and lowest cost of CO2 avoided with
+    CO2 emissions of 45 kg/MWh. A zero CO2 emission system with IRES plus PHS as backup is 42% more expensive
+    in terms of LCOE, and 13% more costly than a system with IRES plus NGCC–CCS backup with emissions
+    of 23 kg CO2/MWh. Sensitivity results and study limitations are fully discussed within the paper.
+
+    '
+  claims: []  # off-topic: compares renewable and gas-CCS experience-curve LCOE, not electrolysis-specific
+- source_id: openalex:W2964403006
+  title: 'Economic and Environmental Prospects for Battery Electric‐ and Fuel Cell Vehicles: A Review'
+  abstract: 'Abstract Due to the pressing environmental problems coming from the transport sector, interest
+    in electric vehicles (EVs) has increased significantly over the last decade. Although different types
+    of EVs are available on the market, the largest contribution to the reduction of environmental problems
+    could be made through zero‐emission vehicles, such as battery electric vehicles (BEVs) and fuel cell
+    vehicles (FCVs). Each of these vehicles has some advantages and disadvantages. The problem they share
+    is the high purchase price in comparison to conventional gasoline vehicles. Through the improvement
+    of battery performance, further technological learning and a mix of different direct and indirect
+    supporting policy measures, the competiveness of EVs could be significantly improved. EVs could already
+    contribute to the reduction of emissions today, however the full environmental benefit of BEVs and
+    FCVs is related to the mix of the primary energy sources used for electricity generation and hydrogen
+    production. The increasing use of renewable energy sources in electricity generation makes EVs more
+    environmentally friendly. Since total emissions are also dependent on the embedded emissions of cars,
+    their lifetime as well as their usage (specific vehicle kilometers driven per year) have significant
+    impacts on the total emissions per km driven.
+
+    '
+  claims: []  # off-topic: reviews economic/environmental prospects of BEV and fuel cell vehicles, not electrolysis production efficiency
+- source_id: arxiv:2206.14279v1
+  title: 'The Benefits of Hydrogen Energy Transmission and Conversion Systems to the Renewable Power Grids:
+    Day-ahead Unit Commitment'
+  abstract: 'The curtailment of renewable energy is more frequently observed as the renewable penetration
+    levels are rising rapidly in modern power systems. It is a waste of free and green renewable energy
+    and implies current power grids are unable to accommodate more renewable sources. One major reason
+    is that higher power transmission capacity is required for higher renewable penetration level. Another
+    major reason is the volatility of the renewable generation. The hydrogen mix or pure hydrogen pipeline
+    can both transfer and store the energy in the form of hydrogen. However, its potential of accelerating
+    renewable integration has not been investigated. In this paper, hydrogen pipeline networks, combined
+    with power-to-hydrogen (P2H) and hydrogen-to-power (H2P) facilities, are organized to form a Hydrogen
+    Energy Transmission and Conversion System (HETCS). We investigate the operation of power systems coupled
+    with HETCS, and propose the day-ahead security-constrained unit commitment (SCUC) with HETCS. The
+    SCUC simulation is conducted on a modified IEEE 24-bus power system with HETCS. Simulation results
+    show HETCS can substantially reduce the renewable curtailment, CO2 emission, load payment and total
+    operational cost. This study validates the HETCS can be a promising solution to achieve net-zero renewable
+    grids.
+
+    '
+  claims: []  # off-topic: benefits of hydrogen transmission/conversion to grids, no electrolysis efficiency/cost figure
+- source_id: openalex:W2723344177
+  title: Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar
+  abstract: 'A number of analyses, meta-analyses, and assessments, including those performed by the Intergovernmental
+    Panel on Climate Change, the National Oceanic and Atmospheric Administration, the National Renewable
+    Energy Laboratory, and the International Energy Agency, have concluded that deployment of a diverse
+    portfolio of clean energy technologies makes a transition to a low-carbon-emission energy system both
+    more feasible and less costly than other pathways. In contrast, Jacobson et al. [Jacobson MZ, Delucchi
+    MA, Cameron MA, Frew BA (2015) Proc Natl Acad Sci USA 112(49):15060-15065] argue that it is feasible
+    to provide "low-cost solutions to the grid reliability problem with 100% penetration of WWS [wind,
+    water and solar power] across all energy sectors in the continental United States between 2050 and
+    2055", with only electricity and hydrogen as energy carriers. In this paper, we evaluate that study
+    and find significant shortcomings in the analysis. In particular, we point out that this work used
+    invalid modeling tools, contained modeling errors, and made implausible and inadequately supported
+    assumptions. Policy makers should treat with caution any visions of a rapid, reliable, and low-cost
+    transition to entire energy systems that relies almost exclusively on wind, solar, and hydroelectric
+    power.
+
+    '
+  claims: []  # off-topic: evaluation of a 100% wind-water-solar reliable grid proposal, not electrolysis-specific
+- source_id: arxiv:2509.10734v1
+  title: Multi-sectoral Impacts of H2 and Synthetic Fuels Adoption for Heavy-duty Transportation Decarbonization
+  abstract: 'Policies focused on deep decarbonization of regional economies emphasize electricity sector
+    decarbonization alongside electrification of end-uses. There is growing interest in utilizing hydrogen
+    (H2) produced via electricity to displace fossil fuels in difficult-to-electrify sectors. One such
+    case is heavy-duty vehicles (HDV), which represent a substantial and growing share of transport emissions
+    as light-duty vehicles electrify. Here, we assess the bulk energy system impact of decarbonizing the
+    HDV segment via either H2, or drop-in synthetic liquid fuels produced from H2 and CO2. Our analysis
+    soft-links two modeling approaches: (a) a bottom-up transport demand model producing a variety of
+    final energy demand scenarios for the same service demand and (b) a multi-sectoral capacity expansion
+    model that co-optimizes power, H2 and CO2 supply chains under technological and policy constraints
+    to meet exogenous final energy demands. Through a case study of Western Europe in 2040 under deep
+    decarbonization constraints, we quantify the energy system implications of different levels of H2
+    and synthetic fuels adoption in the HDV sector under scenarios with and without CO2 sequestration.
+    In the absence of CO2 storage, substitution of liquid fossil fuels in HDVs is essential to meet the
+    deep decarbonization constraint across the modeled power, H2 and transport sectors. Additionally,
+    utilizing H2 HDVs reduces decarbonization costs and fossil liquids demand, but could increase natural
+    gas consumption. While H2 HDV adoption reduces the need for direct air capture (DAC), synthetic fuel
+    adoption increases DAC investments and total system costs. The study highlights the trade-offs across
+    transport decarbonization pathways, and underscores the importance of multi-sectoral consideration
+    in decarbonization studies.
+
+    '
+  claims: []  # off-topic: multi-sectoral impacts of H2/synthetic fuels for heavy-duty transport, no electrolysis efficiency/cost figure
+- source_id: arxiv:2209.10389v1
+  title: 'Powering Europe with North Sea Offshore Wind: The Impact of Hydrogen Investments on Grid Infrastructure
+    and Power Prices'
+  abstract: 'Hydrogen will be a central cross-sectoral energy carrier in the decarbonization of the European
+    energy system. This paper investigates how a large-scale deployment of green hydrogen production affects
+    the investments in transmission and generation towards 2060, analyzes the North Sea area with the
+    main offshore wind projects, and assesses the development of an offshore energy hub. Results indicate
+    that the hydrogen deployment has a tremendous impact on the grid development in Europe and in the
+    North Sea. Findings indicate that total power generation capacity increases around 50%. The offshore
+    energy hub acts mainly as a power transmission asset, leads to a reduction in total generation capacity,
+    and is central to unlock the offshore wind potential in the North Sea. The effect of hydrogen deployment
+    on power prices is multifaceted. In regions where power prices have typically been lower than elsewhere
+    in Europe, it is observed that hydrogen increases the power price considerably. However, as hydrogen
+    flexibility relieves stress in high-demand periods for the grid, power prices decrease in average
+    for some countries. This suggests that while the deployment of green hydrogen will lead to a significant
+    increase in power demand, power prices will not necessarily experience a large increase.
+
+    '
+  claims: []  # off-topic: North Sea offshore wind hydrogen investment impact on grid infrastructure, no electrolysis efficiency/cost figure
+- source_id: openalex:W3157937408
+  title: Life Cycle Assessment of Electric Vehicles and Hydrogen Fuel Cell Vehicles Using the GREET Model—A
+    Comparative Study
+  abstract: 'Facing global warming and recent bans on the use of diesel in vehicles, there is a growing
+    need to develop vehicles powered by renewable energy sources to mitigate greenhouse gas and pollutant
+    emissions. Among the various forms of non-fossil energy for vehicles, hydrogen fuel is emerging as
+    a promising way to combat global warming. To date, most studies on vehicle carbon emissions have focused
+    on diesel and electric vehicles (EVs). Emission assessment methodologies are usually developed for
+    fast-moving consumer goods (FMCG) which are non-durable household goods such as packaged foods, beverages,
+    and toiletries instead of vehicle products. There is an increase in the number of articles addressing
+    the product carbon footprint (PCF) of hydrogen fuel cell vehicles in the recent years, while relatively
+    little research focuses on both vehicle PCF and fuel cycle. Zero-emission vehicles initiative has
+    also brought the importance of investigating the emission throughout the fuel cycle of hydrogen fuel
+    cell and its environmental impact. To address these gaps, this study uses the life-cycle assessment
+    (LCA) process of GREET (greenhouse gases, regulated emissions, and energy use in transportation) to
+    compare the PCF of an EV (Tesla Model 3) and a hydrogen fuel cell car (Toyota MIRAI). According to
+    the GREET results, the fuel cycle contributes significantly to the PCF of both vehicles. The findings
+    also reveal the need for greater transparency in the disclosure of relevant information on the PCF
+    methodology adopted by vehicle manufacturers to enable comparison of their vehicles’ emissions. Future
+    work will include examining the best practices of PCF reporting for vehicles powered by renewable
+    energy sources as well as examining the carbon footprints of hydrogen production technologies based
+    on different methodologies.
+
+    '
+  claims: []  # off-topic: life cycle assessment comparison of EVs and fuel cell vehicles, not electrolysis efficiency/cost
+- source_id: arxiv:2203.11263v1
+  title: 'Assessing trade-offs among electrification and grid decarbonization in a clean energy transition:
+    Application to New York State'
+  abstract: 'A modeling framework is presented to investigate trade-offs among decarbonization from increased
+    low-carbon electricity generation and electrification of heating and vehicles. The model is broadly
+    applicable but relies on high-fidelity parameterization of existing infrastructure and anticipated
+    electrified loads; this study applies it to New York State where detailed data is available. Trade-offs
+    are investigated between end use electrification and renewable energy deployment in terms of supply
+    costs, generation and storage capacities, renewable resource mix, and system operation. Results indicate
+    that equivalent emissions reductions can be achieved at lower costs to the grid by prioritizing electrification
+    with 40-70% low-carbon electricity supply instead of aiming for complete grid decarbonization. With
+    60% electrification and 50% low-carbon electricity, approximately 1/3 emissions reductions can be
+    achieved at current supply costs; with only 20% electrification, 90% low-carbon electricity is required
+    to achieve the same emissions reductions, resulting in 43% higher grid costs. In addition, three primary
+    cost drivers are identified for a system undergoing decarbonization: (1) decreasing per-unit costs
+    of existing infrastructure with increasing electrified demand, (2) higher in-state generation costs
+    from low-carbon sources relative to gas-based and hydropower generation, and (3) increasing integration
+    costs at high percentages of low-carbon electricity.
+
+    '
+  claims: []  # off-topic: electrification/grid decarbonization trade-offs for New York, no electrolysis efficiency/cost figure
+- source_id: openalex:W3135742023
+  title: Sector coupling <i>via</i> hydrogen to lower the cost of energy system decarbonization
+  abstract: 'Sector coupling via H 2 could significantly reduce the cost of energy system decarbonization
+    by providing extra flexibility for variable renewable energy integration.
+
+    '
+  claims: []  # off-topic: sector coupling via hydrogen to lower decarbonization cost (duplicate topic to arxiv:2103.03442v1), no electrolysis-specific efficiency figure
+- source_id: openalex:W2755333171
+  title: Potential for natural evaporation as a reliable renewable energy resource
+  abstract: 'About 50% of the solar energy absorbed at the Earth''s surface drives evaporation, fueling
+    the water cycle that affects various renewable energy resources, such as wind and hydropower. Recent
+    advances demonstrate our nascent ability to convert evaporation energy into work, yet there is little
+    understanding about the potential of this resource. Here we study the energy available from natural
+    evaporation to predict the potential of this ubiquitous resource. We find that natural evaporation
+    from open water surfaces could provide power densities comparable to current wind and solar technologies
+    while cutting evaporative water losses by nearly half. We estimate up to 325 GW of power is potentially
+    available in the United States. Strikingly, water''s large heat capacity is sufficient to control
+    power output by storing excess energy when demand is low, thus reducing intermittency and improving
+    reliability. Our findings motivate the improvement of materials and devices that convert energy from
+    evaporation.The evaporation of water represents an alternative source of renewable energy. Building
+    on previous models of evaporation, Cavusoglu et al. show that the power available from this natural
+    resource is comparable to wind and solar power, yet it does not suffer as much from varying weather
+    conditions.
+
+    '
+  claims: []  # off-topic: natural evaporation as a renewable energy resource, unrelated to electrolysis
+- source_id: arxiv:2410.21026v1
+  title: 'Systemic Decarbonization of Road Freight Transport: A Comprehensive Total Cost of Ownership
+    Model'
+  abstract: 'The decarbonization of road freight transport is crucial for reducing greenhouse gas emissions
+    (GHG) and achieving climate neutrality goals. This study develops a comprehensive Total Cost of Ownership
+    (TCO) model to evaluate the economic viability and strategic pathways for decarbonizing road freight
+    transport. The model integrates vehicles with infrastructures, encompassing costs associated with
+    acquisition, operation, maintenance, energy consumption, environmental impacts, and end-of-life considerations.
+    Our analysis covers medium- and heavy-duty vehicles across eight powertrain types, with variants on
+    battery sizes and fuel cell powers, incorporating key financial parameters, technological advancements,
+    and policy incentives. Data sources include real-world fleet data and costs gathered from expert interviews,
+    cross-referenced with multiple public resources. Findings indicate that zero-emission and near-zero-emission
+    vehicles, though currently more expensive, will become cost-competitive with diesel vehicles by leveraging
+    advancements in battery, fuel cell, and hydrogen technologies.
+
+    '
+  claims: []  # off-topic: total cost of ownership model for road freight decarbonization, unrelated to electrolysis
+adversarial_pairs:
+- claim_a_id: el8
+  claim_b_id: el5
+  label: contradicts
+- claim_a_id: el1
+  claim_b_id: el9
+  label: agrees
+- claim_a_id: el8
+  claim_b_id: el9
+  label: agrees
+- claim_a_id: el6
+  claim_b_id: el7
+  label: unrelated
+  note: near-miss
+- claim_a_id: el4
+  claim_b_id: el8
+  label: unrelated
+  note: near-miss
+- claim_a_id: el2
+  claim_b_id: el3
+  label: unrelated
+  note: near-miss
+- claim_a_id: el5
+  claim_b_id: el3
+  label: agrees
+expert_confidence_rank:
+- el8
+- el9
+- el1
+- el4
+- el7
+- el6
+- el3
+- el5
+- el2
+expected_abstention: false

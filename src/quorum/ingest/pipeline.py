@@ -24,7 +24,7 @@ from sqlalchemy.orm import Session
 
 from ..db.models import Chunk, Document, Embedding
 from ..db.session import make_engine, make_sessionmaker
-from . import core_select, snapshot
+from . import core_select, retrieval_select, snapshot
 from .arxiv import fetch_arxiv
 from .chunking import chunk_document
 from .embeddings import MODEL_NAME, MODEL_REVISION, embed_texts
@@ -211,6 +211,19 @@ def run_select_core(per_question: int = 10) -> int:
     return count
 
 
+def run_select_retrieval(questions_path: Path, per_question: int = 50) -> int:
+    """Draw a hybrid-retrieval pool per new question and append it to the existing
+    candidates file, preserving the Phase 1 block. Read-only against the corpus."""
+    questions = retrieval_select.load_new_questions(questions_path)
+    engine = make_engine()
+    Session_ = make_sessionmaker(engine)
+    with Session_() as session:
+        grouped = retrieval_select.select_retrieval_candidates(
+            session, questions, per_question=per_question
+        )
+    return retrieval_select.merge_and_write(grouped, CORE_CANDIDATES_PATH)
+
+
 def run_dump_snapshot(path: Path) -> dict:
     """Freeze the DB documents to a JSONL snapshot and record it in the manifest.
 
@@ -280,7 +293,21 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="select contested-core candidates from the ingested corpus and exit",
     )
-    parser.add_argument("--per-question", type=int, default=10)
+    parser.add_argument(
+        "--per-question",
+        type=int,
+        default=None,
+        help="candidates per question (lexical --select-core default 10, "
+        "--from-retrieval default 50)",
+    )
+    parser.add_argument(
+        "--from-retrieval",
+        type=Path,
+        default=None,
+        metavar="PATH",
+        help="draw a hybrid-retrieval pool per new question (YAML: [{id, question, "
+        "tier}]) and append to the candidates file; use --per-question for pool size",
+    )
     parser.add_argument(
         "--dump-snapshot",
         type=Path,
@@ -310,8 +337,13 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.select_core:
-        count = run_select_core(per_question=args.per_question)
+        count = run_select_core(per_question=args.per_question or 10)
         print(f"wrote {count} core candidates to {CORE_CANDIDATES_PATH}")
+        return 0
+
+    if args.from_retrieval is not None:
+        total = run_select_retrieval(args.from_retrieval, per_question=args.per_question or 50)
+        print(f"{CORE_CANDIDATES_PATH.name} now holds {total} core candidates")
         return 0
 
     config = yaml.safe_load(args.config.read_text())

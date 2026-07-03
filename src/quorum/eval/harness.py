@@ -387,7 +387,7 @@ def format_report(report: dict[str, Any]) -> str:
         )
         lines.append(
             f"    abstention-correct  {ab['accuracy']:.3f}  "
-            f"({ab['correct']}/{ab['total']} questions; carbon_tax abstains) [report-only]"
+            f"({ab['correct']}/{ab['total']} questions abstain as the gold expects) [gated]"
         )
         thr = gen.get("abstention_confidence_threshold")
         if thr is not None:

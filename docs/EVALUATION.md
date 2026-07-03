@@ -432,3 +432,114 @@ The deployed app reads its own Postgres directly as application infrastructure,
 not as a model-driven external tool surface, so still no `.mcp.json`;
 docs/adr/ADR-0008 records the decision and supersedes the "revisit at deploy" line
 in ADR-0007.
+
+## Gold expansion and gate flips (v1.1)
+
+The v1.1 gold set grew from 5 questions and 49 adversarial pairs to 25 questions
+and 184 pairs. The point was not a bigger number; it was to give the three
+canary-thin metrics enough signal to gate instead of merely report. Three flipped
+(contradiction-recall, abstention-correctness, confidence-rank); the flips, their
+triggers, and their rollbacks are in docs/adr/ADR-0010. This section records how
+the gold was built and the honesty caveats that ride with it.
+
+### Expansion protocol and blind labeling
+The 20 new questions span three tiers: 10 contested, 5 structural-abstention, and
+5 rank-probes (later 4, see below). Candidate source pools were drawn by the hybrid
+retriever, stance-neutral, top-N per question, and Roy signed off the 20 questions
+before any worksheet was generated. A rank-probe whose pool could not support at
+least 6 plausibly relevant sources was replaced, not padded (onshore-wind-lcoe was
+swapped for nuclear-smr-cost on that rule).
+
+Labeling stayed blind, and this is the load-bearing constraint. The independence
+principle (labeling/RUBRIC.md) forbids any model involvement in setting claims,
+polarities, pairs, or confidence ranks, because contradiction-recall and
+confidence-rank are exactly the metrics flipping to gated: if a model helped author
+the gold, those metrics would measure the system against itself. So this deviates
+from the T-prompt, which had the agent draft candidate claims and pairs: the agent
+drafted only questions and pools, and Roy hand-authored every claim, pair, and rank
+on empty worksheets. The deviation is deliberate and preserves the gate.
+
+### Context-recall: scorer definition change
+recall_at_k now returns NaN for a question with no gold sources (the 5 structural-
+abstention questions), and the mean ignores NaN, the same convention the Spearman
+mean already used. So context-recall@10 is the mean over the 20 questions that have
+gold sources: 0.5194. Counting the empty-gold rows as 0.0 instead would read 0.4155
+over 25, which is not a retrieval regression but an artifact of scoring abstention
+rows as if they were retrieval probes. Both numbers are stated for transparency; the
+gated metric is the 0.5194 over 20. The change is in src/quorum/retrieval/evaluate.py
+(math.nan for empty gold_sources, a NaN-ignoring mean). Validation: an ephemeral
+re-embed reproduces the original Phase-1 retrieval byte-for-byte (old mean 0.509),
+so the move is a scoring-convention change, not a retrieval change.
+
+### The pool-drawn softer recall bar
+The new questions' gold_sources are drawn from the retrieval pool the labeler saw,
+not from an independent exhaustive sweep of the corpus. That makes context-recall on
+the new questions a softer bar than on the 5 originals, where the gold was curated
+independently: a source outside the pool can never be a gold miss for a new question.
+This is a known, accepted limitation of expanding gold from a retrieval pool; it is
+recorded here rather than hidden, and it is why the recall floor stays conservative.
+
+### Confidence-rank: the honest replacement
+The old 0.455 was a 4-question directional number. Over 18 rankable questions
+(non-abstention, at least two ranked claims) the mean is 0.1872, with a bootstrap
+90% CI of [0.0699, 0.2991] (half-width 0.1146, seeded and deterministic). The
+interval excludes zero, so the correlation is weak-but-positive, not noise. The
+conditional flip criterion (n >= 15 and CI half-width <= 0.15) is met. The floor
+(0.10) sits above the CI low by design; ADR-0010 explains why that is regression
+protection, not a claim the true value exceeds 0.10. Tuning the confidence formula
+to lift the number is named future work, not done here.
+
+### Contradiction-recall: the metric discriminates again
+Over 23 confident-contradict gold pairs (was 4, all already caught), recall is
+0.4167. A value below 1.000 is the healthy outcome: the metric now separates a good
+detector from a lucky one instead of resting on a handful of pre-caught pairs. The 4
+Phase-4a canary contradictions stay individually asserted, so the broad recall and
+the canary are independent guards.
+
+### Abstention-correctness and the two standing false-abstentions
+7 abstention positives (was 1); 23 of 25 correct, 0.92. The two misses are
+hydropower-reservoir-methane and offshore-wind-capacity-factor. Both were checked
+against the committed blind labels: for a false-abstention to stand as a real system
+limitation rather than a gold error, the labeler's adversarial pairs must contain at
+least one cross-source `agrees` pair (two claims from different sources), so the
+corpus genuinely can corroborate a confident answer that the frozen formula declined
+to give. Both have such a pair, so both stand as documented limitations, not gold
+fixes. Relabeling a question because the system abstained would be score-driven, the
+exact failure mode the Phase-4a re-curation guarded against.
+
+Battery-cost-learning-rate was the counter-case. Its blind labels contain no
+cross-source `agrees` pair, so the corpus cannot corroborate a confident answer and
+the abstention is correct. It was relabeled to expected_abstention, flipping only the
+flag: its claims, pairs, and rank stay intact, with the one-line rubric justification
+in the worksheet. That moves it from rank-probe to abstention, which is why the
+rank-probe tier is now 4 questions, flagged not padded.
+
+### Two tier-floor deviations, flagged not padded
+Two tiers landed below their nominal target counts and are accepted as-is rather than
+padded with weak questions: the rank-probe tier at 4 (after the battery relabel) and
+the near-miss hard-negative count. Padding to hit a round number would degrade the
+gold; the deviations are recorded here and in the PR as flagged-not-padded.
+
+### Deviation from the T-prompt's model-independence assumption
+Beyond the blind-authoring deviation above, the T-prompt assumed the agent would
+supply candidate claims and pairs for the labeler to accept or reject. That path was
+not taken, for the independence reason: the agent's role was capped at questions and
+pools. The gating metrics are therefore free of model authorship end to end.
+
+### Bootstrap CI, and the regen
+The Spearman CI is a seeded bootstrap (src/quorum/reasoning/metrics.py,
+bootstrap_mean_ci, NaN-dropped, deterministic), so the recompute stays bit-stable and
+CI never depends on a random seed. The v1.1 artifacts were regenerated under the same
+frozen pins (claude-sonnet-4-6, reason-v1, generate-v2, bge-base at the pinned
+revision, snapshot 2026-06-27-climate-v1) at a $10 one-shot spend cap; actual spend
+was $6.92. The below-floor gate tests (a synthetic sub-floor value per newly gated
+metric, and the confidence-rank conditional exercised in both branches) lock the
+gate behavior.
+
+### Incident: corpus wipe during triage
+During v1.1 triage a full test run was pointed at the live deploy database, and a
+DB-fixture teardown deleted the 1000-document corpus. It was restored from the frozen
+snapshot. The root cause and the guard added in response (a DB test fixture that
+refuses to run against a database already holding documents unless QUORUM_TEST_DB=1
+is set) are written up in docs/incidents/2026-07-03-corpus-wipe.md and ship in this
+PR.

@@ -1,0 +1,114 @@
+{
+  "note": "Judge corpus split for the faithfulness judge (v1.2). 40 percent train / 60 percent holdout, stratified so every tier appears in both halves. Deterministic: within each tier the sorted question ids fill train first. Sealed in v1.1; v1.2 may not move a row. Sidecar only; the fixture schema in examples/quorum_v1/models.py is untouched.",
+  "train_fraction": 0.4,
+  "splits": {
+    "carbon_tax_effectiveness": {
+      "tier": "phase1",
+      "split": "train"
+    },
+    "ccs_cost_effectiveness": {
+      "tier": "phase1",
+      "split": "train"
+    },
+    "ev_lifecycle_emissions": {
+      "tier": "phase1",
+      "split": "holdout"
+    },
+    "nuclear_decarbonization": {
+      "tier": "phase1",
+      "split": "holdout"
+    },
+    "renewable_grid_reliability": {
+      "tier": "phase1",
+      "split": "holdout"
+    },
+    "beccs_carbon_negative": {
+      "tier": "contested",
+      "split": "train"
+    },
+    "cement_deep_decarbonization": {
+      "tier": "contested",
+      "split": "train"
+    },
+    "demand_response_peak": {
+      "tier": "contested",
+      "split": "train"
+    },
+    "green_hydrogen_costeffective": {
+      "tier": "contested",
+      "split": "train"
+    },
+    "grid_battery_storage_cost": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "heatpump_cold_climate": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "hydropower_reservoir_methane": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "rooftop_solar_cost_shift": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "soil_carbon_durability": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "wind_backup_emissions": {
+      "tier": "contested",
+      "split": "holdout"
+    },
+    "amoc_collapse_century": {
+      "tier": "abstention",
+      "split": "train"
+    },
+    "climate_finance_adaptation": {
+      "tier": "abstention",
+      "split": "train"
+    },
+    "climate_migration_2050": {
+      "tier": "abstention",
+      "split": "holdout"
+    },
+    "coral_reef_2c_loss": {
+      "tier": "abstention",
+      "split": "holdout"
+    },
+    "permafrost_carbon_feedback": {
+      "tier": "abstention",
+      "split": "holdout"
+    },
+    "battery_cost_learning_rate": {
+      "tier": "abstention",
+      "split": "train"
+    },
+    "electrolysis_efficiency_cost": {
+      "tier": "rank_probe",
+      "split": "train"
+    },
+    "nuclear_smr_cost": {
+      "tier": "rank_probe",
+      "split": "holdout"
+    },
+    "offshore_wind_capacity_factor": {
+      "tier": "rank_probe",
+      "split": "holdout"
+    },
+    "solar_pv_lcoe": {
+      "tier": "rank_probe",
+      "split": "holdout"
+    }
+  },
+  "amendments": [
+    {
+      "question_id": "battery_cost_learning_rate",
+      "change": "tier rank_probe -> abstention",
+      "split_preserved": "train",
+      "reason": "relabeled to expected_abstention in v1.1 (no cross-source agrees pair in the blind labels; corpus cannot corroborate a confident answer). The sealed train/holdout assignment is unchanged; only the tier metadata moved."
+    }
+  ]
+}

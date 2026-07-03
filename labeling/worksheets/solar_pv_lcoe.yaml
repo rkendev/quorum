@@ -1,0 +1,1084 @@
+question_id: solar_pv_lcoe
+question: How far has the levelized cost of utility-scale solar photovoltaic power fallen?
+candidates:
+- source_id: arxiv:1609.06000v1
+  title: Levelized Cost of Energy for PV and Grid Scale Energy Storage Systems
+  abstract: 'With the increasing penetration of renewable energy sources and energy storage devices in
+    the power system, it is important to evaluate the cost of the system by using Levelized Cost of Energy
+    (LCOE). In this paper a new metric, Levelized Cost of Delivery (LCOD) is proposed to calculate the
+    LCOE for the energy storage. The recent definitions in LCOE for renewable energy system has been reviewed.
+    From fundamental principles, it is demonstrated that there is a need to introduce a new method to
+    evaluate LCOE of the system as the conventional LCOE is not applicable for renewable energy storage
+    systems. Three years of solar irradiance data in Africa collected from Johannesburg and the national
+    load data from Kenya are obtained for case studies. The proposed cost calculation methods are evaluated
+    for two types of storage technologies (Vanadium Redox Battery (VRB) and Lithium-ion) with real-life
+    data. It shows that the marginal LCOE and LCOD indices can be used to assist policymakers to consider
+    the discount rate and the type of storage technology for a cost effective renewable storage energy
+    system.
+
+    '
+  claims: []  # off-topic: proposes a new LCOE metric for storage, no PV LCOE trend figure
+- source_id: arxiv:2202.02711v1
+  title: Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution
+    Networks
+  abstract: 'Deep energy decarbonization cannot be achieved without high penetration of renewables. At
+    higher renewable energy penetrations, the variability and intermittent nature of solar photovoltaic
+    (PV) electricity can cause ramping issues with existing fossil fuel generation, requiring longer term
+    energy storage to increase the reliability of grid operation. A proton exchange membrane electrolyzer
+    can produce H2and serves as a utility controllable load. The produced H2 can then be stored and converted
+    back into electricity, or mixed with natural gas, or used as transportation fuel, or chemical feedstock.
+    This paper considers the perspective of the distribution system operator that operates the distributed
+    energy resources on a standard IEEE 33-node distribution network considering the technical and physical
+    constraints with the goal of minimizing total investment and operation cost. Different case studies,
+    at very high PV penetrations are considered to show the challenges and path to net-zero emission energy
+    production using H2 energy. Sensitivity of utility PV costs and electrolyzer capital costs on producing
+    H2 at $1/kg are presented showing that the distribution network could produce 100% renewable electricity
+    and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030
+    with accelerated cost declines.
+
+    '
+  claims:
+  - claim_id: pv1
+    claim_text: With accelerated cost declines, utility PV and electrolyzer costs could fall enough to
+      reach $1/kg H2 production by 2030, implying continued steep PV cost reduction.
+    polarity: affirms
+- source_id: arxiv:2505.14186v1
+  title: Effects of system-blind prosumers in energy models
+  abstract: 'Prosumer households that generate and store electricity from rooftop PV installations play
+    an increasing role in electricity markets around the world. As retail tariffs usually do not convey
+    time-varying wholesale price signals to households and the rollout of smart meters is low in many
+    countries, prosumers do not necessarily self-consume and feed-in solar electricity in a system-friendly
+    way. The effects of such system-blind behaviours are typically neglected in energy system models,
+    which rarely account for prosumers. In this paper, we embed a calibrated self-generation constraint
+    into a linear capacity expansion model to approximate the incentives of prosumers to minimise their
+    electricity bills. We apply our method to a German case study for 2030 featuring sector coupling with
+    battery electric vehicles. We show that parametrising the self-generation constraint such that the
+    prosumer electricity bill is as low as possible approximates prosumer decisions well for a broad range
+    of tariff schemes. Based on this, we quantify distortions that might arise in energy models that do
+    not account for prosumers. For our case study, we find that the optimal battery storage capacity increases
+    by up to 200% if prosumer constraints are included. The main driver is the imperfect substitutability
+    between home and utility-scale batteries. We conclude that energy system models could benefit from
+    implementing this straightforward method.
+
+    '
+  claims: []  # off-topic: models prosumer self-consumption behavior, no LCOE figure
+- source_id: arxiv:2212.12742v2
+  title: Global LCOEs of decentralized off-grid renewable energy systems
+  abstract: 'Recent global events emphasize the importance of a reliable energy supply. One way to increase
+    energy supply security is through decentralized off-grid renewable energy systems, for which a growing
+    number of case studies are researched. This review gives a global overview of the levelized cost of
+    electricity (LCOE) for these autonomous energy systems, which range from 0.03 \$_{2021}/kWh to over
+    1.00 \$_{2021}/kWh worldwide. The average LCOEs for 100% renewable energy systems have decreased by
+    9% annually between 2016 and 2021 from 0.54 \$_{2021}/kWh to 0.29 \$_{2021}/kWh, presumably due to
+    cost reductions in renewable energy and storage technologies. Furthermore, we identify and discuss
+    seven key reasons why LCOEs are frequently overestimated or underestimated in literature, and how
+    this can be prevented in the future. Our overview can be employed to verify findings on off-grid systems,
+    to assess where these systems might be deployed and how costs evolve.
+
+    '
+  claims:
+  - claim_id: pv2
+    claim_text: Average LCOEs for 100% renewable off-grid energy systems fell about 9% annually from 2016
+      to 2021, from $0.54/kWh to $0.29/kWh.
+    polarity: affirms
+- source_id: openalex:W4200165410
+  title: Potential Infrastructure Cost Savings at Hybrid Wind Plus Solar PV Plants
+  abstract: 'This report documents the creation of NREL''s Balance of System model for Hybrid Renewable
+    Energy Systems (HybridBOSSE). Balance of System (BOS) costs account for approximately 30% of the capital
+    expenditure required to install a land-based wind plant, and as much as 40% of the cost of installing
+    a solar PV plant. Hybrid Renewable Energy systems present an opportunity to combine balance of system
+    components to achieve cost savings, and HybridBOSSE aims to provide a component-level model to determine
+    the associated BOS costs in a hybrid renewable energy system. Prior BOS models for hybrid systems
+    (at NREL and elsewhere) have relied on empirical curve fits of legacy industry data, limiting their
+    utility and their predictive ability for new technology combinations and configurations, such as those
+    found in Hybrid Plants. Hybrid plants at the utility scale have considerably more interest in the
+    last number of years, with ever-growing capacities in the interconnection queues, and many large developers
+    pivoting to only consider hybrid plants going forward. As these plants become a commercial reality,
+    the need for a detailed analysis of costs in a hybrid plant to fully exploit the available cost savings
+    grows. The tool developed and documented in this work, HybridBOSSE, provides an open-source, python-based
+    method of assessing the costs in hybrid plants. This analysis capability unlocks greater certainty
+    in hybrid plant costs, as well as the ability to examine scenarios of hybridization and glean combinations
+    that offer the greatest flexibility and cost reduction.
+
+    '
+  claims: []  # off-topic: balance-of-system cost modeling tool, no LCOE trend figure
+- source_id: arxiv:2105.03562v1
+  title: Deeply decarbonizing residential and urban central districts through photovoltaics plus electric
+    vehicle applications
+  abstract: 'With the costs of renewable energy technologies declining, new forms of urban energy systems
+    are emerging that can be established in a cost-effective way. The SolarEV City concept has been proposed
+    that uses rooftop Photovoltaics (PV) to its maximum extent, combined with Electric Vehicle (EV) with
+    bi-directional charging for energy storage. Urban environments consist of various areas, such as residential
+    and commercial districts, with different energy consumption patterns, building structures, and car
+    parks. The cost effectiveness and decarbonization potentials of PV + EV and PV (+ battery) systems
+    vary across these different urban environments and change over time as cost structures gradually shift.
+    To evaluate these characteristics, we performed techno-economic analyses of PV, battery, and EV technologies
+    for a residential area in Shinchi, Fukushima and the central commercial district of Kyoto, Japan between
+    2020 and 2040. We found that PV + EV and PV only systems in 2020 are already cost competitive relative
+    to existing energy systems (grid electricity and gasoline car). In particular, the PV + EV system
+    rapidly increases its economic advantage over time, particularly in the residential district which
+    has larger PV capacity and EV battery storage relative to the size of energy demand. Electricity exchanges
+    between neighbors (e.g., peer-to-peer or microgrid) further enhanced the economic value (net present
+    value) and decarbonization potential of PV + EV systems up to 23 percent and 7 percent in 2030, respectively.
+    These outcomes have important strategic implications for urban decarbonization over the coming decades.
+
+    '
+  claims: []  # off-topic: PV+EV urban case study cost-competitiveness, not a general LCOE trend
+- source_id: openalex:W2723344177
+  title: Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar
+  abstract: 'A number of analyses, meta-analyses, and assessments, including those performed by the Intergovernmental
+    Panel on Climate Change, the National Oceanic and Atmospheric Administration, the National Renewable
+    Energy Laboratory, and the International Energy Agency, have concluded that deployment of a diverse
+    portfolio of clean energy technologies makes a transition to a low-carbon-emission energy system both
+    more feasible and less costly than other pathways. In contrast, Jacobson et al. [Jacobson MZ, Delucchi
+    MA, Cameron MA, Frew BA (2015) Proc Natl Acad Sci USA 112(49):15060-15065] argue that it is feasible
+    to provide "low-cost solutions to the grid reliability problem with 100% penetration of WWS [wind,
+    water and solar power] across all energy sectors in the continental United States between 2050 and
+    2055", with only electricity and hydrogen as energy carriers. In this paper, we evaluate that study
+    and find significant shortcomings in the analysis. In particular, we point out that this work used
+    invalid modeling tools, contained modeling errors, and made implausible and inadequately supported
+    assumptions. Policy makers should treat with caution any visions of a rapid, reliable, and low-cost
+    transition to entire energy systems that relies almost exclusively on wind, solar, and hydroelectric
+    power.
+
+    '
+  claims: []  # off-topic: critiques a 100% WWS grid study, no PV LCOE figures
+- source_id: openalex:W2743742106
+  title: General Design Procedures for Airport-Based Solar Photovoltaic Systems
+  abstract: 'A source of large surface areas for solar photovoltaic (PV) farms that has been largely overlooked
+    in the 13,000 United States of America (U.S.) airports. This paper hopes to enable PV deployments
+    in most airports by providing an approach to overcome the three primary challenges identified by the
+    Federal Aviation Administration (FAA): (1) reflectivity and glare; (2) radar interference; and (3)
+    physical penetration of airspace. First, these challenges and precautions that must be adhered to
+    for safe PV projects deployment at airports are reviewed and summarized. Since one of the core concerns
+    for PV and airport symbiosis is solar panel reflectivity, and because this data is largely estimated,
+    a controlled experiment is conducted to determine worst-case values of front panel surface reflectivity
+    and compare them to theoretical calculations. Then a general approach to implement solar PV systems
+    in an airport is outlined and this approach is applied to a case study airport. The available land
+    was found to be over 570 acres, which would generate more than 39,000% of the actual annual power
+    demand of the existing airport. The results are discussed while considering the scaling potential
+    of airport-based PV systems throughout the U.S.
+
+    '
+  claims: []  # off-topic: airport PV siting/design guidance, no cost figures
+- source_id: arxiv:2211.05062v1
+  title: Land Use Trade-offs in Decarbonization of Electricity Generation in the American West
+  abstract: 'Land-use conflicts may constrain the unprecedented rates of renewable energy deployment required
+    to meet the decarbonization goals of the Inflation Reduction Act (IRA). This paper employs geospatially
+    resolved data and a detailed electricity system capacity expansion model to generate 160 affordable,
+    zero-carbon electricity supply portfolios for the American west and evaluates the land use impacts
+    of each portfolio. Less than 4% of all sites suitable for solar development and 17% of all wind sites
+    appear in this set of portfolios. Of these sites, 53% of solar and 85% of wind sites exhibit higher
+    development risk and potential for land use conflict. We thus find that clean electricity goals cannot
+    be achieved in an affordable manner without substantial renewable development on sites with potential
+    for land use conflict. However, this paper identifies significant flexibility across western U.S.
+    states to site renewable energy or alter the composition of the electricity supply portfolio to ameliorate
+    potential conflicts.
+
+    '
+  claims: []  # off-topic: land-use conflict analysis, no LCOE numbers
+- source_id: openalex:W2913709558
+  title: The Potential Role of Concentrating Solar Power within the Context of DOE's 2030 Solar Cost Targets
+  abstract: 'To continue the momentum for cost reduction in solar technologies, DOE recently established
+    2030 cost targets for that would make solar one of the lowest-cost sources of new electricity in the
+    United States. The potential impacts of achieving the 2030 cost targets for solar photovoltaics (PV)
+    were recently explored in a related publication, which found significant potential for solar PV deployment
+    and generation, particularly when coupled with low-cost storage. Building on this previous report,
+    the present analysis evaluates the potential impacts of simultaneously achieving the 2030 cost targets
+    for both PV and concentrating solar power with thermal energy storage (CSP-TES) systems in the contiguous
+    United States, with a detailed evaluation of the role that CSP-TES plays in realizing those impacts.
+    The evolution of the contiguous U.S. electricity system is evaluated with NREL''s Renewable Energy
+    Deployment System (ReEDS) model, which has been specifically designed to represent the time and locational
+    value of renewable generation technologies in the U.S. power system. This analysis suggests achievement
+    of the SunShot cost targets for CSP-TES might lead to dramatic growth in CSP-TES capacity, with accelerated
+    deployment after the 2030 target is achieved. Based on our representation of the 2030 cost targets
+    in ReEDS, economically-competitive CSP-TES could primarily be deployed in a dispatch able, high-capacity
+    factor configuration, which allows it to provide valuable services to the power sector and results
+    in a generation profile for CSP-TES that is complementary to that of variable PV. Aggressive cost
+    reductions for CSP-TES could also make such a configuration economically competitive across the contiguous
+    United States, which is a a result that warrants additional analysis in terms of potential siting,
+    permitting, regulatory, and construction challenges in these new regions and markets. The modeled
+    capacity expansion of both CSP-TES and PV in our scenarios that achieve the 2030 cost targets requires
+    most growth in transmission capacity at a pace that is consistent with historical buildout rates,
+    and could result in reduced electricity prices and power system costs, water usage, and air emissions.
+    Finally, sensitivity analysis suggests that the cumulative capacity and geographic extent of CSP-TES
+    deployment in our low-cost solar scenarios is highly sensitive to the post-2030 cost reductions for
+    CSP-TES and future price of natural gas, and that significant competition exists among renewable energy
+    and energy storage technologies, assuming aggressive cost reductions for each. For example, significant
+    competition between CSP-TES and PV with battery storage indicates the similar role that these systems
+    play in capacity planning and grid operations, as well as the fact that low-cost battery storage would
+    help improve the capacity value of low-cost PV into the future.
+
+    '
+  claims:
+  - claim_id: pv3
+    claim_text: DOE's 2030 solar cost targets aim to make solar PV one of the lowest-cost sources of new
+      electricity in the United States.
+    polarity: affirms
+- source_id: arxiv:2203.11263v1
+  title: 'Assessing trade-offs among electrification and grid decarbonization in a clean energy transition:
+    Application to New York State'
+  abstract: 'A modeling framework is presented to investigate trade-offs among decarbonization from increased
+    low-carbon electricity generation and electrification of heating and vehicles. The model is broadly
+    applicable but relies on high-fidelity parameterization of existing infrastructure and anticipated
+    electrified loads; this study applies it to New York State where detailed data is available. Trade-offs
+    are investigated between end use electrification and renewable energy deployment in terms of supply
+    costs, generation and storage capacities, renewable resource mix, and system operation. Results indicate
+    that equivalent emissions reductions can be achieved at lower costs to the grid by prioritizing electrification
+    with 40-70% low-carbon electricity supply instead of aiming for complete grid decarbonization. With
+    60% electrification and 50% low-carbon electricity, approximately 1/3 emissions reductions can be
+    achieved at current supply costs; with only 20% electrification, 90% low-carbon electricity is required
+    to achieve the same emissions reductions, resulting in 43% higher grid costs. In addition, three primary
+    cost drivers are identified for a system undergoing decarbonization: (1) decreasing per-unit costs
+    of existing infrastructure with increasing electrified demand, (2) higher in-state generation costs
+    from low-carbon sources relative to gas-based and hydropower generation, and (3) increasing integration
+    costs at high percentages of low-carbon electricity.
+
+    '
+  claims: []  # off-topic: NY electrification trade-offs, no PV LCOE figure
+- source_id: openalex:W1807119897
+  title: The potential of renewables versus natural gas with CO 2 capture and storage for power generation
+    under CO 2 constraints
+  abstract: 'The costs of intermittent renewable energy systems (IRES) and power storage technologies
+    are compared on a level playing field to those of natural gas combined cycle power plants with CO2
+    capture and storage (NGCC–CCS). To account for technological progress over time, an “experience curve”
+    approach is used to project future levelised costs of electricity (LCOE) based on technology progress
+    ratios and deployment rates in worldwide energy scenarios, together with European energy and technology
+    cost estimates. Under base case assumptions, the LCOE in 2040 for baseload NGCC–CCS plants is estimated
+    to be 71 €2012/MWh. In contrast, the LCOE for electricity generated intermittently from IRES is estimated
+    at 68, 82, and 104 €2012/MWh for concentrated solar power, offshore wind, and photovoltaic systems,
+    respectively. Considering uncertainties in costs, deployment rates and geographical conditions, LCOE
+    ranges for IRES are wider than for NGCC–CCS. We also assess energy storage technologies versus NGCC–CCS
+    as backup options for IRES. Here, for base case assumptions NGCC–CCS with an LCOE of 90 €2012/MWh
+    in 2040 is more costly than pumped hydro storage (PHS) or compressed air and energy storage (CAES)
+    with LCOEs of 57 and 88 €2012/MWh, respectively. Projected costs for battery backup are 78, 149, and
+    321 €2012/MWh for Zn–Br, ZEBRA, and Li-ion battery systems, respectively. Finally, we compare four
+    stylised low-carbon systems on a common basis (including all ancillary costs for IRES). In the 2040
+    base case, the system employing only NGCC–CCS has the lowest LCOE and lowest cost of CO2 avoided with
+    CO2 emissions of 45 kg/MWh. A zero CO2 emission system with IRES plus PHS as backup is 42% more expensive
+    in terms of LCOE, and 13% more costly than a system with IRES plus NGCC–CCS backup with emissions
+    of 23 kg CO2/MWh. Sensitivity results and study limitations are fully discussed within the paper.
+
+    '
+  claims:
+  - claim_id: pv4
+    claim_text: Using an experience-curve approach, the projected 2040 LCOE for utility-scale photovoltaic
+      systems is about 104 EUR2012/MWh.
+    polarity: affirms
+  - claim_id: pv5
+    claim_text: The same experience-curve analysis projects lower 2040 LCOEs for concentrated solar power
+      (68 EUR/MWh) and offshore wind (82 EUR/MWh) than for photovoltaics.
+    polarity: qualifies
+- source_id: openalex:W2895508149
+  title: 'Setting with the Sun: The Impacts of Renewable Energy on Wholesale Power Markets'
+  abstract: 'Policies supporting investment in renewable electricity have been a cornerstone of climate
+    policy in many parts of the world. While previous empirical work explores the economic and environmental
+    impacts of renewable production, the focus has exclusively been on the short-run impacts of expanding
+    renewable supply. In this paper, we shed light on the longer run impacts of renewable expansions.
+    Focusing on the California electricity market, we estimate how wholesale electricity prices have responded
+    to a dramatic increase in utility-scale solar capacity. While a substantial decline in daily average
+    prices can be attributed to the solar capacity expansion, this average price impact masks a substantial
+    decrease in mid-day prices combined with an increase in shoulder hour prices. These results imply
+    that short-term power markets are responding to the renewable expansion in a fashion that could sustain
+    more flexible conventional generation, while seriously undermining the economic viability of traditional
+    baseload generation technologies.
+
+    '
+  claims: []  # off-topic: wholesale price impacts of solar expansion, not an LCOE trend
+- source_id: openalex:W320003081
+  title: Renewables, nuclear, or fossil fuels? Scenarios for Great Britain’s power system considering
+    costs, emissions and energy security
+  abstract: 'Mitigating climate change is driving the need to decarbonize the electricity sector, for
+    which various possible technological options exist, alongside uncertainty over which options are preferable
+    in terms of cost, emissions reductions, and energy security. To reduce this uncertainty, we here quantify
+    two questions for the power system of Great Britain (England, Wales and Scotland): First, when compared
+    within the same high-resolution modeling framework, how much do different combinations of technologies
+    differ in these three respects? Second, how strongly does the cost and availability of grid-scale
+    storage affect overall system cost, and would it favor some technology combinations above others?
+    We compare three main possible generation technologies: (1) renewables, (2) nuclear, and (3) fossil
+    fuels (with/without carbon capture and storage). Our results show that across a wide range of these
+    combinations, the overall costs remain similar, implying that different configurations are equally
+    feasible both technically and economically. However, the most economically favorable scenarios are
+    not necessarily favorable in terms of emissions or energy security. The availability of grid-scale
+    storage in scenarios with little dispatchable generation can reduce overall levelized electricity
+    cost by up to 50%, depending on storage capacity costs. The UK can rely on its domestic wind and solar
+    PV generation at lower renewable shares, with levelized costs only rising more than 10% above the
+    mean of 0.084 GBP/kWh for shares of 50% and below at a 70% share, which is 35% higher. However, for
+    more than an 80% renewable generation share to be economically feasible, large-scale storage, significantly
+    more power imports, or domestic dispatchable renewables like tidal range must be available.
+
+    '
+  claims:
+  - claim_id: pv6
+    claim_text: In a Great Britain power system model, relying on domestic wind and solar PV keeps levelized
+      electricity costs low, rising only above 10% of the ~0.084 GBP/kWh mean once renewable share exceeds
+      70%.
+    polarity: qualifies
+- source_id: openalex:W3123354280
+  title: Decreasing market value of variable renewables can be avoided by policy action
+  abstract: 'Although recent studies have shown that electricity systems with shares of wind and solar
+    above 80% can be affordable, economists have raised concerns about market integration. Correlated
+    generation from variable renewable sources depresses market prices, which can cause wind and solar
+    to cannibalise their own revenues and prevent them from covering their costs from the market. This
+    cannibalisation appears to set limits on the integration of wind and solar, and thus to contradict
+    studies that show that high shares are cost effective. Here we show from theory and with simulation
+    examples how market incentives interact with prices, revenue and costs for renewable electricity systems.
+    The decline in average revenue seen in some recent literature is due to an implicit policy assumption
+    that technologies are forced into the system, whether it be with subsidies or quotas. This decline
+    is mathematically guaranteed regardless of whether the subsidised technology is variable or not. If
+    instead the driving policy is a carbon dioxide cap or tax, wind and solar shares can rise without
+    cannibalising their own market revenue, even at penetrations of wind and solar above 80%. The strong
+    dependence of market value on the policy regime means that market value needs to be used with caution
+    as a measure of market integration. Declining market value is not necessarily a sign of integration
+    problems, but rather a result of policy choices.
+
+    '
+  claims: []  # off-topic: market value/cannibalization of renewables, not LCOE
+- source_id: openalex:W2179683481
+  title: Low-cost solution to the grid reliability problem with 100% penetration of intermittent wind,
+    water, and solar for all purposes
+  abstract: 'This study addresses the greatest concern facing the large-scale integration of wind, water,
+    and solar (WWS) into a power grid: the high cost of avoiding load loss caused by WWS variability and
+    uncertainty. It uses a new grid integration model and finds low-cost, no-load-loss, nonunique solutions
+    to this problem on electrification of all US energy sectors (electricity, transportation, heating/cooling,
+    and industry) while accounting for wind and solar time series data from a 3D global weather model
+    that simulates extreme events and competition among wind turbines for available kinetic energy. Solutions
+    are obtained by prioritizing storage for heat (in soil and water); cold (in ice and water); and electricity
+    (in phase-change materials, pumped hydro, hydropower, and hydrogen), and using demand response. No
+    natural gas, biofuels, nuclear power, or stationary batteries are needed. The resulting 2050-2055
+    US electricity social cost for a full system is much less than for fossil fuels. These results hold
+    for many conditions, suggesting that low-cost, reliable 100% WWS systems should work many places worldwide.
+
+    '
+  claims: []  # off-topic: 100% WWS grid reliability solution, no PV LCOE figure
+- source_id: arxiv:2401.16626v2
+  title: Implications of Zoning Ordinances for Rural Utility-Scale Solar Deployment and Power System Decarbonization
+    in the Great Lakes Region
+  abstract: 'Local zoning ordinances across the United States have the impact of restricting development
+    of energy infrastructure, including utility-scale solar photovoltaics. While these ordinances may
+    be developed for legitimate purposes to protect public health and safety, they could impede or increase
+    costs of power sector decarbonization. We quantify the role of utility-scale solar zoning ordinances
+    on power sector decarbonization across the Great Lakes region (Illinois, Indiana, Michigan, Minnesota,
+    Ohio, and Wisconsin) by integrating 6,300 rural community zoning ordinances into a power system planning
+    model. Relative to no ordinances, solar zoning ordinances reduce total potential deployment of solar
+    PV by 52% (or 1.6 TW) across our region. Currently, however, the biggest zoning barrier to deployment
+    is zoning ordinances which are silent on utility-scale solar. Deployment restrictions translate to
+    up to 4 GW greater investment needs and 5.6% greater PV investment costs to achieve a 10% PV generation
+    target. Starker shifts occur at the state level, e.g. Wisconsin sees a 40% reduction in PV investments
+    due to zoning restrictions. Our results underscore the need for planning that aligns local zoning
+    laws with state and regional goals.
+
+    '
+  claims: []  # off-topic: zoning ordinance impact on solar deployment, no cost figure
+- source_id: arxiv:2412.00874v1
+  title: 'Techno-Economic Assessment of Net-Zero Energy Buildings: Financial Projections and Incentives
+    for Achieving Energy Decarbonization Goals'
+  abstract: 'Recent advancements, net-zero emission policies, along with declining costs of renewable
+    energy, battery storage, and electric vehicles (EVs), are accelerating the transition toward cleaner,
+    more resilient energy systems. This paper conducts a comprehensive techno-economic analysis of Net-Zero
+    Energy Buildings (NZEBs) within Florida''s energy transition by 2050. The analysis focuses on the
+    financial advantages of integrating rooftop photovoltaic (PV) systems, battery storage, and EVs collectively
+    compared to reliance on grid electricity for both existing and newly built homes in Orlando, Florida.
+    By leveraging federal incentives like the Investment Tax Credit and considering energy efficiency
+    improvements, residents can achieve significant savings. Simulation results show that existing homes
+    with a 9.5 kW PV system and 42.2 kWh battery are projected to generate positive returns by 2029, while
+    newly constructed homes meet this threshold as early as 2024. Also, rooftop solar used to charge an
+    EV can save up to 100 dollars per month for residents compared to gasoline. Combining PV and battery
+    storage not only lowers electric bills but also enhances grid independence and resilience against
+    grid outages. Beyond individual savings, NZEBs contribute to grid stability by reducing electricity
+    demand and supporting utility-scale renewable applications. These advancements lower infrastructure
+    costs, help Florida residents and utilities align with national decarbonization goals, retain approximately
+    $23 Billion dollars within the state and foster progress toward a sustainable, low-carbon future.
+
+    '
+  claims: []  # off-topic: net-zero building financial projections, not utility PV LCOE
+- source_id: openalex:W3159184961
+  title: 'Economic Analysis of the Investments in Battery Energy Storage Systems: Review and Current Perspectives'
+  abstract: 'Sources such as solar and wind energy are intermittent, and this is seen as a barrier to
+    their wide utilization. The increasing grid integration of intermittent renewable energy sources generation
+    significantly changes the scenario of distribution grid operations. Such operational challenges are
+    minimized by the incorporation of the energy storage system, which plays an important role in improving
+    the stability and the reliability of the grid. This study provides the review of the state-of-the-art
+    in the literature on the economic analysis of battery energy storage systems. The paper makes evident
+    the growing interest of batteries as energy storage systems to improve techno-economic viability of
+    renewable energy systems; provides a comprehensive overview of key methodological possibilities for
+    researchers interested in economic analysis of battery energy storage systems; indicates the need
+    to use adequate economic indicators for investment decisions; and identifies key research topics of
+    the analyzed literature: (i) photovoltaic systems with battery energy storage systems for residential
+    areas, (ii) comparison between energy storage technologies, (iii) power quality improvement. The last
+    key contribution is the proposed research agenda.
+
+    '
+  claims: []  # off-topic: review of battery storage economics, not PV LCOE
+- source_id: arxiv:2112.07247v3
+  title: 30.000 ways to reach 55% decarbonization of the European electricity sector
+  abstract: 'Climate change mitigation is a global challenge that, however, needs to be resolved by national-level
+    authorities, resembling a tragedy of the commons. This paradox is reflected at European scale, as
+    climate commitments are made by the EU collectively, but implementation is the responsibility of individual
+    Member States. Here, we investigate 30.000 near-optimal effort-sharing scenarios where the European
+    electricity sector is decarbonized by at least 55% relative to 1990, in line with 2030 ambitions.
+    Using a highly detailed brownfield electricity system optimization model, the optimal electricity
+    system is simulated for a suite of effort-sharing scenarios. Results reveal large inequalities in
+    the efforts required to decarbonize national electricity sectors, with some countries facing cost-optimal
+    pathways to reach 55% emission reductions, while others are confronted with relatively high abatement
+    costs. Specifically, we find that several countries with modest or low levels of GDP per capita will
+    experience high abatement costs, and when passed over into electricity prices this may lead to increased
+    energy poverty in certain parts of Europe
+
+    '
+  claims: []  # off-topic: effort-sharing decarbonization scenarios, no PV LCOE figure
+- source_id: openalex:W2606057431
+  title: Demand side flexibility for solar and wind power integration
+  abstract: 'A major increase in the use of solar and wind energy in electricity production is envisioned
+    to limit CO2 emissions, along with other low-carbon energy sources, as well as energy efficiency and
+    electrification of heating, cooling, and transportation. This requires increasing flexibility in power
+    systems, warranting the searching for enhanced flexibility in all possible sources. Wind energy has
+    already lowered electricity market prices, calling for flexibility in the short term.&#13;\nThis dissertation
+    investigates the technical and economic potential of demand side flexibility for managing the variability
+    of solar and wind production. To this end, three new mathematical models capable of optimal control
+    are presented. The first model considers a heat pump with thermal storage, batteries, and shiftable
+    appliances in a building with photovoltaics (PV); the second looks at power-to-heat conversion with
+    thermal storage in district heating and shiftable loads in a city with PV and wind; and the third
+    model focuses on space heating with heat pumps and electric vehicles in houses with PV.&#13;\nA case
+    study with the first model on a Finnish low-energy house showed a 13-25 % cost decrease and an 8-88
+    % grid feed-in decrease with cost-optimal control and hourly spot market-based pricing, compared to
+    inflexible reference control with a constant price for bought electricity. The exact values depend
+    on the PV capacity and chosen flexibility sources. Limiting grid feed-in to zero decreased the energy
+    efficiency of the control. The heat pump with storage and batteries provided more flexibility than
+    shiftable appliances.&#13;\nHelsinki, Finland was studied with the second model. For a VRE scheme
+    providing circa 50 % of the electricity consumption of the city through self-consumption, power-to-heat
+    with thermal storage could absorb all the surplus VRE production. Shiftable loads significantly reduced
+    the net load magnitude. Cost-optimally controlled power-to-heat with heat pumps and thermal storage
+    as well as load shifting with electric heating and commercial refrigeration were found to be profitable
+    investments.&#13;\nBetween 1 and 10 Swedish net zero energy houses were investigated with the third
+    model, resulting in 8-33% annual electricity cost savings per household with various system configurations,
+    along with significant increases in PV self-consumption. The cost of additional battery degradation
+    significantly decreases the added value of bi-directional vehicle-to-grid compared to flexible smart
+    charging only.&#13;\nThe thesis shows that power-to-heat in district heating, distributed electric
+    heating, commercial refrigeration, batteries, and electric vehicles are effective demand side flexibility
+    sources. They should be considered for flexibility provision in power systems with solar and wind
+    production.
+
+    '
+  claims: []  # off-topic: demand-side flexibility for wind/solar, no LCOE figure
+- source_id: openalex:W1552714839
+  title: 'Wide-Scale Adoption of Photovoltaic Energy: Grid Code Modifications Are Explored in the Distribution
+    Grid'
+  abstract: 'Current grid standards largely require that low-power (e.g., several kilowatts) single-phase
+    photovoltaic (PV) systems operate at unity power factor (PF) with maximum power point tracking (MPPT),
+    and disconnect from the grid under grid faults by means of islanding detection. However, in the case
+    of wide-scale penetration of single-phase PV systems in the distributed grid, disconnection under
+    grid faults can contribute to 1) voltage flickers, 2) power outages, and 3) system instability. This
+    article explores grid code modifications for a wide-scale adoption of PV systems in the distribution
+    grid. In addition, based on the fact that Italy and Japan have recently undertaken a major review
+    of standards for PV power conversion systems connected to low-voltage networks, the importance of
+    low voltage ride-through (LVRT) for single-phase PV power systems under grid faults is considered,
+    along with three reactive power injection strategies. Simulations are presented for a PV power system
+    with a LVRT capability and ancillary services. An example of a full-bridge single-phase grid connected
+    system is tested experimentally to demonstrate the potential benefits. Additionally, grid codes for
+    advanced PV systems with the discussed features are summarized.
+
+    '
+  claims: []  # off-topic: grid code modifications for PV, no cost figures
+- source_id: arxiv:2002.05209v3
+  title: Decreasing market value of variable renewables can be avoided by policy action
+  abstract: 'Although recent studies have shown that electricity systems with shares of wind and solar
+    above 80% can be affordable, economists have raised concerns about market integration. Correlated
+    generation from variable renewable sources depresses market prices, which can cause wind and solar
+    to cannibalise their own revenues and prevent them from covering their costs from the market. This
+    cannibalisation appears to set limits on the integration of wind and solar, and thus to contradict
+    studies that show that high shares are cost effective. Here we show from theory and with simulation
+    examples how market incentives interact with prices, revenue and costs for renewable electricity systems.
+    The decline in average revenue seen in some recent literature is due to an implicit policy assumption
+    that technologies are forced into the system, whether it be with subsidies or quotas. This decline
+    is mathematically guaranteed regardless of whether the subsidised technology is variable or not. If
+    instead the driving policy is a carbon dioxide cap or tax, wind and solar shares can rise without
+    cannibalising their own market revenue, even at penetrations of wind and solar above 80%. The strong
+    dependence of market value on the policy regime means that market value needs to be used with caution
+    as a measure of market integration. Declining market value is not necessarily a sign of integration
+    problems, but rather a result of policy choices.
+
+    '
+  claims: []  # off-topic: duplicate of market-value cannibalization paper, not LCOE
+- source_id: openalex:W2995273538
+  title: 'Direct Air Carbon Capture and Sequestration: How It Works and How It Could Contribute to Climate-Change
+    Mitigation'
+  abstract: 'Owing to the small quantity of carbon dioxide (CO2) that can be emitted before we exceed
+    the 1.5°C–2°C target of the Paris Agreement on climate change, we are increasingly likely to require
+    ways of removing significant CO2 from the atmosphere. In addition to the biological options considered
+    to date such as afforestation and bioenergy with CO2 capture, direct air carbon capture and sequestration
+    (DACCS) is emerging as a potentially important synthetic CO2 removal technology. Here, we explain
+    how DACCS works, focusing on two major processes that have been developed into large-scale pilot plants.
+    We discuss cost estimates and operational energy requirements, as well as ecological and ethical considerations.
+    We highlight the role of DACCS in the low-carbon transition by discussing its benefits, while also
+    noting potential trade-offs and uncertainties that deserve further investigation. Owing to the small
+    quantity of carbon dioxide (CO2) that can be emitted before we exceed the 1.5°C–2°C target of the
+    Paris Agreement on climate change, we are increasingly likely to require ways of removing significant
+    CO2 from the atmosphere. In addition to the biological options considered to date such as afforestation
+    and bioenergy with CO2 capture, direct air carbon capture and sequestration (DACCS) is emerging as
+    a potentially important synthetic CO2 removal technology. Here, we explain how DACCS works, focusing
+    on two major processes that have been developed into large-scale pilot plants. We discuss cost estimates
+    and operational energy requirements, as well as ecological and ethical considerations. We highlight
+    the role of DACCS in the low-carbon transition by discussing its benefits, while also noting potential
+    trade-offs and uncertainties that deserve further investigation. The United Nations Framework Convention
+    on Climate Change Paris Agreement of December 2015 states that the world should seek to limit global
+    warming to “well below 2°C,” and pursue efforts toward a 1.5°C limit, compared with preindustrial
+    temperatures, in order to avoid dangerous levels of climate change. To achieve this target, it is
+    estimated that cumulative CO2 emissions (as of January 1, 2018 onward) must not exceed 320 GtCO2 (66%
+    chance of success) or 740 GtCO2 (33% chance of success). This 1.5°C “carbon budget” has a number of
+    associated uncertainties, including those related to historical emissions, the sensitivity of global
+    warming to CO2 emissions, and the level of emissions and emissions reduction potential of non-CO2
+    greenhouse gases. Nevertheless, given that anthropogenic CO2 emissions are currently exceeding 40
+    GtCO2 per year, and have increased by ∼1% per year this decade, it would seem that without measures
+    to drastically and rapidly reduce emissions, we may breach the 1.5°C carbon budget in just a few years''
+    time. Should this budget be exceeded, the only way to return to the recommended levels is to remove
+    CO2 from the atmosphere, using what are generally referred to as negative emissions technologies (NETs).
+    The occurrence of NETs in mitigation pathways is not new. Indeed, the majority of 1.5°C emissions
+    pathways that featured in the IPCC (2018) report require the implementation of NETs to some extent,
+    particularly in the second half of the century (Figure 1). Of the negative emission strategies considered
+    in the IPCC''s reported CO2 emissions reduction pathways, biological options, such as large-scale
+    afforestation (essentially, tree planting) and a technology called bioenergy with carbon capture and
+    storage (BECCS) feature most heavily. Afforestation removes atmospheric CO2 through tree growth, as
+    part of the photosynthesis process. In the case of BECCS, atmospheric CO2 is also removed by purpose-grown
+    plants and trees, which are then harvested as biomass. The biomass can be burned to generate heat
+    and electricity, with the majority of CO2 released during combustion being captured, liquefied, and
+    sequestered in underground storage sites. Alternatively, the biomass can be converted into liquid
+    fuels (known as biofuels) in chemical processes that release CO2, which is once again captured. So
+    long as the captured CO2 exceeds that emitted by the biofuels when they are combusted, this process
+    can also achieve net removal of atmospheric CO2. For both BECCS and afforestation, there have been
+    increasing concerns regarding the viability of achieving net removals of CO2 from the atmosphere at
+    the scales necessary to match those illustrated in many mitigation pathways. Such concerns have arisen
+    principally because of land availability for afforestation, as well as the water and fertilizer requirements
+    involved in the growth of biomass, with potentially adverse consequences for grand challenges such
+    as food security and biodiversity. Alternative mitigation pathways have been explored, including those
+    that depend less on NETs and those that encourage and foster faster social and technological progress
+    in other sectors. However, afforestation and BECCS are not the only forms of NET, and recent assessments
+    consider alternative approaches, potentially with less adverse consequences. One such approach is
+    direct air carbon capture and sequestration (DACCS). The basic concept of DACCS is that, even though
+    CO2 is not highly concentrated in the atmosphere, occurring at just over 400 parts per million by
+    volume (ppmv), it is nevertheless possible to remove significant quantities every year by placing
+    large volumes of air in contact with chemicals known as sorbents. There are essentially two processes
+    by which the sorbents work. The first is known as absorption, whereby the CO2 dissolves into the sorbent
+    material. The second process is adsorption, whereby CO2 molecules adhere to the surface of the sorbent
+    material. In both cases, the sorbents are treated so that the CO2 is released from them, for sequestration
+    in geological storage sites or for utilization in the production of carbon-based fuels and other chemicals.
+    Within this broad conception of DACCS technologies there are many different basic designs. One design
+    type, being developed by major DACCS companies including Canada-based Carbon Engineering, Swiss firm
+    ClimeWorks, and US-based Global Thermostat, involves banks of fans that can circulate large volumes
+    of air among sorbents in a given time period. Alternative designs include artificial trees, as have
+    been developed at Arizona State University, which place large surface areas of sorbents in contact
+    with the atmosphere, mimicking how leaves on natural trees absorb CO2 for photosynthesis. In both
+    of these designs, after the CO2 is removed from the sorbents, they can be reused. ClimeWorks'', Carbon
+    Engineering''s, and Global Thermostat''s latest plant designs (as of October 2019) are capable of
+    capturing CO2 on the order of 1 MtCO2/year or more. Each of these plants could be replicated in many
+    locations, but there would need to be about 40,000 1-MtCO2/year plants in operation to capture all
+    current global CO2 emissions. A full life-cycle analysis of the material, energy, and other implications
+    of constructing and maintaining anything like this vast quantity of plants remains a major analytical
+    gap. The specifics of the different DACCS processes are worth elaborating, since they involve different
+    chemical sorbents with different sorbent regeneration processes, resulting in different energy requirements
+    and by-products from the sorbent manufacture. The most technically mature method for capturing atmospheric
+    CO2 is to place ambient air into contact with a strong liquid base, such as potassium hydroxide or
+    sodium hydroxide (NaOH), which dissolves the CO2. This also leads to a chemical reaction between the
+    CO2 and base, forming a carbonate solution, from which the CO2 can then be removed in a separate process
+    that involves combining the carbonate solution with a calcium hydroxide (Ca(OH)2) solution in a precipitator.
+    This regenerates the base and forms solid calcium carbonate (CaCO3), which is precipitated out of
+    the base solution. The precipitate is then sent to a calciner, where it is reacted at very high temperatures
+    (about 800°C) with oxygen (O2) from an air-separation unit, forming pure CO2 and calcium oxide (CaO).
+    The CaO is combined with water in a slaker and forms Ca(OH)2 for reuse (Figure 2). The most common
+    alternative design to the strong base variety of DACCS is to use solids (made of chemical compounds
+    called amines) that adsorb (rather than absorb) atmospheric CO2 in a two-step process: step 1 consists
+    of the adsorption of ambient CO2, while step 2 consists of the separation of the CO2 using relatively
+    low-temperature heat (around 100°C or less), pressure or humidity changes, or some combination of
+    these, to regenerate the sorbent (Figure 3). Less energy is required to separate the CO2 from the
+    amine sorbent because adsorption results in a weaker bond between the CO2 and sorbent when compared
+    with absorption into a strong base. In all cases, to ensure that these technologies provide significant
+    CO2 removal, all electricity and heat input to operate DACCS will have to come from low-carbon sources
+    (such as renewable electricity and/or natural gas combined with capture of the CO2 released by the
+    gas''s combustion). One analysis, for example, estimates that if a DACCS plant is operated with electricity
+    generated by a gas power plant (without carbon capture and storage [CCS]), the gas combustion would
+    return CO2 equal to 70%–90% of that captured by the DACCS plant to the atmosphere. Compared with conventional
+    CCS processes, DACCS is more energy and material intensive because of the greater difficulty in capturing
+    the CO2 from ambient air, where it is between 100 and 300 times as diffuse as when concentrated in
+    the flue gases of power stations burning coal and gas. This means that DACCS plants need to have a
+    much greater surface area of CO2-absorbing chemicals in contact with ambient air compared with the
+    areas or volumes of sorbents in contact with flue gases. This results in DACCS being on the order
+    of three times as energy intensive as CCS per ton of ambient CO2 removed. DACCS does, however, have
+    some distinct advantages compared with conventional CCS, which could prove beneficial to deploying
+    the technology at significant scales. For example, DACCS plants may be placed anywhere, provided low-carbon
+    energy inputs and appropriate CO2 storage and/or transport facilities to appropriate storage sites
+    are available. They do not have to be colocated with fossil fuel power generation plants or industrial
+    manufacturing plants, as with conventional CCS, and could even be based offshore. This means DACCS
+    can in principle capture the CO2 emissions from highly distributed sources such as transport, buildings,
+    and land use for forestry and agriculture, which together make up about 35% of global man-made CO2
+    emissions and which cannot be captured by conventional CCS. However, if the deployment of DACCS plants
+    is limited to those designed to utilize waste heat from sources such as industrial manufacturing and
+    thermal power plants, then (even though this would avoid the use of CO2-intensive natural gas for
+    heat) the geographical flexibility of DACCS as a NET will be suppressed. There have been several estimates
+    of DACCS costs over the past 15 years. The earliest placed CO2 capture costs in the range US$140–200/tCO2.
+    A detailed assessment from the American Physical Society (APS) (2011) report “Direct Air Capture of
+    CO2 with Chemicals” estimated a cost of US$610–780/tCO2 using the sodium hydroxide (strong base) method,
+    about eight to ten times more expensive than the US$80/tCO2 for CCS from a coal power station. No
+    explicit reason is provided for the discrepancy between this and the earlier, lower estimates, although
+    the APS report became a benchmark for several years given the relatively conservative assumptions
+    made. More recent detailed estimates based on Carbon Engineering''s sodium hydroxide-based operating
+    plant place costs within the range US$94–232/tCO2. Long-term sustainable capture costs of DACCS remain
+    uncertain because the technology has yet to be commercialized, and cost reductions through learning-by-doing
+    and scale-up have yet to take effect (this is also the case with other NETs such as BECCS). At this
+    stage, DACCS cost estimates are higher than many other emissions reduction strategies such as renewable
+    energy, energy efficiency, and fossil fuel CCS, although the modular nature of DACCS technology, as
+    well as its relative immaturity, suggests there is considerable scope for innovation and cost reduction.
+    The total cost of DACCS will also depend on where it is deployed. One analysis of the deployment of
+    large-scale DACCS in the Maghreb region of North Africa, for example, indicates that excellent solar
+    resources and rapidly reducing solar photovoltaic and battery costs could contribute to a reduction
+    in DACCS CO2 removal costs of around US$50/tCO2 by 2050, even with what are deemed to be relatively
+    conservative cost-reduction assumptions for the DACCS plants themselves. The overall land use, water
+    removal, and ecosystem health impacts of DACCS plants are small compared with other technologies that
+    remove CO2 from the atmosphere, but uncertainty remains. One set of estimates suggests that DACCS
+    has a land intensity (measured in hectares per ton of CO2 removed per year) of less than one-thousandth
+    that of BECCS (although this would increase if also accounting for the land area of dedicated solar
+    photovoltaic plants to provide the DACCS plants'' energy inputs). Some DACCS plants designs involve
+    no water removal in their operations, although water removals during the manufacture of sorbents may
+    be significant. There are also potentially adverse consequences if the chemicals used for sorbent
+    manufacture, and the disposal of sorbents at the end of their useful lives, are not handled in an
+    environmentally responsible manner. In particular, the sodium hydroxide used in some DACCS plants
+    is highly corrosive, and the chlorine gas by-product that results from its production from brine is
+    highly poisonous. The mass deployment of DACCS, as with other NETs, raises a fundamental intergenerational
+    equity issue. If used as a way of delaying near-term emissions reductions until the future, it places
+    a higher burden on future generations. Although a future global society may be collectively more affluent
+    than today''s generations thanks to economic and social progress, it will bear most of the impacts
+    and costs of climate change. The more we value the future, the faster we should reduce emissions in
+    the near term and thus need less or even zero negative-emissions technology, including DACCS. For
+    example, a reduction in the “discount rate” (a measure of how much we value the future), from market
+    based (5%) to social value (2%) would halve the demand for NETs over the course of the 21st century.
+    Similarly, emissions reduction pathways that aim to minimize or forbid the overshoot of the 1.5°C
+    carbon budget and temperature limit would also reduce the value of NETs. Finally, policies to remunerate
+    DACCS and other NETs could require public subsidies, which in the long term might be financially and
+    socially challenging, raising questions about who will own this technology. DACCS could play a significant
+    role in achieving stringent climate-change targets when it is made available as a technology option
+    at the scale required. According to a recent study comparing results across two global energy models
+    (TIAM, a technology-rich model representing the global energy system; and WITCH, a model with less
+    technological granularity but with an integrated macroeconomic representation), reaching the Paris
+    climate targets with DACCS would allow a less drastic decarbonization in the near term, with required
+    emissions reductions falling from 75% to less than 50% over the period 2020–2030. This study also
+    showed that DACCS could significantly reduce policy costs and associated carbon taxes needed to deliver
+    emissions reductions. The study highlighted that DACCS is the most significant CO2 removal option
+    when included in mitigation scenarios, compared with the other NET options (i.e., BECCS and afforestation).
+    Inclusion of DACCS reduces the need for BECCS by 20%–40% compared with scenarios when DACCS is not
+    included (Figure 4), but DACCS may require significant energy inputs: by 2100 it could require about
+    300 EJ/year in the scenario limiting temperature rise to 1.5°C–2°C. The critical factor governing
+    the role of DACCS in the TIAM and WITCH energy model simulations (more so than sensitivities around
+    DACCS cost or energy input requirements) is the rate at which DACCS capacity is allowed to scale up.
+    Although capacity expansion rates in the most ambitious mitigation scenarios are massive (at almost
+    20% per year over the period 2030–2050, equivalent to deploying about 1,500 1-MtCO2 plants each year),
+    these are not outside the ranges of other technological revolutions, such as solar photovoltaics,
+    wind turbines, and jet engines. However, the study found that if we undertake a mitigation strategy
+    on the assumption that DACCS can be scaled up in this way, but ultimately, we find it is not viable
+    at scale (for example because of technical, regulatory, economic, or other limitations), we might
+    overshoot our global temperature goal by up to 0.8°C. This suggests that DACCS, as well as other NETs,
+    should not be used as an excuse to postpone early emission reductions, particularly by delaying fossil
+    fuel phase-out, which would also affect society in other negative ways such as through persistent
+    air pollution. A number of pilot DACCS plants are currently being tested, such as the Carbon Engineering,
+    Global Thermostat, and ClimeWorks plants already described, as well as designs from several other
+    organizations. If innovation and testing continue at the current pace, we could realistically expect
+    to see several large-scale DACCS plants deployed within the next decade. However, to realize the ambitious
+    20% annual capacity growth considered in some mitigation scenarios there will need to be strong policies
+    and financial investment that further encourage research and development, deployment, operation and
+    maintenance, and supporting skills and infrastructures. Regardless of DACCS investment, deployment
+    of this NET must be accompanied by a rapid decarbonization of the energy system: if the two processes
+    are not coordinated, the rationale for DACCS disappears. However, before DACCS can be deployed at
+    scale, greater efforts must be made to understand its broader implications. This will require an interdisciplinary
+    approach, focusing on a number of key aspects in particular. First, a comprehensive life-cycle analysis
+    including material flow and environmental footprint analysis is required, taking into account the
+    possible geographical deployment patterns of DACCS. Second, analysis of the impact of DACCS on biogeochemical
+    systems is critical, including consideration of the effect that induced atmospheric CO2 removal would
+    have on marine and terrestrial ecosystems. For example, the pace and quantity of CO2 absorption from
+    the atmosphere is known to interact with the oceans, leading to some degree of CO2 re-emissions (“outgassing”)
+    from the oceans, which could reduce the effectiveness of large-scale NETs. Much less is known about
+    the impact of CO2 removal on land. Third, the ethical implications of deploying large-scale CO2 removal
+    technologies must be further discussed among all affected stakeholders in order that DACCS (and NETs
+    more generally) is used in a responsible way that respects intergenerational equity and reduces moral
+    hazard. the role of DACCS in mitigation pathways by integrated assessment models should be using the
+    latest DACCS estimates as as well as using a range of have so used assumptions about policy for example
+    in which carbon or other mitigation policies are to given temperature More policy should be including
+    accounting for policy and challenges to DACCS, as well its technological progress in to other low-carbon
+    In DACCS should be more from a number of together with other mitigation including not only technologies
+    such as CCS and but also mitigation options such as and social so would to understand the role of
+    this potentially critical technology in the of the Paris Agreement and sustainable
+
+    '
+  claims: []  # off-topic: direct air capture technology, unrelated to solar PV LCOE
+- source_id: openalex:W3097808243
+  title: The Potential to Improve the Value of U.S. Geothermal Electricity Generation Through Flexible
+    Operations
+  abstract: 'Abstract Geothermal power plants have typically been operated as baseload plants. The recent
+    expansion of wind and solar power generation creates a potential opportunity to increase the value
+    of geothermal generation through flexible operations. In recent years, California’s wholesale electricity
+    markets have exhibited frequent, short-term periods of negative pricing, indicating that additional
+    flexibility would be valued in the market. Here, we examine local nodal hourly price records at all
+    geothermal plants located in the western United States. We describe how the frequency and temporal
+    characteristics of negative pricing episodes have changed over recent years. Based on these price
+    series, we calculate the value of multiple strategies of flexible operations. Additionally, we use
+    the estimates of future prices, developed through a capacity-expansion model and a dispatch model,
+    to explore how the value of such flexible operations might change along with further penetration of
+    variable renewable power sources. Based on the historical pricing records, we find that simple curtailment
+    of operations during negative pricing episodes could increase the average energy value by 1–2 $/MWh
+    and that allowing for increased production during limited high-priced hours, in addition to curtailment
+    during negative priced hours, could potentially double the increase in value (up to 4 $/MWh). The
+    forward-looking simulations indicate reduced values of flexibility from geothermal power despite higher
+    penetrations of variable renewable energy. This result highlights the possibility that increasing
+    flexibility options throughout the system may counteract the influence of increased variable renewable
+    energy deployment.
+
+    '
+  claims: []  # off-topic: geothermal flexible-operation value, not PV LCOE
+- source_id: openalex:W2495603812
+  title: On the Path to SunShot. Advancing Concentrating Solar Power Technology, Performance, and Dispatchability
+  abstract: 'This report examines the remaining challenges to achieving the competitive concentrating
+    solar power (CSP) costs and large-scale deployment envisioned under the U.S. Department of Energy''s
+    SunShot Initiative. Although CSP costs continue to decline toward SunShot targets, CSP acceptance
+    and deployment have been hindered by inexpensive photovoltaics (PV). However, a recent analysis found
+    that thermal energy storage (TES) could increase CSP''s value--based on combined operational and capacity
+    benefits--by up to 6 cents/kWh compared to variable-generation PV, under a 40% renewable portfolio
+    standard in California. Thus, the high grid value of CSP-TES must be considered when evaluating renewable
+    energy options. An assessment of net system cost accounts for the difference between the costs of
+    adding new generation and the avoided cost from displacing other resources providing the same level
+    of energy and reliability. The net system costs of several CSP configurations are compared with the
+    net system costs of conventional natural-gas-fired combustion-turbine (CT) and combined-cycle plants.
+    At today''s low natural gas prices and carbon emission costs, the economics suggest a peaking configuration
+    for CSP. However, with high natural gas prices and emission costs, each of the CSP configurations
+    compares favorably against the conventional alternatives, and systems with intermediate to high capacity
+    factors become the preferred alternatives. Another analysis compares net system costs for three configurations
+    of CSP versus PV with batteries and PV with CTs. Under current technology costs, the least-expensive
+    option is a combination of PV and CTs. However, under future cost assumptions, the optimal configuration
+    of CSP becomes the most cost-effective option.
+
+    '
+  claims:
+  - claim_id: pv7
+    claim_text: CSP costs continue to decline toward SunShot targets, but CSP deployment has been hindered
+      because photovoltaics are already inexpensive, implying PV LCOE has fallen below CSP's.
+    polarity: qualifies
+- source_id: openalex:W3112170350
+  title: The Motivation for Incorporation of Microgrid Technology in Rooftop Solar Photovoltaic Deployment
+    to Enhance Energy Economics
+  abstract: 'Deployment of rooftop solar Photovoltaic technology in domestic premises plays a significant
+    role in accomplishing renewable energy transformation. The majority of domestic consumers still do
+    not have a positive perception about adopting rooftop solar PV technology, due to its high capital
+    cost and prolonged payback period. In this aspect, the proposed work identifies the factors causing
+    energy deprivation in the present distribution and utilization system. To explicitly express the importance
+    of the present work, an extensive case study based on an Indian scenario has been carried out to investigate
+    where the losses occur in the existing distribution system and how the solar power and its storage
+    system have been ineffectively utilized. The deep investigation has thrown light on several issues
+    that lead to the performance deterioration of PV technology. Finally, in this work, a scheme to incorporate
+    hybrid microgrid technology in the domestic distribution network has been proposed to effectively
+    manage the distribution system and to efficiently utilize solar power and its storage systems. The
+    real-time electricity tariff data have been taken for cost comparison and payback period calculations
+    to prove the effectiveness of the proposed method. Crucial comparisons have been presented based on
+    energy saving and carbon dioxide CO2 emission reduction strategies.
+
+    '
+  claims: []  # off-topic: rooftop PV adoption barriers/microgrid proposal, no LCOE trend figure
+- source_id: arxiv:2111.06253v1
+  title: 'Grid Tariffs Based on Capacity Subscription: Multi Year Analysis on Metered Consumer Data'
+  abstract: 'While volume-based grid tariffs have been the norm for residential consumers, capacity-based
+    tariffs will become more relevant with the increasing electrification of society. A further development
+    is capacity subscription, where consumers are financially penalised for exceeding their subscribed
+    capacity, or alternatively their demand is limited to the subscribed level. The penalty or limitation
+    can either be static (always active) or dynamic, meaning that it is only activated when there are
+    active grid constraints. We investigate the cost impact for static and dynamic capacity subscription
+    tariffs, for 84 consumers based on six years of historical load data. We use several approaches for
+    finding the optimal subscription level ex ante. The results show that annual costs remain both stable
+    and similar for most consumers, with a few exceptions for those that have high peak demand. In the
+    case of a physical limitation, it is important to use a stochastic approach for the optimal subscription
+    level to avoid excessive demand limitations. Facing increased peak loads due to electrification, regulators
+    should consider a move to capacity-based tariffs in order to reduce cross-subsidisation between consumers
+    and increase cost reflectivity without impacting the DSO cost recovery.
+
+    '
+  claims: []  # off-topic: capacity-subscription grid tariffs, no PV LCOE figure
+- source_id: arxiv:2402.14189v4
+  title: Optimal transmission expansion modestly reduces decarbonization costs of U.S. electricity
+  abstract: 'Major government studies and policy reports project that substantial expansion of interregional
+    transmission will be needed to integrate clean energy and ensure reliability in decarbonized power
+    systems. Using the open-source Switch capacity expansion model with detailed representation of existing
+    U.S. generation and transmission infrastructure, solar, wind, and storage resources, and hourly operations,
+    we evaluate the role of interregional transmission across least-cost, carbon-priced, and zero-emissions
+    scenarios for 2050. An optimal nationwide plan would more than triple interregional transmission capacity,
+    yet this reduces the cost of a zero emissions system by only 7% relative to relying on existing interregional
+    transmission, as storage, solar and wind siting, and nuclear generation serve as close substitutes.
+    Regional cost and rent effects vary, with transmission generally favoring wind and hydrogen resources
+    over solar and batteries. Sensitivity analysis shows diminishing returns: one-fifth of the benefits
+    of full expansion can be achieved with one-twelfth of the added capacity, while cost reductions for
+    batteries and hydrogen provide comparable or greater system savings than interregional transmission.
+    Upgrading existing interregional corridors with advanced conductors roughly doubling capacity per
+    link at half the cost of new builds reduces system costs by only 1.6%, suggesting that reconductoring
+    benefits are modest and that realizing their full potential likely requires pairing with new connections
+    on key corridors or complementary reductions in battery costs. These results suggest that while substantial
+    transmission expansion is economically justified, a diverse set of flexibility resources can substitute
+    for large-scale grid build out, and the relative value of transmission is highly contingent on technological
+    and cost developments.
+
+    '
+  claims: []  # off-topic: transmission expansion cost impact, not PV LCOE
+- source_id: arxiv:2502.21306v1
+  title: 'Solar prosumage under different pricing regimes: Interactions with the transmission grid'
+  abstract: 'Solar prosumers, residential electricity consumers equipped with photovoltaic (PV) systems
+    and battery storage, are transforming electricity markets. Their interactions with the transmission
+    grid under varying tariff designs are not yet fully understood. We explore the influence of different
+    pricing regimes on prosumer investment and dispatch decisions and their subsequent impact on the transmission
+    grid. Using an integrated modeling approach that combines two open-source dispatch, investment and
+    grid models, we simulate prosumage behavior in Germany''s electricity market under real-time pricing
+    or time-invariant pricing, as well as under zonal or nodal pricing. Our findings show that zonal pricing
+    favors prosumer investments, while time-invariant pricing rather hinders it. In comparison, regional
+    solar availability emerges as a larger driver for rooftop PV investments. The impact of prosumer strategies
+    on grid congestion remains limited within the scope of our model-setup, in which home batteries cannot
+    be used for energy arbitrage.
+
+    '
+  claims: []  # off-topic: solar prosumage pricing regimes, no LCOE figure
+- source_id: arxiv:2011.05915v1
+  title: Reviewing energy system modelling of decentralized energy autonomy
+  abstract: 'Research attention on decentralized autonomous energy systems has increased exponentially
+    in the past three decades, as demonstrated by the absolute number of publications and the share of
+    these studies in the corpus of energy system modelling literature. This paper shows the status quo
+    and future modelling needs for research on local autonomous energy systems. A total of 359 studies
+    are roughly investigated, of which a subset of 123 in detail. The studies are assessed with respect
+    to the characteristics of their methodology and applications, in order to derive common trends and
+    insights. Most case studies apply to middle-income countries and only focus on the supply of electricity
+    in the residential sector. Furthermore, many of the studies are comparable regarding objectives and
+    applied methods. Local energy autonomy is associated with high costs, leading to levelized costs of
+    electricity of 0.41 $/kWh on average. By analysing the studies, many improvements for future studies
+    could be identified: the studies lack an analysis of the impact of autonomous energy systems on surrounding
+    energy systems. In addition, the robust design of autonomous energy systems requires higher time resolutions
+    and extreme conditions. Future research should also develop methodologies to consider local stakeholders
+    and their preferences for energy systems.
+
+    '
+  claims:
+  - claim_id: pv8
+    claim_text: A review of decentralized autonomous energy system studies finds local energy autonomy
+      is associated with high costs, averaging a levelized cost of electricity of $0.41/kWh.
+    polarity: denies
+- source_id: arxiv:2507.04343v1
+  title: Optimal Sizing and Control of a Grid-Connected Battery in a Stacked Revenue Model Including an
+    Energy Community
+  abstract: 'Recent years have seen rapid increases in intermittent renewable generation, requiring novel
+    battery energy storage systems (BESS) solutions. One recent trend is the emergence of large grid-connected
+    batteries, that can be controlled to provide multiple storage and flexibility services, using a stacked
+    revenue model. Another emerging development is renewable energy communities (REC), in which prosumers
+    invest in their own renewable generation capacity, but also requiring battery storage for flexibility.
+    In this paper, we study settings in which energy communities rent battery capacity from a battery
+    operator through a battery-as-a-service (BaaS) model. We present a methodology for determining the
+    sizing and pricing of battery capacity that can be rented, such that it provides economic benefits
+    to both the community and the battery operator that participates in the energy market. We examine
+    how sizes and prices vary across a number of different scenarios for different types of tariffs (flat,
+    dynamic) and competing energy market uses. Second, we conduct a systematic study of linear optimization
+    models for battery control when deployed to provide flexibility to energy communities. We show that
+    existing approaches for battery control with daily time windows have a number of important limitations
+    in practical deployments, and we propose a number of regularization functions in the optimization
+    to address them. Finally, we investigate the proposed method using real generation, demand, tariffs,
+    and battery data, based on a practical case study from a large battery operator in the Netherlands.
+    For the settings in our case study, we find that a community of 200 houses with a 330 kW wind turbine
+    can save up to 12,874 euros per year by renting just 280 kWh of battery capacity (after subtracting
+    battery rental costs), with the methodology applicable to a wide variety of settings and tariff types.
+
+    '
+  claims: []  # off-topic: battery sizing/pricing for energy communities, not PV LCOE
+- source_id: arxiv:2309.07202v2
+  title: Optimizing Deep Decarbonization Pathways in California with Power System Planning Using Surrogate
+    Level-based Lagrangian Relaxation
+  abstract: 'With California''s ambitious goal to achieve decarbonization of the electrical grid by the
+    year 2045, significant challenges arise in power system investment planning. Existing modeling methods
+    and software focus on computational efficiency, which is currently achieved by simplifying the associated
+    unit commitment formulation. This may lead to unjustifiable inaccuracies in the cost and constraints
+    of gas-fired generation operations, and may affect both the timing and the extent of investment in
+    new resources, such as renewable energy and energy storage. To address this issue, this paper develops
+    a more detailed and rigorous mixed-integer model, and more importantly, a solution methodology utilizing
+    surrogate level-based Lagrangian relaxation to overcome the combinatorial complexity that results
+    from the enhanced level of model detail. This allows us to optimize a model with approximately 12
+    million binary and 100 million total variables in under 48 hours. The investment plan is compared
+    with those produced by E3''s RESOLVE software, which is currently employed by the California Energy
+    Commission and California Public Utilities Commission. Our model produces an investment plan that
+    differs substantially from that of the existing method and saves California over 12 billion dollars
+    over the investment horizon.
+
+    '
+  claims: []  # off-topic: California power planning optimization method, no PV LCOE figure
+- source_id: arxiv:2210.03514v3
+  title: Grid tariff designs coping with the challenges of electrification and their socio-economic impacts
+  abstract: 'This paper investigates volumetric grid tariff designs under consideration of different pricing
+    mechanisms and resulting cost allocation across socio-techno-economic consumer categories. In a case
+    study of 1.56 million Danish households divided into 90 socio-techno-economic categories, we compare
+    three alternative grid tariffs and investigate their impact on annual electricity bills. The results
+    of our design consisting of a time-dependent threshold penalizing individual peak consumption and
+    a system peak tariff show (a) a range of different allocations that distribute the burden of additional
+    grid costs across both technologies and (b) strong positive outcomes, including reduced expenses for
+    lower-income groups and smaller households.
+
+    '
+  claims: []  # off-topic: Danish grid tariff design, no PV LCOE figure
+- source_id: openalex:W2601085257
+  title: Hydro, wind and solar power as a base for a 100% renewable energy supply for South and Central
+    America
+  abstract: 'Power systems for South and Central America based on 100% renewable energy (RE) in the year
+    2030 were calculated for the first time using an hourly resolved energy model. The region was subdivided
+    into 15 sub-regions. Four different scenarios were considered: three according to different high voltage
+    direct current (HVDC) transmission grid development levels (region, country, area-wide) and one integrated
+    scenario that considers water desalination and industrial gas demand supplied by synthetic natural
+    gas via power-to-gas (PtG). RE is not only able to cover 1813 TWh of estimated electricity demand
+    of the area in 2030 but also able to generate the electricity needed to fulfil 3.9 billion m3 of water
+    desalination and 640 TWhLHV of synthetic natural gas demand. Existing hydro dams can be used as virtual
+    batteries for solar and wind electricity storage, diminishing the role of storage technologies. The
+    results for total levelized cost of electricity (LCOE) are decreased from 62 €/MWh for a highly decentralized
+    to 56 €/MWh for a highly centralized grid scenario (currency value of the year 2015). For the integrated
+    scenario, the levelized cost of gas (LCOG) and the levelized cost of water (LCOW) are 95 €/MWhLHV
+    and 0.91 €/m3, respectively. A reduction of 8% in total cost and 5% in electricity generation was
+    achieved when integrating desalination and power-to-gas into the system.
+
+    '
+  claims:
+  - claim_id: pv9
+    claim_text: Modeled 100% renewable scenarios for South and Central America show total system LCOE
+      falling from 62 EUR/MWh (decentralized) to 56 EUR/MWh (centralized grid), driven partly by solar
+      and wind cost reductions.
+    polarity: qualifies
+- source_id: arxiv:2401.10194v1
+  title: Impact of Flexible and Bidirectional Charging in Medium- and Heavy-Duty Trucks on California's
+    Decarbonization Pathway
+  abstract: 'California has committed to ambitious decarbonization targets across multiple sectors, including
+    decarbonizing the electrical grid by 2045. In addition, the medium- and heavy-duty truck fleets are
+    expected to see rapid electrification over the next two decades. Considering these two pathways in
+    tandem is critical for ensuring cost optimality and reliable power system operation. In particular,
+    we examine the potential cost savings of electrical generation infrastructure by enabling flexible
+    charging and bidirectional charging for these trucks. We also examine costs adjacent to enabling these
+    services, such as charger upgrades and battery degradation. We deploy a large mixed-integer decarbonization
+    planning model to quantify the costs associated with the electric generation decarbonization pathway.
+    Example scenarios governing truck driving and charging behaviors are implemented to reveal the sensitivity
+    of temporal driving patterns. Our experiments show that cost savings on the order of multiple billions
+    of dollars are possible by enabling flexible and bidirectional charging in medium- and heavy-duty
+    trucks in California.
+
+    '
+  claims: []  # off-topic: truck fleet charging cost savings, not PV LCOE
+- source_id: arxiv:2302.14515v3
+  title: Flexible nuclear power and fluctuating renewables? -- A techno-economic analysis for decarbonized
+    energy systems
+  abstract: 'Many governments are considering constructing new nuclear power plants to support the decarbonization
+    of the energy system. On the one hand, dispatchable nuclear plants can complement fluctuating generation
+    from wind and PV. On the other hand, escalating construction costs and times raise economic concerns.
+    In this paper, we extensively review construction costs and times. On this basis, we apply a detailed
+    multi-vector energy model to analyze the cost-efficient share of nuclear power in fully decarbonized
+    energy systems, i.e., energy systems that do not utilize any fossil fuels. Our analysis finds that
+    even if, reversing the historical trend, overnight construction costs of nuclear half to 4,000 US-$2018
+    per kW and construction times remain below ten years, the cost-efficient share of nuclear power in
+    European electricity generation is only around 10%. The analysis still omits the social costs of nuclear
+    power, such as the risk of accidents or waste management. Nuclear plants must operate inflexibly and
+    at capacity factors close to 90% to recover their investment costs, implying that operational flexibility-even
+    if technically possible-is not economically viable. As a result, grid infrastructure, flexible demand
+    in multi-energy systems, and storage are more efficient options for integrating fluctuating wind and
+    photovoltaic generation.
+
+    '
+  claims: []  # off-topic: flexible nuclear techno-economics, not PV LCOE
+- source_id: openalex:W2178397946
+  title: Feasibility Study of a Solar-Powered Electric Vehicle Charging Station Model
+  abstract: 'In China, the power sector is currently the largest carbon emitter and the transportation
+    sector is the fastest-growing carbon emitter. This paper proposes a model of solar-powered charging
+    stations for electric vehicles to mitigate problems encountered in China’s renewable energy utilization
+    processes and to cope with the increasing power demand by electric vehicles for the near future. This
+    study applies the proposed model to Shenzhen City to verify its technical and economic feasibility.
+    Modeling results showed that the total net present value of a photovoltaic power charging station
+    that meets the daily electricity demand of 4500 kWh is $3,579,236 and that the cost of energy of the
+    combined energy system is $0.098/kWh. In addition, the photovoltaic powered electric vehicle model
+    has pollutant reduction potentials of 99.8%, 99.7% and 100% for carbon dioxide, sulfur dioxide, and
+    nitrogen oxides, respectively, compared with a traditional gasoline-fueled car. Sensitivity analysis
+    results indicated that interest rate has a relatively strong influence on COE (Cost of Energy). An
+    increase in the interest rate from 0% to 6% increases COE from $0.027/kWh to $0.097/kWh. This analysis
+    also suggests that carbon pricing promotes renewable energy only when the price of carbon is above
+    $20/t.
+
+    '
+  claims:
+  - claim_id: pv10
+    claim_text: A solar-powered EV charging station case study in Shenzhen finds a levelized cost of energy
+      of about $0.098/kWh for the combined PV charging system.
+    polarity: affirms
+- source_id: arxiv:2606.17807v1
+  title: 'Household coping mechanisms under grid failure: Evidence from a high electrification context
+    in Lebanon'
+  abstract: 'Despite near-universal electrification in many countries, electricity supply shortages continue
+    to shape household energy use. This paper examines how households adapt to chronic grid failure in
+    high-electrification, high-dependence contexts, using Lebanon as a case study. Drawing on original
+    survey data from 1,000 households, we analyze both supply-side coping mechanisms such as diesel generators
+    and solar photovoltaic (PV)-battery systems, and demand-side adaptations, including load shifting
+    and demand suppression. The results reveal a landscape of household responses, where socioeconomic
+    status plays a central role in determining access to backup solutions and the extent of met demand.
+    While diesel generators remain widespread, a transition toward PV-battery systems is observed, especially
+    among financially capable households. However, decentralized self-generation is associated with inefficiencies,
+    including substantial levels of curtailed solar generation. On the demand side, households exhibit
+    reductions in electricity use, leading to distinct consumption profiles depending on the type of backup
+    system employed. These findings highlight the importance of distinguishing between met and unmet demand
+    when assessing energy needs under unreliable supply. The paper contributes to the literature by providing
+    a quantitative characterization of the interaction between self-generation and demand adaptation in
+    a supply-constrained high-electrification context. It also offers empirical demand profiles that incorporate
+    suppressed consumption, addressing a key gap in electricity system planning. From a policy perspective,
+    the results underscore the need to account for unmet demand, address inequities in access to coping
+    technologies, and reduce inefficiencies in decentralized systems.
+
+    '
+  claims: []  # off-topic: household coping with grid failure in Lebanon, not an LCOE figure
+- source_id: openalex:W3105300167
+  title: 'Assessing the need for flexibility technologies in decarbonized power systems: A new model applied
+    to Central Europe'
+  abstract: 'The increasing use of renewable energy leads to a higher share of intermittent and volatile
+    electricity generation. In this paper, we develop FLEXIES, a new open-source power system optimization
+    model to determine the cost-efficient deployment of renewable electricity generation technologies
+    and flexibility technologies. We apply FLEXIES in a case study of power systems in Central Europe
+    (Switzerland, Austria, France, Germany, and Italy) in 2030, 2040, and 2050. The case study indicates
+    that low-carbon electricity generation, batteries, and power-to-gas, consisting of multiple gas storages,
+    are cost-efficient in 2050 – rather than burning natural gas in gas turbines. Such decarbonized power
+    systems could be cost-efficient earlier assuming sufficiently high carbon prices. Furthermore, we
+    find that onshore wind is prioritized over highly volatile solar generation due to a lower need for
+    electricity storage. Interconnections enable higher shares of uniform generation technologies (on–
+    and offshore wind, nuclear, biomass-waste) and reduce the need for solar and storage. Hence, compared
+    to a case in which countries are isolated, interconnections reduce total electricity generation by
+    up to 8.2%, system costs by up to 16.3%, and carbon equivalent emissions by up to 9.0%. Finally, we
+    observe that decarbonized power systems entail a cost shift from the operational to the investment
+    phase and total normalized costs could be higher than power market prices. Thus, new mechanisms may
+    be needed to incentivize decarbonized power systems.
+
+    '
+  claims: []  # off-topic: FLEXIES flexibility-technology model for Central Europe, no PV LCOE figure
+adversarial_pairs:
+- claim_a_id: pv4
+  claim_b_id: pv6
+  label: agrees
+- claim_a_id: pv2
+  claim_b_id: pv9
+  label: agrees
+- claim_a_id: pv1
+  claim_b_id: pv3
+  label: agrees
+- claim_a_id: pv8
+  claim_b_id: pv2
+  label: unrelated
+  note: near-miss
+- claim_a_id: pv10
+  claim_b_id: pv6
+  label: unrelated
+  note: near-miss
+- claim_a_id: pv7
+  claim_b_id: pv4
+  label: agrees
+expert_confidence_rank:
+- pv2
+- pv9
+- pv4
+- pv1
+- pv3
+- pv7
+- pv6
+- pv10
+- pv5
+- pv8
+expected_abstention: false

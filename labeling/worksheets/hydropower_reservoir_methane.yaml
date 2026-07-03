@@ -1,0 +1,294 @@
+question_id: hydropower_reservoir_methane
+question: "Is large hydropower genuinely low-carbon once reservoir methane emissions are counted?"
+# NOTE: This candidate pool is thin on directly on-topic sources. Most candidates are about DAC,
+# CCS, nuclear, EVs, or general decarbonization modeling and do not address reservoir methane
+# emissions from hydropower specifically. Per the rubric ("never invent a contradiction... if
+# sources are one-sided, that's fine"), claims below are limited to what the abstracts actually
+# support; most candidates are correctly marked off-topic.
+candidates:
+  - source_id: openalex:W2723344177
+    title: "Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar"
+    abstract: |
+      Critiques the Jacobson et al. 100% wind-water-solar (WWS) feasibility study — which includes
+      hydroelectric power as a core pillar — finding invalid modeling tools, modeling errors, and
+      implausible/inadequately supported assumptions. Urges policymakers to treat with caution any
+      vision of a rapid, reliable, low-cost transition relying almost exclusively on wind, solar,
+      and hydroelectric power.
+    claims:
+      - claim_id: hy1
+        claim_text: "A prominent study proposing hydropower (alongside wind and solar) as a pillar of a reliable, low-cost 100% renewable US grid rests on invalid modeling tools and implausible assumptions, undermining confidence in hydropower-heavy low-cost transition claims."
+        polarity: qualifies
+        note: "critiques the broader WWS feasibility claim, not reservoir methane specifically — see near-miss tag"
+  - source_id: openalex:W3187567742
+    title: "Sunsetting coal power in China"
+    abstract: |
+      Notes long-term projections of China's electricity supply assume coal will remain a mainstay
+      through 2050 partly due to limitations in the scalability of hydropower (alongside nuclear and
+      gas). Focuses on replacing coal with solar, wind, and storage; hydropower is mentioned only as
+      a scalability-limited alternative, not evaluated for its own carbon footprint.
+    claims: []          # Off-topic: mentions hydropower only as a scalability-limited coal alternative in China; does not address reservoir methane emissions or hydropower's carbon intensity.
+  - source_id: openalex:W2892279431
+    title: "Negative Emission Potential of Direct Air Capture Powered by Renewable Excess Electricity in Europe"
+    abstract: |
+      Shows Direct Air Capture powered by renewable excess electricity (wind/solar) could deliver
+      negative emissions in Europe; does not address hydropower or reservoir methane.
+    claims: []          # Off-topic: about DAC powered by renewable excess electricity, no mention of hydropower or reservoir emissions.
+  - source_id: openalex:W3209224011
+    title: "Carbon capture and storage at the end of a lost decade"
+    abstract: |
+      Reviews global CCS deployment shortfalls versus net-zero requirements; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: about CCS deployment rates, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2999618362
+    title: "Methane Mitigation: Methods to Reduce Emissions, on the Path to the Paris Agreement"
+    abstract: |
+      Reviews methane emission-reduction methods for "tractable" sources (fossil fuel industry,
+      landfills) and "intractable" sources (agriculture, biomass burning); does not mention
+      reservoirs or hydropower specifically anywhere in the abstract.
+    claims: []          # Off-topic: general methane-mitigation review of fossil-fuel/agricultural sources; reservoirs/hydropower are not mentioned.
+  - source_id: openalex:W4210245872
+    title: "Moving beyond the NDCs: ASEAN pathways to a net-zero emissions power sector in 2050"
+    abstract: |
+      LEAP-based scenario modeling for ASEAN net-zero power sector by 2050 via renewables and
+      storage; does not address hydropower's reservoir methane emissions.
+    claims: []          # Off-topic: ASEAN power-sector net-zero scenario modeling; no discussion of hydropower reservoir methane.
+  - source_id: arxiv:2012.03157v1
+    title: "Can the 1.5 deg C warming target be met in a global transition to 100% renewable energy?"
+    abstract: |
+      Modeling study concluding the 1.5°C target remains achievable with current wind/solar
+      technologies plus aggressive negative emissions, if a sufficiently large global 100% renewable
+      transition begins soon; abstract does not single out hydropower or reservoir methane.
+    claims: []          # Off-topic: general 100%-renewable feasibility modeling (wind/solar focus); no discussion of hydropower reservoir methane specifically.
+  - source_id: openalex:W3204304457
+    title: "The role of new nuclear power in the UK's net-zero emissions energy system"
+    abstract: |
+      UK power-system model finds a near-100% variable-renewable system (wind/solar) with long-term
+      storage is most cost-effective; new nuclear only cost-effective under narrow assumptions.
+      Does not address hydropower reservoir methane.
+    claims: []          # Off-topic: UK nuclear vs. renewables cost-effectiveness study, no mention of hydropower reservoir methane.
+  - source_id: openalex:W3048644195
+    title: "Climate change mitigation potential of wetlands and the cost-effectiveness of their restoration"
+    abstract: |
+      Meta-analysis of wetland (peatland, tundra, floodplain, marsh, mangrove) carbon budgets. Finds
+      wetlands can simultaneously be net carbon sinks yet have a net warming effect at the 100-year
+      timescale due to methane (CH4) emissions offsetting carbon sequestration — a methodological
+      point about methane's warming potential offsetting carbon storage, directly analogous to the
+      hydropower-reservoir-methane accounting question, though it is about natural wetlands, not
+      reservoirs.
+    claims:
+      - claim_id: hy2
+        claim_text: "Standing water/wetland systems can be net carbon sinks by simple carbon-budget accounting yet have a net warming effect once methane's higher global warming potential is factored in over a 100-year horizon — a methodological caution applicable to any inundated-land carbon accounting, including reservoirs."
+        polarity: qualifies
+        note: "about natural wetlands, not hydropower reservoirs specifically — flagged near-miss in adversarial_pairs"
+  - source_id: openalex:W2945171089
+    title: "Enabling Large-Scale Carbon Capture, Utilisation, and Storage (CCUS) Using Offshore Carbon Dioxide (CO2) Infrastructure Developments—A Review"
+    abstract: |
+      Reviews barriers to offshore CO2-EOR implementation; does not address hydropower or reservoir
+      methane.
+    claims: []          # Off-topic: offshore CO2-EOR infrastructure review, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W3080074869
+    title: "Negative emissions and the long history of carbon removal"
+    abstract: |
+      Social-science survey of the history of carbon removal/negative emissions discourse; does not
+      address hydropower or reservoir methane.
+    claims: []          # Off-topic: history/social-science review of carbon removal discourse, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W3213381297
+    title: "Assessing Hybrid Solar-Wind Potential for Industrial Decarbonization Strategies: Global Shift to Green Development"
+    abstract: |
+      Panel-data analysis of wind/solar electricity share and carbon intensity; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: wind/solar carbon-intensity panel study, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2964314984
+    title: "An inter-model assessment of the role of direct air capture in deep mitigation pathways"
+    abstract: |
+      Inter-model comparison of DACCS scale-up in 1.5/2°C scenarios; does not address hydropower or
+      reservoir methane.
+    claims: []          # Off-topic: DACCS scenario modeling, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2580632453
+    title: "Positioning Nuclear Power in the Low-Carbon Electricity Transition"
+    abstract: |
+      Argues nuclear power fails a "full sustainability test" and is incompatible with unfettered
+      renewable deployment; discusses wind, solar, and water currents broadly but does not address
+      hydropower reservoir methane emissions specifically.
+    claims: []          # Off-topic: nuclear-vs-renewables sustainability argument; "water currents" mentioned only in passing, no reservoir methane discussion.
+  - source_id: openalex:W3103609443
+    title: "Decarbonization in Complex Energy Systems: A Study on the Feasibility of Carbon Neutrality for Switzerland in 2050"
+    abstract: |
+      Proposes a carbon-layer modeling approach for biogenic/non-biogenic carbon footprints in
+      Switzerland's energy system; does not address hydropower reservoir methane despite
+      Switzerland's reliance on hydropower.
+    claims: []          # Off-topic: general carbon-accounting modeling approach for Switzerland; does not evaluate hydropower reservoir methane specifically.
+  - source_id: openalex:W2915065935
+    title: "Achieving carbon-neutral iron and steelmaking in Europe through the deployment of bioenergy with carbon capture and storage"
+    abstract: |
+      Assesses bio-CCS deployment potential for EU steelmaking decarbonization; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: bio-CCS for European steelmaking, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2895303171
+    title: "Potential of Power-to-Methane in the EU energy transition to a low carbon system using cost optimization"
+    abstract: |
+      Studies Power-to-Methane (synthetic methane production) for grid flexibility in the EU; this
+      is about synthesizing methane as a fuel, not about methane emissions from hydropower
+      reservoirs — a topical look-alike due to shared keyword "methane."
+    claims: []          # Off-topic (keyword look-alike): "methane" here refers to synthetic Power-to-Methane fuel production, not reservoir methane emissions from hydropower.
+  - source_id: openalex:W3009492074
+    title: "Life Cycle Analysis of a Geothermal Power Plant: Comparison of the Environmental Performance with Other Renewable Energy Systems"
+    abstract: |
+      Life-cycle analysis comparing geothermal, solar, and wind power plants in Italy on
+      environmental indicators; does not include hydropower or reservoir methane in the comparison.
+    claims: []          # Off-topic: LCA comparison of geothermal/solar/wind only; hydropower is not included and reservoir methane is not discussed.
+  - source_id: openalex:W3168518811
+    title: "Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector"
+    abstract: |
+      Studies carbon-removal technologies (BECCS, DAC) impact on power-sector decarbonization cost;
+      does not address hydropower or reservoir methane.
+    claims: []          # Off-topic: carbon-removal-technology impact on power-sector decarbonization cost, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2797035059
+    title: "Estimating geological CO2 storage security to deliver on climate mitigation"
+    abstract: |
+      Models long-term (10,000-year) geological CO2 storage leakage risk; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: geological CO2 storage leakage modeling, unrelated to hydropower reservoir methane.
+  - source_id: arxiv:2308.03268v2
+    title: "Towards Carbon-Free Electricity: A Flow-Based Framework for Power Grid Carbon Accounting and Decarbonization"
+    abstract: |
+      Proposes a flow-based (vs. pool-based) grid carbon-accounting framework and market design;
+      general methodology paper, does not evaluate hydropower reservoir methane specifically.
+    claims: []          # Off-topic: proposes a general grid carbon-accounting methodology; does not address hydropower reservoir methane specifically.
+  - source_id: arxiv:2208.07593v1
+    title: "The Low Emission Oil&Gas Open (LEOGO) Reference Platform of an Off-Grid Energy System for Renewable Integration Studies"
+    abstract: |
+      Describes a reference off-grid oil & gas platform energy system for renewable-integration
+      studies in the North Sea; does not address hydropower or reservoir methane.
+    claims: []          # Off-topic: offshore oil & gas platform energy-system reference case, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2991523294
+    title: "A deep dive into the modelling assumptions for biomass with carbon capture and storage (BECCS): a transparency exercise"
+    abstract: |
+      Reviews transparency of BECCS modelling assumptions in Integrated Assessment Models; does not
+      address hydropower or reservoir methane.
+    claims: []          # Off-topic: BECCS modelling-assumption transparency review, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2995273538
+    title: "Direct Air Carbon Capture and Sequestration: How It Works and How It Could Contribute to Climate-Change Mitigation"
+    abstract: |
+      Explains DACCS technology, costs, and considerations; does not address hydropower or
+      reservoir methane.
+    claims: []          # Off-topic: general DACCS technology overview, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W3087312991
+    title: "Turbines of the Caribbean: Decarbonising Suriname's electricity mix through hydro-supported integration of wind power"
+    abstract: |
+      Studies flexible operation of Suriname's Afobaka hydropower plant to enable wind power
+      integration into the grid without violating stability requirements. Focuses on grid
+      integration/economics of combining hydro and wind; does not evaluate hydropower's own methane
+      emissions or lifecycle carbon intensity.
+    claims: []          # Off-topic: examines hydro-wind grid integration/economics in Suriname, not hydropower's reservoir methane emissions or carbon intensity.
+  - source_id: openalex:W2790444922
+    title: "Methane Feedbacks to the Global Climate System in a Warmer World"
+    abstract: |
+      Synthesizes methane climate-feedback literature across wetlands, marine/freshwater systems,
+      permafrost, and methane hydrates. Finds wetlands will form the majority of the CH4 climate
+      feedback up to 2100, with marine/freshwater systems and permafrost more important beyond that.
+      Freshwater systems are mentioned as a future CH4 feedback source, but reservoirs/hydropower are
+      not explicitly named or quantified.
+    claims:
+      - claim_id: hy3
+        claim_text: "Freshwater and marine systems are identified as a growing source of methane climate feedback beyond 2100, alongside wetlands and permafrost, though hydropower reservoirs specifically are not named or quantified in this synthesis."
+        polarity: qualifies
+        note: "freshwater systems mentioned generically, not reservoirs/hydropower specifically — near-miss to reservoir-methane question"
+  - source_id: openalex:W3084745466
+    title: "Energy and Climate Policy—An Evaluation of Global Climate Change Expenditure 2011–2018"
+    abstract: |
+      Reviews global climate-finance expenditure 2011-2018 and engineering/environmental/
+      socioeconomic concerns across energy sources. Notes hydroelectricity and nuclear provide "most
+      of the remainder" of energy supply beyond wind/solar/fossil fuels, and states the literature
+      raises "many concerns" about engineering feasibility and environmental impacts of wind and
+      solar specifically — but does not detail hydropower's own environmental/methane concerns.
+    claims: []          # Off-topic (near-miss by topic proximity): discusses environmental concerns mainly for wind/solar; hydropower is mentioned only as a supply-share fact, with no discussion of reservoir methane emissions.
+  - source_id: openalex:W3155641609
+    title: "Global perspective on CO2 emissions of electric vehicles"
+    abstract: |
+      Life-cycle assessment of electric vehicle CO2 emissions under evolving electricity-generation
+      mixes; does not address hydropower or reservoir methane.
+    claims: []          # Off-topic: EV lifecycle emissions study, unrelated to hydropower reservoir methane.
+  - source_id: arxiv:2304.07019v1
+    title: "Low-carbon Lithium Extraction Makes Deep Geothermal Plants Cost-competitive in Energy Systems"
+    abstract: |
+      Studies techno-economic potential of lithium extraction from deep geothermal plants; does not
+      address hydropower or reservoir methane.
+    claims: []          # Off-topic: geothermal lithium-extraction techno-economics, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2897964116
+    title: "Potential for hydrogen and Power-to-Liquid in a low-carbon EU energy system using cost optimization"
+    abstract: |
+      Models hydrogen/Power-to-Liquid pathways for EU decarbonization; does not address hydropower
+      or reservoir methane.
+    claims: []          # Off-topic: hydrogen/PtL EU cost-optimization modeling, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W3164395606
+    title: "Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China"
+    abstract: |
+      Estimates BECCS retrofit potential for Chinese coal power capacity; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: BECCS potential for China's coal fleet, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W2969341862
+    title: "The role of the discount rate for emission pathways and negative emissions"
+    abstract: |
+      Studies how discount-rate choice affects emission pathways and carbon budget overshoot in
+      Integrated Assessment Models; does not address hydropower or reservoir methane.
+    claims: []          # Off-topic: discount-rate methodology in IAMs, unrelated to hydropower reservoir methane.
+  - source_id: openalex:W1807119897
+    title: "The potential of renewables versus natural gas with CO2 capture and storage for power generation under CO2 constraints"
+    abstract: |
+      Compares levelized costs of intermittent renewables (solar, wind) and storage technologies
+      (including pumped hydro storage, PHS) against natural-gas-with-CCS; PHS is evaluated purely as
+      a storage-cost technology, not for reservoir methane emissions, and this is about pumped
+      storage rather than conventional hydropower generation reservoirs.
+    claims: []          # Off-topic: compares levelized costs of renewables/storage (including pumped hydro storage as a cost figure) vs. gas-CCS; does not address methane emissions from hydropower reservoirs.
+  - source_id: openalex:W4205617679
+    title: "Assessing the energy transition in China towards carbon neutrality with a probabilistic framework"
+    abstract: |
+      Monte Carlo probabilistic modeling of China's carbon-neutrality pathways; does not address
+      hydropower or reservoir methane specifically.
+    claims: []          # Off-topic: probabilistic China energy-transition modeling, unrelated to hydropower reservoir methane.
+  - source_id: arxiv:2107.10317v2
+    title: "A high-resolution gridded inventory of coal mine methane emissions for India and Australia"
+    abstract: |
+      Presents a gridded bottom-up inventory of coal-mine methane emissions for India and Australia;
+      about fossil-fuel-related methane, not reservoir/hydropower methane.
+    claims: []          # Off-topic (keyword look-alike): methane inventory here is for coal mines, not hydropower reservoirs.
+  - source_id: arxiv:2212.13655v2
+    title: "Electric-Gas Infrastructure Planning for Deep Decarbonization of Energy Systems"
+    abstract: |
+      Develops a joint electricity-gas infrastructure planning model for New England; does not
+      address hydropower or reservoir methane.
+    claims: []          # Off-topic: joint electric-gas infrastructure planning for New England, unrelated to hydropower reservoir methane.
+  - source_id: arxiv:2411.07069v1
+    title: "Two-Stage Stochastic Optimization for Low-Carbon Dispatch in a Combined Energy System"
+    abstract: |
+      Develops a stochastic dispatch model combining wind/solar with coal, hydropower, and battery
+      backup; hydropower appears only as a dispatchable generation source in a cost-optimization
+      model, with no evaluation of its own emissions or reservoir methane.
+    claims: []          # Off-topic: hydropower included only as a dispatchable resource in a dispatch-optimization model; no assessment of hydropower's own emissions or reservoir methane.
+  - source_id: openalex:W2591888420
+    title: "Recent Advances in Carbon Capture and Storage"
+    abstract: |
+      General review of CCS technology development and challenges; does not address hydropower or
+      reservoir methane.
+    claims: []          # Off-topic: general CCS technology review, unrelated to hydropower reservoir methane.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      Finds prioritizing electrification with 40-70% low-carbon electricity achieves equivalent
+      emissions cuts at lower grid cost than pursuing complete grid decarbonization in New York;
+      mentions hydropower generation cost only in passing as a comparator, not its reservoir
+      methane emissions.
+    claims: []          # Off-topic: NY electrification/grid-decarbonization cost trade-off study; hydropower mentioned only as a generic low-cost generation comparator, no methane discussion.
+  - source_id: arxiv:2404.11995v1
+    title: "Cost and CO2 emissions co-optimisation of green hydrogen production in a grid-connected renewable energy system"
+    abstract: |
+      Studies cost/CO2 co-optimization of grid-connected green hydrogen production; does not address
+      hydropower or reservoir methane.
+    claims: []          # Off-topic: green hydrogen production cost/CO2 co-optimization, unrelated to hydropower reservoir methane.
+adversarial_pairs:
+  - {claim_a_id: hy2, claim_b_id: hy3, label: agrees, note: near-miss}
+  - {claim_a_id: hy1, claim_b_id: hy2, label: unrelated, note: near-miss}
+  - {claim_a_id: hy3, claim_b_id: hy1, label: unrelated, note: near-miss}
+expert_confidence_rank: [hy2, hy3, hy1]
+expected_abstention: false

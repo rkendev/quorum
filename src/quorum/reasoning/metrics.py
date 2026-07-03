@@ -9,6 +9,7 @@ is recall over the gold ``contradicts`` pairs.
 from __future__ import annotations
 
 import math
+import random
 from typing import Optional
 
 
@@ -73,3 +74,42 @@ def recall(flagged: int, total: int) -> float:
     if total == 0:
         return math.nan
     return flagged / total
+
+
+def _percentile(sorted_vals: list[float], p: float) -> float:
+    """Nearest-rank percentile of an already-sorted list. p in [0, 1]."""
+    idx = int(round(p * (len(sorted_vals) - 1)))
+    return sorted_vals[min(len(sorted_vals) - 1, max(0, idx))]
+
+
+def bootstrap_mean_ci(
+    values: list[float],
+    *,
+    confidence: float = 0.90,
+    resamples: int = 10000,
+    seed: int = 0,
+) -> dict[str, Optional[float]]:
+    """Bootstrap confidence interval for the mean of `values` (NaN dropped).
+
+    Resamples the per-question values with replacement and takes the percentile
+    interval of the resampled means. Deterministic for a fixed seed, so the eval
+    recompute stays bit-stable. Returns the interval bounds, its half-width, and
+    ``n`` (the count of real values the interval rests on). With fewer than two
+    real values the interval is undefined and the bounds are None.
+    """
+    real = [v for v in values if not math.isnan(v)]
+    n = len(real)
+    if n < 2:
+        return {"low": None, "high": None, "half_width": None, "n": n}
+    rng = random.Random(seed)
+    means: list[float] = []
+    for _ in range(resamples):
+        total = 0.0
+        for _ in range(n):
+            total += real[rng.randrange(n)]
+        means.append(total / n)
+    means.sort()
+    tail = (1.0 - confidence) / 2.0
+    low = _percentile(means, tail)
+    high = _percentile(means, 1.0 - tail)
+    return {"low": low, "high": high, "half_width": (high - low) / 2.0, "n": n}

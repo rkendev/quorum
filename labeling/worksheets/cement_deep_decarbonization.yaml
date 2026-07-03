@@ -1,0 +1,324 @@
+question_id: cement_deep_decarbonization
+question: "Can cement production be deeply decarbonized at acceptable cost with current technology?"
+candidates:
+  - source_id: openalex:W3013534207
+    title: "Technologies and policies to decarbonize global industry: Review and assessment of mitigation drivers through 2070"
+    abstract: |
+      Assembles technical/policy interventions to reach net-zero industrial emissions by 2050-2070.
+      For cement specifically identifies promising routes: cement admixtures and alternative
+      chemistries, alongside cross-cutting measures (efficiency, CCS, electrification, zero-carbon
+      hydrogen) and demand-side strategies (material efficiency, circular economy). Well-designed
+      policy (carbon pricing, R&D support, standards) is needed to accelerate deployment.
+    claims:
+      - claim_id: ce1
+        claim_text: "Current or near-term technologies (cement admixtures, alternative chemistries, CCS, electrification) can achieve deep cement decarbonization by 2050-2070 if paired with strong, well-designed policy support."
+        polarity: affirms
+  - source_id: openalex:W3192381394
+    title: "Industrial decarbonization via hydrogen: A critical and systematic review of developments, socio-technical systems and policy options"
+    abstract: |
+      Reviews hydrogen's potential for hard-to-decarbonize industries including cement. Notes
+      isolating and utilizing low-carbon hydrogen for industrial decarbonization (including cement)
+      remains logistically challenging and often expensive, given current hydrogen production is
+      dominated by fossil-fuel-based sources.
+    claims:
+      - claim_id: ce2
+        claim_text: "Hydrogen-based decarbonization routes for cement (among other hard-to-abate industries) remain logistically challenging and often expensive with current technology."
+        polarity: denies
+  - source_id: openalex:W3147847594
+    title: "Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options"
+    abstract: |
+      Techno-economic evaluation of CO2 capture and biomass use across five energy-intensive
+      industrial sub-sectors. For cement specifically finds a CO2 mitigation potential of 0.7 t
+      CO2/t cement (92% reduction), achievable at a cost of 100 €/t CO2 or less; novel bio-based
+      cement production routes might even enable net-negative emissions in the sector.
+    claims:
+      - claim_id: ce3
+        claim_text: "Cement production can achieve a 92% CO2 emissions reduction (0.7 t CO2/t cement) using carbon capture and biomass integration at a cost of 100 €/t CO2 or less."
+        polarity: affirms
+      - claim_id: ce4
+        claim_text: "Novel bio-based production routes might enable net-negative emissions in the cement sector, beyond simple mitigation."
+        polarity: affirms
+  - source_id: openalex:W3086632582
+    title: "Process Integration of Green Hydrogen: Decarbonization of Chemical Industries"
+    abstract: |
+      Investigates process integration of green hydrogen electrolysis into heavy industrial
+      processes including calcination (a core cement production step). Finds fully integrated
+      electrolysis (harmonizing CO2 capture, thermal integration) promotes viability of decarbonized
+      calcination and related industrial processes.
+    claims:
+      - claim_id: ce5
+        claim_text: "Integrating green-hydrogen electrolysis with calcination (a core cement-production process) can make decarbonized calcination economically viable."
+        polarity: affirms
+  - source_id: openalex:W4200140650
+    title: "Decarbonizing the glass industry: A critical and systematic review of developments, sociotechnical systems and policy options"
+    abstract: |
+      Systematic review of pathways to decarbonize the glass manufacturing industry, covering
+      technical innovations, barriers (financial, infrastructural), and benefits of low-carbon glass
+      production across sectors.
+    claims: []          # Off-topic: focused entirely on the glass industry, not cement production or its decarbonization pathways.
+  - source_id: arxiv:2510.08199v1
+    title: "Pursuing decarbonization and competitiveness: a narrow corridor for European green industrial transformation"
+    abstract: |
+      PyPSA-Eur analysis of European industrial decarbonization including cement. Finds deep
+      industrial decarbonization (led by electrification) is technically feasible, but
+      competitiveness with cheaper imports depends heavily on policy choices; broad subsidies are
+      economically unsustainable, while targeted support (e.g. for ammonia, steel finishing) is
+      more effective. Cement is included among the sectors modeled but not singled out with
+      sector-specific cost figures.
+    claims:
+      - claim_id: ce6
+        claim_text: "Deep decarbonization of European heavy industry, cement included, is technically feasible via electrification, but remaining cost-competitive versus cheaper imports depends heavily on targeted (not broad) policy support."
+        polarity: qualifies
+  - source_id: openalex:W2964314984
+    title: "An inter-model assessment of the role of direct air capture in deep mitigation pathways"
+    abstract: |
+      Inter-model comparison of Direct Air Carbon Capture and Storage (DACCS) in 1.5/2°C scenarios.
+      DACCS reduces mitigation costs and complements other negative-emission technologies, but
+      scale-up rate is the key limiting factor; not focused on cement specifically.
+    claims: []          # Off-topic: general DACCS scenario analysis across the whole economy, not a cement-specific decarbonization claim.
+  - source_id: arxiv:2202.02711v1
+    title: "Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution Networks"
+    abstract: |
+      Models a distribution-system operator using electrolysis-produced hydrogen at high PV
+      penetration to minimize investment/operating cost; a general grid/hydrogen storage study, not
+      about cement production.
+    claims: []          # Off-topic: distribution-grid hydrogen storage optimization, not about cement decarbonization.
+  - source_id: arxiv:2509.08279v1
+    title: "Decarbonizing Basic Chemicals Production in North America, Europe, Middle East, and China: a Scenario Modeling Study"
+    abstract: |
+      Models decarbonization pathways and investment timelines for basic chemicals (olefins,
+      aromatics, methanol, ammonia, chlor-alkali) across 2,600+ facilities. Finds deep
+      decarbonization requires capital spending exceeding $1 trillion cumulatively and timelines
+      that vary by investment environment; covers chemicals, not cement.
+    claims: []          # Off-topic: covers basic chemicals production (olefins, aromatics, methanol, ammonia), not cement specifically.
+  - source_id: openalex:W2810502102
+    title: "Carbon pricing and deep decarbonisation"
+    abstract: |
+      Argues carbon pricing alone has produced little evidence of deep emission reductions even at
+      high prices, and that a multi-instrument policy approach (technology mandates, innovation
+      support) is needed alongside carbon pricing to avoid high-carbon lock-in; general climate
+      policy paper, not cement-specific.
+    claims: []          # Off-topic: general carbon-pricing policy effectiveness argument, not specific to cement production or technology.
+  - source_id: openalex:W2969681518
+    title: "Flexible Carbon Capture and Utilization technologies in future energy systems and the utilization pathways of captured CO2"
+    abstract: |
+      Reviews CO2 capture and utilization technologies for integration into low-carbon,
+      high-renewables power grids, and potential CO2 utilization markets (chemicals, food/beverage);
+      general CCU review, not cement-specific.
+    claims: []          # Off-topic: general review of CCU technology and markets, not a cement-specific decarbonization cost/feasibility claim.
+  - source_id: openalex:W3108603965
+    title: "Recent advances in carbon capture storage and utilisation technologies: a review"
+    abstract: |
+      Reviews pre-combustion, post-combustion, and oxyfuel carbon capture technologies broadly,
+      sorbent materials, and geosequestration; general CCS/CCU technology review, not cement-specific.
+    claims: []          # Off-topic: general technical review of CCS/CCU methods, not a cement-specific decarbonization claim.
+  - source_id: openalex:W3003344051
+    title: "A Review of CO2 Storage in View of Safety and Cost-Effectiveness"
+    abstract: |
+      Reviews CO2 storage safety and cost-effectiveness strategies (saline aquifers, depleted
+      reservoirs, CO2-EOR/EGR, mineralization); general CO2-storage review, not cement-specific.
+    claims: []          # Off-topic: general review of CO2 storage safety/economics, not a cement-specific claim.
+  - source_id: openalex:W2581797839
+    title: "Carbon Capture and Utilization Update"
+    abstract: |
+      Reviews the state of CO2 capture technologies and CO2 utilization approaches (fuels,
+      chemicals, materials) broadly; general CCU review, not cement-specific.
+    claims: []          # Off-topic: general CCU technology review, not cement-specific.
+  - source_id: openalex:W2591888420
+    title: "Recent Advances in Carbon Capture and Storage"
+    abstract: |
+      General review/book on CCS technology development and challenges to commercial success beyond
+      enhanced oil recovery; not cement-specific.
+    claims: []          # Off-topic: general CCS technology review, not cement-specific.
+  - source_id: arxiv:2410.21026v1
+    title: "Systemic Decarbonization of Road Freight Transport: A Comprehensive Total Cost of Ownership Model"
+    abstract: |
+      TCO model for decarbonizing road freight transport across battery/fuel-cell powertrains;
+      unrelated to cement production.
+    claims: []          # Off-topic: road freight transport decarbonization, unrelated to cement.
+  - source_id: openalex:W2811133697
+    title: "Net-zero emissions energy systems"
+    abstract: |
+      Science review of what it takes to decarbonize the energy system. Explicitly identifies
+      cement production (alongside aviation, long-distance transport, and steel) as "particularly
+      difficult to decarbonize." Concludes current technologies and pathways show promise, but
+      integration of now-discrete energy sectors and industrial processes is vital to achieve
+      minimal emissions.
+    claims:
+      - claim_id: ce7
+        claim_text: "Cement production is explicitly identified as one of the sectors that is particularly difficult to decarbonize, alongside aviation and steel."
+        polarity: denies
+      - claim_id: ce8
+        claim_text: "Current technologies and pathways for hard-to-decarbonize sectors like cement show promise, but require better integration across discrete industrial and energy processes to reach minimal emissions."
+        polarity: qualifies
+  - source_id: openalex:W3209224011
+    title: "Carbon capture and storage at the end of a lost decade"
+    abstract: |
+      Reviews global CCS deployment over the last decade, finding facility deployment must increase
+      dramatically; at current deployment rates, CO2 storage capacity by 2050 is projected at ~700
+      million tons/year — only about 10% of what is required to meet net-zero targets that rely on CCS.
+    claims:
+      - claim_id: ce9
+        claim_text: "CCS deployment, which many cement decarbonization pathways depend on, is on track to reach only about 10% of the storage capacity required by 2050 to meet net-zero targets, absent major acceleration."
+        polarity: denies
+  - source_id: openalex:W4200313510
+    title: "Comparative Techno-Economic Analysis of Carbon Capture Processes: Pre-Combustion, Post-Combustion, and Oxy-Fuel Combustion Operations"
+    abstract: |
+      Techno-economic comparison of three CO2 capture routes for a 230 MW coal power plant.
+      Post-combustion capture is found most attractive in terms of maturity and cost-effectiveness
+      (lower capital/indirect costs and can be retrofitted without major disruption), while
+      pre-combustion is roughly 1.6x costlier than oxy-fuel.
+    claims:
+      - claim_id: ce10
+        claim_text: "Among carbon capture process routes potentially applicable to cement kilns, post-combustion capture is the most mature and cost-effective option, while pre-combustion capture is substantially costlier."
+        polarity: qualifies
+        note: "source studies a coal power plant, not a cement kiln directly — capture-technology cost ranking is being generalized; see near-miss tag in adversarial_pairs"
+  - source_id: arxiv:2302.08987v3
+    title: "Firm-level supply chains to minimize unemployment and economic losses in rapid decarbonization scenarios"
+    abstract: |
+      Analyzes Hungary's firm-level production network to design decarbonization strategies
+      minimizing job/output losses; general economy-wide decarbonization strategy paper, not
+      cement-specific.
+    claims: []          # Off-topic: general firm-level decarbonization/employment strategy for Hungary, not cement-specific.
+  - source_id: openalex:W3168518811
+    title: "Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector"
+    abstract: |
+      Shows adding carbon removal technologies (BECCS, DAC) to a low-carbon generation mix lowers
+      the cost of deep decarbonization of the electric power sector; not about cement or industrial
+      process emissions.
+    claims: []          # Off-topic: about carbon removal technologies in the electric power sector, not cement production.
+  - source_id: openalex:W3155205771
+    title: "Decarbonization in Shipping Industry: A Review of Research, Technology Development, and Innovation Proposals"
+    abstract: |
+      Reviews shipping decarbonization pathways and fuel options toward IMO 2050 targets; unrelated
+      to cement production.
+    claims: []          # Off-topic: shipping-sector decarbonization review, unrelated to cement.
+  - source_id: arxiv:2507.06736v1
+    title: "Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic optimization"
+    abstract: |
+      Evaluates 27 clean backup power technologies to replace diesel generators for facility-level
+      emergency power; unrelated to cement production.
+    claims: []          # Off-topic: facility-level backup power system selection, unrelated to cement production.
+  - source_id: openalex:W3213381297
+    title: "Assessing Hybrid Solar-Wind Potential for Industrial Decarbonization Strategies: Global Shift to Green Development"
+    abstract: |
+      Panel-data analysis finds increasing wind/solar electricity share reduces carbon intensity in
+      the short and long run; general cross-industry electricity-mix study, not cement-specific.
+    claims: []          # Off-topic: general wind/solar electricity-share carbon-intensity analysis, not cement-specific.
+  - source_id: arxiv:2406.00665v3
+    title: "Integrating solid direct air capture systems with green hydrogen production: Economic synergy of sector coupling"
+    abstract: |
+      Assesses economic synergy of coupling green hydrogen production with solid direct air
+      capture; general DAC/hydrogen sector-coupling study, not cement-specific.
+    claims: []          # Off-topic: DAC/green-hydrogen sector-coupling economics, not specific to cement production.
+  - source_id: openalex:W3115851651
+    title: "Retrofit Decarbonization of Coal Power Plants—A Case Study for Poland"
+    abstract: |
+      Assesses retrofitting Polish coal power plants with small modular nuclear reactors (SMRs) to
+      replace coal boilers, finding lower upfront capital costs and levelized cost of electricity
+      versus greenfield installation; about coal power plants, not cement.
+    claims: []          # Off-topic: coal power plant retrofit decarbonization in Poland using SMRs, not cement production.
+  - source_id: openalex:W2945171089
+    title: "Enabling Large-Scale Carbon Capture, Utilisation, and Storage (CCUS) Using Offshore Carbon Dioxide (CO2) Infrastructure Developments—A Review"
+    abstract: |
+      Reviews barriers to offshore CO2-EOR implementation and technology developments to overcome
+      them; general offshore CCUS infrastructure review, not cement-specific.
+    claims: []          # Off-topic: offshore CO2-EOR infrastructure review, not cement-specific.
+  - source_id: openalex:W3204304457
+    title: "The role of new nuclear power in the UK's net-zero emissions energy system"
+    abstract: |
+      Finds a nearly 100% variable-renewable UK power system is the most cost-effective design;
+      new nuclear only cost-effective under narrow assumptions. Unrelated to cement production.
+    claims: []          # Off-topic: UK power-sector nuclear cost-effectiveness study, unrelated to cement.
+  - source_id: arxiv:2210.12307v1
+    title: "BIM can help decarbonize the construction sector: life cycle evidence from Pavement Management Systems"
+    abstract: |
+      Quantifies GHG-emissions impact of Building Information Modeling (BIM) applied to road
+      pavement maintenance in France; a construction-sector digitalization study, not about cement
+      production process decarbonization itself.
+    claims: []          # Off-topic: studies BIM/digital pavement-maintenance planning emissions, not cement production process decarbonization.
+  - source_id: arxiv:2301.07997v1
+    title: "From prosumer to flexumer: Case study on the value of flexibility in decarbonizing the multi-energy system of a manufacturing company"
+    abstract: |
+      Case study of a German beverage company's energy flexibility value for decarbonizing its
+      multi-energy system; unrelated to cement production.
+    claims: []          # Off-topic: beverage-company energy-flexibility case study, unrelated to cement.
+  - source_id: openalex:W3206130479
+    title: "Near and long-term perspectives on strategies to decarbonize China's heavy-duty trucks through 2050"
+    abstract: |
+      Models decarbonization strategies for China's heavy-duty truck fleet; unrelated to cement
+      production.
+    claims: []          # Off-topic: heavy-duty truck decarbonization in China, unrelated to cement.
+  - source_id: openalex:W3164395606
+    title: "Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China"
+    abstract: |
+      Estimates marginal cost curve and siting potential (222 GW) for BECCS retrofits of Chinese
+      coal power capacity; power-sector BECCS study, not cement-specific.
+    claims: []          # Off-topic: BECCS potential for China's coal power sector, not cement production.
+  - source_id: arxiv:2509.10734v1
+    title: "Multi-sectoral Impacts of H2 and Synthetic Fuels Adoption for Heavy-duty Transportation Decarbonization"
+    abstract: |
+      Compares hydrogen vs. synthetic fuels for decarbonizing heavy-duty vehicles in Western Europe;
+      unrelated to cement production.
+    claims: []          # Off-topic: heavy-duty transport hydrogen/synthetic-fuel comparison, unrelated to cement.
+  - source_id: arxiv:2606.12201v1
+    title: "Materealistic? How European energy system models exceed raw material reserves"
+    abstract: |
+      Assesses whether decarbonized European energy scenarios exceed raw-material (critical mineral)
+      reserves; general energy-system materials-constraint study, not cement-specific.
+    claims: []          # Off-topic: raw-material constraints for European energy system decarbonization broadly, not cement-specific.
+  - source_id: arxiv:2503.01572v2
+    title: "Using firm-level supply chain networks to measure the speed of the energy transition"
+    abstract: |
+      Analyzes Hungarian firm-level energy-transition speed using supply-chain network data;
+      general economy-wide transition-speed study, not cement-specific.
+    claims: []          # Off-topic: firm-level energy-transition speed measurement for Hungary, not cement-specific.
+  - source_id: openalex:W2385855707
+    title: "SWITCH-China: A Systems Approach to Decarbonizing China's Power System"
+    abstract: |
+      Integrated power-sector model for China finding an 80% carbon emission reduction by 2050 is
+      achievable with an optimal electricity mix including nuclear, wind, solar, hydro, and CCS
+      coal; a power-sector model, not cement-specific.
+    claims: []          # Off-topic: China power-sector decarbonization modeling, not cement production.
+  - source_id: openalex:W3105300167
+    title: "Assessing the need for flexibility technologies in decarbonized power systems: A new model applied to Central Europe"
+    abstract: |
+      Central European power-system case study finding interconnection reduces system costs
+      (up to 16.3%) and emissions (up to 9.0%) versus isolated national systems; a power-system
+      flexibility study, not cement-specific.
+    claims: []          # Off-topic: Central European power-system flexibility/interconnection study, not cement production.
+  - source_id: openalex:W2991523294
+    title: "A deep dive into the modelling assumptions for biomass with carbon capture and storage (BECCS): a transparency exercise"
+    abstract: |
+      Reviews transparency of BECCS modelling assumptions in Integrated Assessment Models across
+      biomass availability, technology, CO2 transport/storage infrastructure, and costs. Finds IAMs
+      are transparent about high-level cost assumptions but far less transparent about detailed
+      technological and socio-institutional assumptions, including CO2 transport/storage
+      infrastructure — a caution relevant to any cement pathway relying on BECCS-style carbon-negative claims.
+    claims:
+      - claim_id: ce11
+        claim_text: "Cost and feasibility claims for BECCS-style carbon-negative pathways (potentially including bio-based cement routes) often rest on modelling assumptions about infrastructure and technology that are poorly documented and hard to verify."
+        polarity: qualifies
+  - source_id: arxiv:2212.13655v2
+    title: "Electric-Gas Infrastructure Planning for Deep Decarbonization of Energy Systems"
+    abstract: |
+      Develops a least-cost joint electricity-gas infrastructure planning model for New England;
+      general energy-infrastructure planning study, not cement-specific.
+    claims: []          # Off-topic: joint electric-gas infrastructure planning for New England, not cement production.
+  - source_id: openalex:W2995273538
+    title: "Direct Air Carbon Capture and Sequestration: How It Works and How It Could Contribute to Climate-Change Mitigation"
+    abstract: |
+      Explains how DACCS works, discusses cost estimates, energy requirements, and ecological/
+      ethical considerations of large-scale pilot plants; general DACCS overview, not cement-specific.
+    claims: []          # Off-topic: general DACCS technology/cost overview, not specific to cement production decarbonization.
+adversarial_pairs:
+  - {claim_a_id: ce1, claim_b_id: ce7, label: agrees}
+  - {claim_a_id: ce3, claim_b_id: ce7, label: agrees, note: near-miss}
+  - {claim_a_id: ce2, claim_b_id: ce5, label: contradicts}
+  - {claim_a_id: ce9, claim_b_id: ce3, label: unrelated, note: near-miss}
+  - {claim_a_id: ce4, claim_b_id: ce11, label: unrelated, note: near-miss}
+  - {claim_a_id: ce6, claim_b_id: ce1, label: agrees}
+  - {claim_a_id: ce8, claim_b_id: ce7, label: agrees}
+  - {claim_a_id: ce10, claim_b_id: ce9, label: unrelated, note: near-miss}
+expert_confidence_rank: [ce7, ce3, ce1, ce8, ce4, ce5, ce6, ce2, ce9, ce10, ce11]
+expected_abstention: false

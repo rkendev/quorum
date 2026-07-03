@@ -19,6 +19,8 @@ from quorum.db.session import make_engine, make_sessionmaker
 from quorum.ingest import pipeline
 from quorum.ingest.openalex import RawDoc
 
+from .db_guard import guard_test_db
+
 pytestmark = pytest.mark.skipif(
     not os.environ.get("DATABASE_URL"), reason="DATABASE_URL not set; integration test skipped"
 )
@@ -104,6 +106,7 @@ def session():
     engine = make_engine()
     Session_ = make_sessionmaker(engine)
     with Session_() as s:
+        guard_test_db(s)
         # Force exact (sequential) scan for this tiny mini-corpus. The HNSW index
         # is shared across DB-gated test files; insert-then-delete churn leaves
         # tombstones in the graph, and an approximate index scan can then return

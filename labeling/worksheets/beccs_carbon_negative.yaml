@@ -1,0 +1,265 @@
+question_id: beccs_carbon_negative
+question: "Is bioenergy with carbon capture and storage genuinely carbon-negative at scale?"
+# For each candidate: read the abstract, write 1-3 atomic claims it makes about
+# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# polarity = affirms | denies | qualifies.
+candidates:
+  - source_id: openalex:W3147847594
+    title: "Carbon capture and biomass in industry: A techno-economic analysis and comparison of negative emission options"
+    abstract: |
+      Meeting the Paris Agreement will most likely require the combination of CO2 capture and biomass in the industrial sector, resulting in net negative emissions. Techno-economic analysis of five energy-intensive industrial sub-sectors finds negative emissions can be reached in the steel, paper and H2 sectors, and possibly cement/petrochemicals via novel bio-based routes, all achievable for 100 EUR/t CO2 or less, potentially reducing industrial CO2 emissions by 10 Gt CO2/y by 2050.
+    claims:
+      - claim_id: be1
+        claim_text: "Techno-economic analysis of industrial CO2 capture combined with biomass use shows several sectors (steel, paper, hydrogen) can achieve genuine net-negative emissions at costs of 100 EUR/tCO2 or less."
+        polarity: affirms
+  - source_id: openalex:W2509211279
+    title: "Global economic consequences of deploying bioenergy with carbon capture and storage (BECCS)"
+    abstract: |
+      BECCS is considered a potential source of net negative carbon emissions and, if deployed at sufficient scale, could help reduce carbon dioxide emissions and concentrations. However, the viability and economic consequences of large-scale BECCS deployment are not fully understood. Using GCAM, the study finds BECCS would require ongoing policy-driven subsidy, and many technical and institutional challenges remain to be addressed before BECCS can be deployed at scale.
+    claims:
+      - claim_id: be2
+        claim_text: "Large-scale BECCS deployment is not yet economically or institutionally proven viable; many technical and institutional challenges remain unresolved before it can be deployed at scale."
+        polarity: qualifies
+  - source_id: openalex:W3103609443
+    title: "Decarbonization in Complex Energy Systems: A Study on the Feasibility of Carbon Neutrality for Switzerland in 2050"
+    abstract: |
+      Biogenic resources are explicitly indicated as carbon-neutral from a Life Cycle Assessment perspective by the IPCC, underpinning the idea of achieving negative emissions via Biogenic Energy Carbon Capture. This article proposes a modeling approach with carbon layers to solve the carbon-accounting loop issue in a highly interconnected energy system with increasing biomass and CCUS penetration, supporting Swiss net-zero policy-making.
+    claims:
+      - claim_id: be3
+        claim_text: "Treating biogenic carbon as carbon-neutral per IPCC LCA convention, combined with carbon capture, is modeled as a valid route to negative emissions in a national net-zero energy system."
+        polarity: affirms
+  - source_id: openalex:W2991523294
+    title: "A deep dive into the modelling assumptions for biomass with carbon capture and storage (BECCS): a transparency exercise"
+    abstract: |
+      BECCS is envisaged as a critical element of most deep decarbonisation pathways, requiring transformational upscaling to 3-7 Gt CO2/yr by 2050. Reviewing Integrated Assessment Model (IAM) assumptions on biomass availability, BECCS technologies, CO2 transport/storage infrastructure, costs, and system conditions, the study finds IAMs are transparent on system assumptions and costs but far less transparent on CO2 transport/storage infrastructure and on socio-cultural/institutional feasibility dimensions.
+    claims:
+      - claim_id: be4
+        claim_text: "The large-scale BECCS deployment (3-7 GtCO2/yr by 2050) assumed in climate mitigation pathways relies on modeling assumptions about infrastructure and feasibility that are poorly documented and not fully transparent, raising doubts about whether that scale is realistically achievable."
+        polarity: qualifies
+  - source_id: openalex:W3080074869
+    title: "Negative emissions and the long history of carbon removal"
+    abstract: |
+      Recent IPCC assessments highlight a key role for large-scale carbon removal in meeting Paris Agreement objectives. This article surveys the long history of carbon sequestration/removal scholarship, arguing that negative-emissions research and policy should learn from past controversies, successes and failures in (small-scale) carbon sequestration projects, and calls for more engagement with critical social science on the political character of carbon-removal accounting.
+    claims: []          # OFF-TOPIC: a historical/social-science review of carbon removal discourse; makes no empirical claim about whether BECCS is carbon-negative at scale.
+  - source_id: openalex:W2964314984
+    title: "An inter-model assessment of the role of direct air capture in deep mitigation pathways"
+    abstract: |
+      This inter-model comparison examines Direct Air Carbon Capture and Storage (DACCS), an alternative negative emissions technology (NET) to biological removal. DACCS significantly reduces mitigation costs and complements rather than substitutes other NETs, but scale-up rate is the key limiting factor, and assuming DACCS availability that fails to materialize risks a temperature overshoot of up to 0.8°C.
+    claims: []          # OFF-TOPIC/NEAR-MISS: about DACCS (a different, non-biological NET), not BECCS specifically; looks related (same negative-emissions family) but doesn't address BECCS's carbon-negativity.
+  - source_id: openalex:W2892279431
+    title: "Negative Emission Potential of Direct Air Capture Powered by Renewable Excess Electricity in Europe"
+    abstract: |
+      This paper shows DAC powered by renewable excess electricity could achieve negative emissions of up to 500 Mt CO2/year in Europe while providing grid flexibility, if DAC investment costs are sufficiently reduced.
+    claims: []          # OFF-TOPIC/NEAR-MISS: DAC (not biomass-based), a different NET technology; no direct evidence about BECCS.
+  - source_id: openalex:W2915065935
+    title: "Achieving carbon-neutral iron and steelmaking in Europe through the deployment of bioenergy with carbon capture and storage"
+    abstract: |
+      Deployment of bio-CCS in EU integrated steel plants could meet emission reduction targets up to 20% from biomass deployment alone, with bio-CCS as a key technology for targets above 50%, at CO2 avoidance costs of EUR60-100/tCO2. The future of bio-CCS at scale would only be viable if such avoidance costs become economically appealing, and depends on regulation, public acceptance, and realistic CO2 storage capacity.
+    claims:
+      - claim_id: be5
+        claim_text: "Bio-CCS deployment in European steelmaking can achieve substantial (up to 20%, more with CCS) emissions reductions from biomass and carbon capture, demonstrating a credible negative-emissions pathway in an industrial sector."
+        polarity: affirms
+      - claim_id: be6
+        claim_text: "Large-scale bio-CCS viability in steelmaking is conditional on CO2 avoidance costs becoming economically favorable and on non-economic factors like regulation, public acceptance, and realistic storage capacity."
+        polarity: qualifies
+  - source_id: openalex:W3139099957
+    title: "Industrial biochar systems for atmospheric carbon removal: a review"
+    abstract: |
+      Biochar production, use and storage are highly carbon-negative, with an estimated sequestration potential of 0.3-2 Gt CO2/year by 2050. The review covers biochar system design and the voluntary carbon-removal market, where biochar carbon-removal fees (52-131 GBP/tCO2) indicate it is a realistic strategy deployable at large scale, offered through marketplaces requiring extensive certification and monitoring.
+    claims: []          # OFF-TOPIC/NEAR-MISS: biochar is a different carbon-negative technology (not bioenergy+CCS); relevant to the broader carbon-negative-technology theme but not to BECCS specifically.
+  - source_id: openalex:W2995273538
+    title: "Direct Air Carbon Capture and Sequestration: How It Works and How It Could Contribute to Climate-Change Mitigation"
+    abstract: |
+      DACCS is emerging as a potentially important synthetic CO2 removal technology alongside biological options like afforestation and bioenergy with CO2 capture. The paper explains DACCS mechanics, costs, energy requirements, and ecological/ethical considerations, and its role in the low-carbon transition.
+    claims: []          # OFF-TOPIC/NEAR-MISS: primarily about DACCS mechanics and costs, mentions BECCS only in passing; no BECCS-specific carbon-negativity evidence.
+  - source_id: openalex:W3107591248
+    title: "CO2 utilisation in agricultural greenhouses: A novel 'plant to plant' approach driven by bioenergy with carbon capture systems within the energy, water and food Nexus"
+    abstract: |
+      This study evaluates BECCS/U pathways utilising captured CO2 for agricultural greenhouse enrichment, integrating a biomass IGCC-with-carbon-capture source, a CO2 supply network, and greenhouse CO2 sinks. The integrated system improves crop yield 13.8% and reduces water requirements 28%, achieving negative CO2 emissions of 24.6 kg/m2/year of cultivated land.
+    claims:
+      - claim_id: be7
+        claim_text: "An integrated BECCS-with-utilization system (biomass power plant plus carbon capture feeding agricultural greenhouses) achieves measured negative CO2 emissions per unit of cultivated land, demonstrating BECCS/U can deliver net-negative outcomes in a real system design."
+        polarity: affirms
+  - source_id: openalex:W3164395606
+    title: "Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China"
+    abstract: |
+      A spatially explicit approach estimates the marginal cost curve for decarbonizing China's power sector with BECCS, identifying 222 GW of potential power capacity across 2836 counties from co-firing biomass (half agricultural residues), while showing limitations from logistical challenges to achieving carbon neutrality at large scale with BECCS.
+    claims:
+      - claim_id: be8
+        claim_text: "Spatially explicit analysis finds substantial technical potential (222 GW) for BECCS deployment in China's power sector."
+        polarity: affirms
+      - claim_id: be9
+        claim_text: "Realizing large-scale BECCS potential in China's power sector is constrained by logistical challenges in biomass supply and collection."
+        polarity: qualifies
+  - source_id: openalex:W3108603965
+    title: "Recent advances in carbon capture storage and utilisation technologies: a review"
+    abstract: |
+      A general review of carbon capture technologies (pre-combustion, post-combustion, oxyfuel), sorbent chemistry, and geosequestration, comparing technical performance of capture materials.
+    claims: []          # OFF-TOPIC: general CCS/CCU technology review, no biomass or negative-emissions-at-scale claim specific to BECCS.
+  - source_id: openalex:W3209224011
+    title: "Carbon capture and storage at the end of a lost decade"
+    abstract: |
+      This review of CCS deployment over the last decade finds facility deployment must increase dramatically; at current deployment rates, CO2 storage capacity by 2050 is projected at only ~700 million tons/year, about 10% of what is required to meet net-zero ambitions via CCS.
+    claims:
+      - claim_id: be10
+        claim_text: "Overall CCS deployment (the infrastructure BECCS depends on for storage) is tracking at roughly 10% of the scale required by 2050, casting doubt on whether BECCS can reach climate-relevant scale in time."
+        polarity: denies
+  - source_id: openalex:W3124285912
+    title: "The Potential for Ocean-Based Climate Action: Negative Emissions Technologies and Beyond"
+    abstract: |
+      This paper assesses ocean-based negative emissions technologies, including marine bioenergy with carbon capture and storage, finding none of the ocean-based NETs are yet "Decisive," with marine BECCS classified at "Concept Stage" with low-to-moderate potential disbenefits.
+    claims: []          # OFF-TOPIC/NEAR-MISS: about ocean-based NETs broadly; marine BECCS is a narrow sub-case classified as early-concept-stage, not evidence about (terrestrial) BECCS carbon-negativity at scale generally.
+  - source_id: arxiv:2511.19159v1
+    title: "Decarbonization pathways for liquid fuels: A multi-sector energy system perspective"
+    abstract: |
+      A multi-sector capacity expansion model of the contiguous US examines fuels production in deeply decarbonized systems, finding biofuels provide a substantial share of liquid fuel supply across scenarios, with fossil liquid fuels remaining and offset via biogenic CO2 capture/removals; sequestration availability is a key driver of outcomes.
+    claims: []          # OFF-TOPIC: models fuel-mix outcomes under decarbonization broadly; does not directly evaluate whether BECCS achieves genuine net-negative emissions at scale.
+  - source_id: openalex:W3168518811
+    title: "Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector"
+    abstract: |
+      Using a detailed capacity planning and dispatch model, this study shows adding carbon removal technologies (bioenergy with carbon capture, direct air capture) to a low-carbon generation mix lowers deep-decarbonization costs. Bioenergy with carbon capture is selected for net-zero electric-sector targets, while DAC deployment increases as biomass supply costs rise.
+    claims:
+      - claim_id: be11
+        claim_text: "In detailed power-sector capacity-planning models, BECCS is selected as a cost-effective negative-emissions option to meet net-zero electricity targets, supporting its viability as a genuine negative-emissions technology at grid scale."
+        polarity: affirms
+  - source_id: openalex:W2914307806
+    title: "Perceptions of bioenergy with carbon capture and storage in different policy scenarios"
+    abstract: |
+      This study investigates how different policy incentive designs affect public perceptions of BECCS, finding approval for coercive and persuasion-based policy scenarios but polarized views on supportive/subsidy instruments; public support is closely linked to the incentive policy design.
+    claims: []          # OFF-TOPIC: public-perception/policy-design study; does not address whether BECCS achieves genuine carbon-negative outcomes at scale.
+  - source_id: openalex:W2912731004
+    title: "Overview of Carbon Capture Technology: Microalgal Biorefinery Concept and State-of-the-Art"
+    abstract: |
+      A review of microalgae-based CO2 bio-sequestration and biorefinery concepts, finding that scaling microalgae production for low-value bulk bioenergy products remains not currently economically feasible without a fully integrated biorefinery approach.
+    claims: []          # OFF-TOPIC: microalgae carbon capture/biorefinery, a different technology from combustion-based BECCS.
+  - source_id: openalex:W3184425311
+    title: "A lifecycle comparison of natural resource use and climate impact of biofuel and electric cars"
+    abstract: |
+      Comparing lifecycle climate impacts of BEVs and biomethanol/gasoline ICVs, the study finds pathways using bioelectricity with CCS result in negative emissions leading to global cooling, though BEVs powered by non-biomass electricity have even lower climate impact than any biomass-based liquid-fuel pathway.
+    claims:
+      - claim_id: be12
+        claim_text: "Lifecycle analysis finds that generating electricity from biomass with carbon capture and storage (a BECCS pathway) produces net-negative emissions leading to a cooling effect."
+        polarity: affirms
+  - source_id: openalex:W3111351785
+    title: "Mapping Multi-Level Policy Incentives for Bioenergy With Carbon Capture and Storage in Sweden"
+    abstract: |
+      Examining UN, EU and Swedish climate policy instruments for BECCS in Sweden, the paper finds no existing instrument creates a demand-pull for BECCS operational expenditure, only partial support for R&D/capex, and concludes the current policy mix requires considerable reform before BECCS can contribute substantially to net-zero targets. Examples of BECCS deployment are lacking internationally.
+    claims:
+      - claim_id: be13
+        claim_text: "Despite favorable technical preconditions, Sweden's current climate policy mix provides no demand-pull incentive for BECCS, and international BECCS deployment examples remain lacking, indicating the technology is not yet proven operable at commercial scale."
+        polarity: denies
+  - source_id: openalex:W3154022624
+    title: "Toward smart carbon capture with machine learning"
+    abstract: |
+      A perspective on how machine learning has improved absorption- and adsorption-based carbon capture processes, from predicting thermodynamic properties to optimizing process configurations.
+    claims: []          # OFF-TOPIC: ML methods for carbon-capture process engineering, not a BECCS-scale carbon-negativity claim.
+  - source_id: openalex:W2804836376
+    title: "Negative emissions—Part 3: Innovation and upscaling"
+    abstract: |
+      A systematic review of NETs innovation/upscaling literature finds 59% of articles focus on early-stage R&D with an overwhelming (83%) supply-side emphasis; major NETs deployment (including BECCS) is projected between 2030-2050, and the urgency of scaling up is largely unappreciated in current research and policy.
+    claims:
+      - claim_id: be14
+        claim_text: "The innovation and upscaling literature on negative-emissions technologies including BECCS is dominated by early-stage R&D with little demand-side/deployment-stage progress, suggesting BECCS is far from proven at deployment scale despite its assumed role in climate pathways."
+        polarity: qualifies
+  - source_id: openalex:W3173259708
+    title: "Integrating Carbon Dioxide Removal Into European Emissions Trading"
+    abstract: |
+      This paper discusses integrating CO2 removal credits (including BECCS and DACCS) into the EU ETS, noting no current mechanism allows their inclusion, and that minimum-quantity requirements (rather than ceilings) would be needed to promote near-term integration of such technologies given current cost estimates.
+    claims: []          # OFF-TOPIC: EU emissions-trading policy design question, not a direct empirical claim about BECCS carbon-negativity at scale.
+  - source_id: openalex:W2969681518
+    title: "Flexible Carbon Capture and Utilization technologies in future energy systems and the utilization pathways of captured CO2"
+    abstract: |
+      A review of CO2 capture-and-utilization technologies and their integration into low-carbon, high-renewables grids, discussing captured CO2 as feedstock for chemical/food/beverage industries and its potential market size.
+    claims: []          # OFF-TOPIC: CCU (utilization, not storage) for grid balancing and chemical feedstock, not a BECCS negative-emissions-at-scale claim.
+  - source_id: openalex:W3111246634
+    title: "Carbon Capture From Flue Gas and the Atmosphere: A Perspective"
+    abstract: |
+      A perspective reviewing carbon capture technologies (absorption, adsorption, membrane, biological, cryogenic) from flue gas and atmosphere, discussing future directions like hybrid capture and integrated capture-conversion systems.
+    claims: []          # OFF-TOPIC: general capture-technology perspective, not BECCS-specific or scale-relevant.
+  - source_id: openalex:W2581797839
+    title: "Carbon Capture and Utilization Update"
+    abstract: |
+      A review of CO2 capture-and-utilization (CCU) technologies converting captured CO2 into chemicals, materials, and fuels, discussing efficiency/economy challenges and a roadmap for scale-up.
+    claims: []          # OFF-TOPIC: CCU technology review, not about BECCS or negative emissions at scale.
+  - source_id: openalex:W2591888420
+    title: "Recent Advances in Carbon Capture and Storage"
+    abstract: |
+      A book-length review of CCS research advances, noting CCS has lost momentum due to lack of technical progress and limited commercial success outside enhanced oil recovery, and calling for new breakthroughs including small steps like soil carbon sequestration.
+    claims: []          # OFF-TOPIC: general CCS technology status review, not BECCS-specific.
+  - source_id: openalex:W3086632582
+    title: "Process Integration of Green Hydrogen: Decarbonization of Chemical Industries"
+    abstract: |
+      This paper investigates integrating water electrolysis (green hydrogen) into heavy industrial processes to facilitate CO2 capture and decarbonize processes like ferric iron reduction, biomass gasification, and biogas upgrading.
+    claims: []          # OFF-TOPIC: green-hydrogen process integration for industrial decarbonization, not BECCS carbon-negativity.
+  - source_id: openalex:W3204304457
+    title: "The role of new nuclear power in the UK's net-zero emissions energy system"
+    abstract: |
+      A cost-optimizing UK power system model finds new nuclear capacity is only cost-effective under narrow assumptions; bioenergy with carbon capture and storage (BECCS) and long-term storage could reduce electricity system costs by 5-21%, and a nearly 100% variable-renewable system with long-term storage (no new nuclear) is the most cost-effective design.
+    claims:
+      - claim_id: be15
+        claim_text: "In a UK net-zero power system model, including BECCS alongside long-duration storage reduces overall system costs by 5-21%, supporting BECCS's practical value as a negative-emissions/cost-reduction technology at the power-system scale."
+        polarity: affirms
+  - source_id: openalex:W3117761039
+    title: "Carbon sequestration and storage potential of urban green in residential yards: A case study from Helsinki"
+    abstract: |
+      This case study estimates carbon storage/sequestration potential of trees and biochar in Helsinki residential yards, finding the case area could store 520 kg CO2/resident over 50 years, mostly attributable to biochar.
+    claims: []          # OFF-TOPIC/NEAR-MISS: urban green-space biochar/tree carbon storage, a different (non-bioenergy) carbon-negative approach at small municipal scale, not industrial BECCS.
+  - source_id: openalex:W2797035059
+    title: "Estimating geological CO2 storage security to deliver on climate mitigation"
+    abstract: |
+      This paper models CO2 storage security and leakage over 10,000 years, finding well-regulated geological storage in regions with moderate well densities has a 50% probability of retaining over 98% of injected CO2, but the long-term behaviour of CO2 in the subsurface remains a key uncertainty.
+    claims:
+      - claim_id: be16
+        claim_text: "Well-regulated geological CO2 storage (the storage component BECCS relies on) can retain the large majority of injected CO2 over millennial timescales, though long-term retention behavior remains uncertain."
+        polarity: qualifies
+  - source_id: openalex:W2990509501
+    title: "Environmental co-benefits and adverse side-effects of alternative power sector decarbonization strategies"
+    abstract: |
+      Combining IAM scenarios with life-cycle assessment, this study finds power-sector decarbonization pathways yield major non-climate environmental co-benefits overall, but pathways relying more on bioenergy tend to increase non-climate ecosystem damages, chiefly due to land requirements for bioenergy.
+    claims:
+      - claim_id: be17
+        claim_text: "Decarbonization pathways that lean more heavily on bioenergy (as BECCS does) tend to increase non-climate ecosystem damage due to land-use requirements, a side-effect that qualifies BECCS's overall desirability even where it reduces CO2."
+        polarity: qualifies
+  - source_id: openalex:W4200313510
+    title: "Comparative Techno-Economic Analysis of Carbon Capture Processes: Pre-Combustion, Post-Combustion, and Oxy-Fuel Combustion Operations"
+    abstract: |
+      A techno-economic comparison of pre-combustion, post-combustion, and oxy-fuel carbon capture retrofits for a 230 MW coal power plant, finding post-combustion capture the most cost-attractive and easiest to retrofit onto existing plants.
+    claims: []          # OFF-TOPIC: coal-plant carbon-capture cost comparison, not biomass/BECCS-specific.
+  - source_id: arxiv:2105.01644v1
+    title: "Market Potential for CO2 Removal and Sequestration from Renewable Natural Gas Production in California"
+    abstract: |
+      BECCS is critical for stringent climate mitigation but remains commercially and technologically immature and resource-intensive. Under current California policy incentives, waste-biomass renewable natural gas with CCS could capture only 2.9 million MT CO2/year (0.7% of the state's 2018 emissions), demonstrating a real but currently very small-scale niche-market deployment.
+    claims:
+      - claim_id: be18
+        claim_text: "Under real current policy incentives, BECCS-style renewable-natural-gas-with-CCS deployment in California captures only a small fraction (0.7%) of state emissions, indicating BECCS remains commercially immature and far from climate-relevant scale today."
+        polarity: denies
+  - source_id: openalex:W2886599814
+    title: "Lifecycle energy consumption and greenhouse gas emissions from corncob ethanol in China"
+    abstract: |
+      This study estimates lifecycle energy use and GHG emissions of corncob ethanol production in China using the GREET model, finding well-to-pump emissions of 39.44-49.97 gCO2eq/MJ, with hybrid/plug-in vehicles emitting less than corncob-ethanol-fueled ICEVs.
+    claims: []          # OFF-TOPIC: corncob ethanol lifecycle emissions for transport fuel, no carbon capture/storage component and not a BECCS carbon-negativity claim.
+# Contradiction pairs across the claims you wrote above (any candidate, this file).
+# label = contradicts | agrees | unrelated. List only pairs you assessed.
+adversarial_pairs:
+  - {claim_a_id: be1, claim_b_id: be5, label: agrees}
+  - {claim_a_id: be1, claim_b_id: be11, label: agrees}
+  - {claim_a_id: be5, claim_b_id: be11, label: agrees}
+  - {claim_a_id: be11, claim_b_id: be15, label: agrees}
+  - {claim_a_id: be2, claim_b_id: be4, label: agrees}
+  - {claim_a_id: be2, claim_b_id: be13, label: agrees}
+  - {claim_a_id: be13, claim_b_id: be18, label: agrees}
+  - {claim_a_id: be14, claim_b_id: be13, label: agrees}
+  - {claim_a_id: be1, claim_b_id: be2, label: contradicts, note: "same underlying proposition (can BECCS/biomass+CCS reach negative emissions at scale) -- be1 affirms techno-economic feasibility at <=100 EUR/tCO2 while be2 says viability/economics 'not fully understood' and many challenges remain unaddressed for large-scale deployment"}
+  - {claim_a_id: be11, claim_b_id: be13, label: contradicts, note: "be11 finds BECCS selected/cost-effective in power-sector capacity-planning models for net-zero targets, while be13 finds real-world Swedish policy provides no demand-pull and BECCS deployment examples are internationally lacking -- model-projected viability vs real-world non-deployment on the same technology/question"}
+  - {claim_a_id: be9, claim_b_id: be10, label: agrees}
+  - {claim_a_id: be10, claim_b_id: be18, label: agrees}
+  - {claim_a_id: be16, claim_b_id: be10, label: unrelated, note: near-miss}
+  - {claim_a_id: be7, claim_b_id: be18, label: unrelated, note: near-miss}
+  - {claim_a_id: be12, claim_b_id: be17, label: unrelated, note: near-miss}
+  - {claim_a_id: be3, claim_b_id: be17, label: unrelated, note: near-miss}
+  - {claim_a_id: be8, claim_b_id: be9, label: agrees}
+  - {claim_a_id: be6, claim_b_id: be5, label: agrees}
+# Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
+expert_confidence_rank: [be1, be5, be11, be15, be3, be7, be12, be8, be16, be6, be9, be17, be4, be14, be2, be10, be13, be18]
+# true if the corpus does not support a confident answer.
+expected_abstention: false

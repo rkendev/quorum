@@ -1,0 +1,1065 @@
+# NOTE: retrieval pool is dominated by EV-battery lifecycle/recycling/chemistry papers; only 4
+# distinct candidates in this pool contain any quantitative battery/storage cost-trend data
+# (W2986528907, arxiv:2212.12742v2, W1807119897, arxiv:1609.06000v1). 6 genuine atomic claims were
+# drawn from these 4 sources without padding, meeting the >=6-claims validity rule; source
+# diversity is thinner than typical rank-probe files, flagged here for visibility.
+question_id: battery_cost_learning_rate
+question: How steeply have lithium-ion battery costs fallen with cumulative production?
+candidates:
+- source_id: openalex:W2948999417
+  title: Commercialization of Lithium Battery Technologies for Electric Vehicles
+  abstract: 'Abstract The currently commercialized lithium‐ion batteries have allowed for the creation
+    of practical electric vehicles, simultaneously satisfying many stringent milestones in energy density,
+    lifetime, safety, power, and cost requirements of the electric vehicle economy. The next wave of consumer
+    electric vehicles is just around the corner. Although widely adopted in the vehicle market, lithium‐ion
+    batteries still require further development to sustain their dominating roles among competitors. In
+    this review, the authors survey the state‐of‐the‐art active electrode materials and cell chemistries
+    for automotive batteries. The performance, production, and cost are included. The advances and challenges
+    in the lithium‐ion battery economy from the material design to the cell and the battery packs fitting
+    the rapid developing automotive market are discussed in detail. Also, new technologies of promising
+    battery chemistries are comprehensively evaluated for their potential to satisfy the targets of future
+    electric vehicles.
+
+    '
+  claims: []  # off-topic: reviews EV battery chemistries/materials, no cost-vs-cumulative-production trend
+- source_id: arxiv:2304.07019v1
+  title: Low-carbon Lithium Extraction Makes Deep Geothermal Plants Cost-competitive in Energy Systems
+  abstract: 'Lithium is a critical material for the energy transition, but conventional procurement methods
+    have significant environmental impacts. In this study, we utilize regional energy system optimizations
+    to investigate the techno-economic potential of the low-carbon alternative of direct lithium extraction
+    in deep geothermal plants. We show that geothermal plants will become cost-competitive in conjunction
+    with lithium extraction, even under unfavorable conditions and partially displace photovoltaics, wind
+    power, and storage from energy systems. Our analysis indicates that if 10% of municipalities in the
+    Upper Rhine Graben area in Germany constructed deep geothermal plants, they could provide enough lithium
+    to produce about 1.2 million electric vehicle battery packs per year, equivalent to 70% of today`s
+    annual electric vehicle registrations in the European Union. This approach could offer significant
+    environmental benefits and has high potential for mass application also in other countries, such as
+    the United States, United Kingdom, France, and Italy, highlighting the importance of further research
+    and development of this technology.
+
+    '
+  claims: []  # off-topic: geothermal lithium extraction cost-competitiveness, not battery pack cost trend
+- source_id: openalex:W3112167541
+  title: Future material demand for automotive lithium-based batteries
+  abstract: 'Abstract The world is shifting to electric vehicles to mitigate climate change. Here, we
+    quantify the future demand for key battery materials, considering potential electric vehicle fleet
+    and battery chemistry developments as well as second-use and recycling of electric vehicle batteries.
+    We find that in a lithium nickel cobalt manganese oxide dominated battery scenario, demand is estimated
+    to increase by factors of 18–20 for lithium, 17–19 for cobalt, 28–31 for nickel, and 15–20 for most
+    other materials from 2020 to 2050, requiring a drastic expansion of lithium, cobalt, and nickel supply
+    chains and likely additional resource discovery. However, uncertainties are large. Key factors are
+    the development of the electric vehicles fleet and battery capacity requirements per vehicle. If other
+    battery chemistries were used at large scale, e.g. lithium iron phosphate or novel lithium-sulphur
+    or lithium-air batteries, the demand for cobalt and nickel would be substantially smaller. Closed-loop
+    recycling plays a minor, but increasingly important role for reducing primary material demand until
+    2050, however, advances in recycling are necessary to economically recover battery-grade materials
+    from end-of-life batteries. Second-use of electric vehicles batteries further delays recycling potentials.
+
+    '
+  claims: []  # off-topic: forecasts battery material demand growth, not cost decline
+- source_id: openalex:W2986528907
+  title: Energy Storage Technology and Cost Characterization Report
+  abstract: 'This report defines and evaluates cost and performance parameters of six battery energy storage
+    technologies (BESS) (lithium-ion batteries, lead-acid batteries, redox flow batteries, sodium-sulfur
+    batteries, sodium metal halide batteries, and zinc-hybrid cathode batteries) and four non-BESS storage
+    technologies (pumped storage hydropower, flywheels, compressed air energy storage, and ultracapacitors).
+    Data for combustion turbines are also presented. Cost information was procured for the most recent
+    year for which data were available based on an extensive literature review, conversations with vendors
+    and stakeholders, and summaries of actual costs provided from specific projects at sites across the
+    United States. Detailed cost and performance estimates were presented for 2018 and projected out to
+    2025.
+
+    '
+  claims:
+  - claim_id: bl1
+    claim_text: A cost/performance characterization of six battery energy storage technologies including
+      lithium-ion presents 2018 baseline costs with projections out to 2025, implying an expected near-term
+      cost decline rather than a long-run cumulative-production learning rate.
+    polarity: qualifies
+- source_id: openalex:W3080881430
+  title: 'A circular economy for electric vehicle batteries: driving the change'
+  abstract: 'Purpose With the UK’s accelerating plans to transition to electric mobility, this paper aims
+    to highlight the need for policies to prepare for appropriate management of electric vehicle (EV)
+    lithium-ion batteries (LIBs) as they reach the end of their life. Design/methodology/approach This
+    is a regulatory review based on projections of EV LIBs coming off the market and associated problems
+    of waste management together with the development of a servitisation model. Findings Circular economy
+    in EV LIBs is unlikely to shape itself because LIB recycling is challenging and still in development.
+    LIB volumes are insufficient for recycling to be currently profitable, and a circular economy here
+    will need to be driven by regulatory intervention. Ignoring the problem carries potentially high environmental
+    and health costs. This paper offers potential solutions through new EV ownership models to facilitate
+    a circular economy. Research limitations/implications The authors suggest a new EV ownership model.
+    However, despite environmental benefits, re-shaping the fundamentals of market economies can have
+    disruptive effects on current markets. Therefore, further exploration of this topic is needed. Also,
+    the data presented is based on future projections of EV markets, battery lifespan, etc., which are
+    uncertain at present. These are to be taken as estimates only. Originality/value The paper proposes
+    regulatory interventions or incentives to fundamentally change consumer ideas of property ownership
+    for EVs, so that EV automotive batteries remain the property of the manufacturer even when the consumer
+    owns the car.
+
+    '
+  claims: []  # off-topic: circular economy/recycling policy review, no cost trend
+- source_id: openalex:W2773957237
+  title: Lithium-Ion Battery Storage for the Grid—A Review of Stationary Battery Storage System Design
+    Tailored for Applications in Modern Power Grids
+  abstract: 'Battery energy storage systems have gained increasing interest for serving grid support in
+    various application tasks. In particular, systems based on lithium-ion batteries have evolved rapidly
+    with a wide range of cell technologies and system architectures available on the market. On the application
+    side, different tasks for storage deployment demand distinct properties of the storage system. This
+    review aims to serve as a guideline for best choice of battery technology, system design and operation
+    for lithium-ion based storage systems to match a specific system application. Starting with an overview
+    to lithium-ion battery technologies and their characteristics with respect to performance and aging,
+    the storage system design is analyzed in detail based on an evaluation of real-world projects. Typical
+    storage system applications are grouped and classified with respect to the challenges posed to the
+    battery system. Publicly available modeling tools for technical and economic analysis are presented.
+    A brief analysis of optimization approaches aims to point out challenges and potential solution techniques
+    for system sizing, positioning and dispatch operation. For all areas reviewed herein, expected improvements
+    and possible future developments are highlighted. In order to extract the full potential of stationary
+    battery storage systems and to enable increased profitability of systems, future research should aim
+    to a holistic system level approach combining not only performance tuning on a battery cell level
+    and careful analysis of the application requirements, but also consider a proper selection of storage
+    sub-components as well as an optimized system operation strategy.
+
+    '
+  claims: []  # off-topic: reviews stationary battery system design choices, no cost-decline data
+- source_id: arxiv:2212.12742v2
+  title: Global LCOEs of decentralized off-grid renewable energy systems
+  abstract: 'Recent global events emphasize the importance of a reliable energy supply. One way to increase
+    energy supply security is through decentralized off-grid renewable energy systems, for which a growing
+    number of case studies are researched. This review gives a global overview of the levelized cost of
+    electricity (LCOE) for these autonomous energy systems, which range from 0.03 \$_{2021}/kWh to over
+    1.00 \$_{2021}/kWh worldwide. The average LCOEs for 100% renewable energy systems have decreased by
+    9% annually between 2016 and 2021 from 0.54 \$_{2021}/kWh to 0.29 \$_{2021}/kWh, presumably due to
+    cost reductions in renewable energy and storage technologies. Furthermore, we identify and discuss
+    seven key reasons why LCOEs are frequently overestimated or underestimated in literature, and how
+    this can be prevented in the future. Our overview can be employed to verify findings on off-grid systems,
+    to assess where these systems might be deployed and how costs evolve.
+
+    '
+  claims:
+  - claim_id: bl2
+    claim_text: Average levelized cost of electricity for 100%-renewable off-grid systems fell about 9%
+      per year from 2021$0.54/kWh in 2016 to 2021$0.29/kWh in 2021.
+    polarity: affirms
+  - claim_id: bl3
+    claim_text: The observed LCOE decline in off-grid renewable systems is attributed presumably to cost
+      reductions in both renewable generation and storage technologies jointly, not isolated to batteries
+      alone.
+    polarity: qualifies
+- source_id: openalex:W3170237381
+  title: Risk management over the life cycle of lithium-ion batteries in electric vehicles
+  abstract: 'Lithium-ion Batteries (LIB) are an essential facilitator of the decarbonisation of the transport
+    and energy system, and their high energy densities represent a major technological achievement and
+    resource for humankind. In this research, it has been argued that LIBs have penetrated everyday life
+    faster than our understanding of the risks and challenges associated with them. The current safety
+    standards in the car industry have benefited from over 130 years of evolution and refinement, and
+    Electric Vehicle (EV) and LIB are comparably in their infancy. This paper considers some of the issues
+    of safety over the life cycle of batteries, including: the End of Life disposal of batteries, their
+    potential reuse in a second-life application (e.g. in Battery Energy Storage Systems), recycling and
+    unscheduled End of Life (i.e. accidents). The failure mechanism and reports from a range of global
+    case studies, scenarios and incidents are described to infer potential safety issues and highlight
+    lessons that can be learned. Therefore, the safety risks of LIBs were categorised, and the regularity
+    requirements to create and inform a wider debate on the general safety of LIBs were discussed. From
+    the analysis, a range of gaps in current approaches have been identified and the risk management systems
+    was discussed. Ultimately, it is concluded that robust educational and legal processes are needed
+    to understand and manage the risks for first responders and the public at large to ensure a safe and
+    beneficial transition to low carbon transportation and energy system.
+
+    '
+  claims: []  # off-topic: risk management over EV battery lifecycle, no cost trend
+- source_id: openalex:W2943212632
+  title: Life Cycle Assessment of a Lithium Iron Phosphate (LFP) Electric Vehicle Battery in Second Life
+    Application Scenarios
+  abstract: 'This paper presents a life cycle assessment (LCA) study that examines a number of scenarios
+    that complement the primary use phase of electric vehicle (EV) batteries with a secondary application
+    in smart buildings in Spain, as a means of extending their useful life under less demanding conditions,
+    when they no longer meet the requirements for automotive purposes. Specifically, it considers a lithium
+    iron phosphate (LFP) battery to analyze four second life application scenarios by combining the following
+    cases: (i) either reuse of the EV battery or manufacturing of a new battery as energy storage unit
+    in the building; and (ii) either use of the Spanish electricity mix or energy supply by solar photovoltaic
+    (PV) panels. Based on the Eco-indicator 99 and IPCC 2007 GWP 20a methods, the evaluation of the scenario
+    results shows that there is significant environmental benefit from reusing the existing EV battery
+    in the secondary application instead of manufacturing a new battery to be used for the same purpose
+    and time frame. Moreover, the findings of this work exemplify the dependence of the results on the
+    energy source in the smart building application, and thus highlight the importance of PVs on the reduction
+    of the environmental impact.
+
+    '
+  claims: []  # off-topic: life cycle assessment of second-life LFP battery, no cost-vs-production data
+- source_id: openalex:W3043242233
+  title: Key Challenges and Opportunities for Recycling Electric Vehicle Battery Materials
+  abstract: 'The development and deployment of cost-effective and energy-efficient solutions for recycling
+    end-of-life electric vehicle batteries is becoming increasingly urgent. Based on the existing literature,
+    as well as original data from research and ongoing pilot projects in Canada, this paper discusses
+    the following: (i) key economic and environmental drivers for recycling electric vehicle (EV) batteries;
+    (ii) technical and financial challenges to large-scale deployment of recycling initiatives; and (iii)
+    the main recycling process options currently under consideration. A number of policies and strategies
+    are suggested to overcome these challenges, such as increasing the funding for both incremental innovation
+    and breakthroughs on recycling technology, funding for pilot projects (particularly those contributing
+    to fostering collaboration along the entire recycling value chain), and market-pull measures to support
+    the creation of a favorable economic and regulatory environment for large-scale EV battery recycling.
+
+    '
+  claims: []  # off-topic: EV battery recycling challenges/opportunities, no cost-decline data
+- source_id: openalex:W1136021865
+  title: Review of Recent Lifecycle Assessments of Energy and Greenhouse Gas Emissions for Electric Vehicles
+  abstract: 'Abstract This paper synthesizes the most recent studies on the lifecycle of electric vehicles
+    (EVs), summarizes the critical assumptions and inputs of the lifecycle assessments (LCAs), and discusses
+    policy context affecting these assessments. The use phase represents the majority of environmental
+    impacts for EVs, particularly in areas with more fossil fuel use in the electricity grid mix. Assumptions
+    made in LCAs about electricity generation, vehicle lifetime, vehicle weight, and driving behavior
+    greatly impact the resulting lifecycle energy consumption and greenhouse gas (GHG) emissions of EVs.
+    However, vehicle and battery considerations outside of vehicle use affect the lifecycle environmental
+    performance of EVs as well. The battery manufacturing and end-of-life (EOL) technologies and processes
+    are still being developed and researched, and manufacturing batteries has some uncertainties but is
+    a large contributor to the manufacturing emissions of EVs. Recycling and second-life applications
+    present an opportunity for increasing the value and lowering environmental impacts of EV batteries.
+    Policies today help to get EVs on the road by reducing costs to own EVs, but more research and policies
+    can be developed to improve the state of battery technology. Future policies focusing on battery manufacturing
+    and EOL and a cleaner electricity grid can have the potential to reduce the environmental burden of
+    EVs by encouraging recycling batteries, producing batteries more efficiently, and reducing emissions
+    from the electricity grid.
+
+    '
+  claims: []  # off-topic: reviews EV lifecycle GHG/energy assessments, no battery cost trend
+- source_id: openalex:W3005112572
+  title: Applications of Lithium-Ion Batteries in Grid-Scale Energy Storage Systems
+  abstract: 'Abstract In the electrical energy transformation process, the grid-level energy storage system
+    plays an essential role in balancing power generation and utilization. Batteries have considerable
+    potential for application to grid-level energy storage systems because of their rapid response, modularization,
+    and flexible installation. Among several battery technologies, lithium-ion batteries (LIBs) exhibit
+    high energy efficiency, long cycle life, and relatively high energy density. In this perspective,
+    the properties of LIBs, including their operation mechanism, battery design and construction, and
+    advantages and disadvantages, have been analyzed in detail. Moreover, the performance of LIBs applied
+    to grid-level energy storage systems is analyzed in terms of the following grid services: (1) frequency
+    regulation; (2) peak shifting; (3) integration with renewable energy sources; and (4) power management.
+    In addition, the challenges encountered in the application of LIBs are discussed and possible research
+    directions aimed at overcoming these challenges are proposed to provide insight into the development
+    of grid-level energy storage systems.
+
+    '
+  claims: []  # off-topic: reviews grid applications of Li-ion batteries, no cost trend
+- source_id: openalex:W2603442821
+  title: 'Sodium-ion batteries: present and future'
+  abstract: 'Energy production and storage technologies have attracted a great deal of attention for day-to-day
+    applications. In recent decades, advances in lithium-ion battery (LIB) technology have improved living
+    conditions around the globe. LIBs are used in most mobile electronic devices as well as in zero-emission
+    electronic vehicles. However, there are increasing concerns regarding load leveling of renewable energy
+    sources and the smart grid as well as the sustainability of lithium sources due to their limited availability
+    and consequent expected price increase. Therefore, whether LIBs alone can satisfy the rising demand
+    for small- and/or mid-to-large-format energy storage applications remains unclear. To mitigate these
+    issues, recent research has focused on alternative energy storage systems. Sodium-ion batteries (SIBs)
+    are considered as the best candidate power sources because sodium is widely available and exhibits
+    similar chemistry to that of LIBs; therefore, SIBs are promising next-generation alternatives. Recently,
+    sodiated layer transition metal oxides, phosphates and organic compounds have been introduced as cathode
+    materials for SIBs. Simultaneously, recent developments have been facilitated by the use of select
+    carbonaceous materials, transition metal oxides (or sulfides), and intermetallic and organic compounds
+    as anodes for SIBs. Apart from electrode materials, suitable electrolytes, additives, and binders
+    are equally important for the development of practical SIBs. Despite developments in electrode materials
+    and other components, there remain several challenges, including cell design and electrode balancing,
+    in the application of sodium ion cells. In this article, we summarize and discuss current research
+    on materials and propose future directions for SIBs. This will provide important insights into scientific
+    and practical issues in the development of SIBs.
+
+    '
+  claims: []  # off-topic: reviews sodium-ion battery chemistry as alternative, no Li-ion cost-decline data
+- source_id: arxiv:2007.00486v2
+  title: 'Barriers to grid-connected battery systems: Evidence from the Spanish electricity market'
+  abstract: 'Electrical energy storage is considered essential for the future energy systems. Among all
+    the energy storage technologies, battery systems may provide flexibility to the power grid in a more
+    distributed and decentralized way. In countries with deregulated electricity markets, grid-connected
+    battery systems should be operated under the specific market design of the country. In this work,
+    using the Spanish electricity market as an example, the barriers to grid-connected battery systems
+    are investigated using utilization analysis. The concept of "potentially profitable utilization time"
+    is proposed and introduced to identify and evaluate future potential grid applications for battery
+    systems. The numerical and empirical analysis suggests that the high cycle cost for battery systems
+    is still the main barrier for grid-connected battery systems. In Spain, for energy arbitrage within
+    the day-ahead market, it is required that the battery wear cost decreases to 15 Euro/MWh to make the
+    potentially profitable utilization rate higher than 20%. Nevertheless, the potentially profitable
+    utilization of batteries is much higher in the applications when higher flexibility is demanded. The
+    minimum required battery wear cost corresponding to 20% potentially profitable utilization time increases
+    to 35 Euro/MWh for energy arbitrage within the day-ahead market and ancillary services, and 50 Euro/MWh
+    for upward secondary reserve. The results of this study contribute to the awareness of battery storage
+    technology and its flexibility in grid applications. The findings also have significant implications
+    for policy makers and market operators interested in promoting grid-connected battery storage under
+    a deregulated power market.
+
+    '
+  claims: []  # off-topic: Spanish electricity market barriers for grid batteries, no cost-decline trend
+- source_id: openalex:W1807119897
+  title: The potential of renewables versus natural gas with CO 2 capture and storage for power generation
+    under CO 2 constraints
+  abstract: 'The costs of intermittent renewable energy systems (IRES) and power storage technologies
+    are compared on a level playing field to those of natural gas combined cycle power plants with CO2
+    capture and storage (NGCC–CCS). To account for technological progress over time, an “experience curve”
+    approach is used to project future levelised costs of electricity (LCOE) based on technology progress
+    ratios and deployment rates in worldwide energy scenarios, together with European energy and technology
+    cost estimates. Under base case assumptions, the LCOE in 2040 for baseload NGCC–CCS plants is estimated
+    to be 71 €2012/MWh. In contrast, the LCOE for electricity generated intermittently from IRES is estimated
+    at 68, 82, and 104 €2012/MWh for concentrated solar power, offshore wind, and photovoltaic systems,
+    respectively. Considering uncertainties in costs, deployment rates and geographical conditions, LCOE
+    ranges for IRES are wider than for NGCC–CCS. We also assess energy storage technologies versus NGCC–CCS
+    as backup options for IRES. Here, for base case assumptions NGCC–CCS with an LCOE of 90 €2012/MWh
+    in 2040 is more costly than pumped hydro storage (PHS) or compressed air and energy storage (CAES)
+    with LCOEs of 57 and 88 €2012/MWh, respectively. Projected costs for battery backup are 78, 149, and
+    321 €2012/MWh for Zn–Br, ZEBRA, and Li-ion battery systems, respectively. Finally, we compare four
+    stylised low-carbon systems on a common basis (including all ancillary costs for IRES). In the 2040
+    base case, the system employing only NGCC–CCS has the lowest LCOE and lowest cost of CO2 avoided with
+    CO2 emissions of 45 kg/MWh. A zero CO2 emission system with IRES plus PHS as backup is 42% more expensive
+    in terms of LCOE, and 13% more costly than a system with IRES plus NGCC–CCS backup with emissions
+    of 23 kg CO2/MWh. Sensitivity results and study limitations are fully discussed within the paper.
+
+    '
+  claims:
+  - claim_id: bl4
+    claim_text: Using an experience-curve (learning-rate) approach, projected 2040 battery-backup LCOE
+      is estimated at 2012€78/MWh for Zn-Br, 2012€149/MWh for ZEBRA, and 2012€321/MWh for lithium-ion
+      battery systems.
+    polarity: qualifies
+  - claim_id: bl5
+    claim_text: Among the three battery chemistries modeled for 2040 backup costs, lithium-ion is projected
+      to remain the most expensive per MWh despite technology progress ratios applied in the experience
+      curve.
+    polarity: denies
+- source_id: openalex:W3012010770
+  title: 'Life Cycle Cost Assessment of Electric Vehicles: A Review and Bibliometric Analysis'
+  abstract: 'The transportation sector has been reported as a key contributor to the emissions of greenhouse
+    gases responsible for global warming. Hence, the need for the introduction of electric vehicles (EVs)
+    into the transportation sector. However, the competitiveness of the EVs with the conventional internal
+    combustion engine vehicles has been a bone of contention. Life cycle cost analysis (LCCA) is an important
+    tool that can be employed to determine the competitiveness of a product in its early stage of production.
+    This review examines different published articles on LCCA of EVs using Scopus and Web of Science databases.
+    The time trend of the published articles from 2001 to 2019 was examined. Moreover, the LCC obtained
+    from the different models of EVs were compared. There was a growing interest in research on the LCC
+    of EVs as indicated by the upward increase in the number of published articles. A variation in the
+    LCC of the different EVs studied was observed to depend on several factors. Based on the LCC, EVs
+    were found not yet competitive with conventional internal combustion engine cars due to the high cost
+    of batteries. However, advancement in technologies with incentives could bring down the cost of EV
+    batteries to make it competitive in the future.
+
+    '
+  claims: []  # off-topic: bibliometric review of EV life-cycle cost studies, no cumulative-production cost curve
+- source_id: openalex:W3152677234
+  title: Application of digital twins to the product lifecycle management of battery packs of electric
+    vehicles
+  abstract: 'Abstract Lithium‐ion batteries have become a core component of electric vehicles (EVs) because
+    of their high energy density. However, several issues in lithium‐ion batteries usage, such as safety,
+    durability, charging time, and driving range, limit the development of EVs. Meanwhile, with the emergence
+    of Industry 4.0, the digital twins technology has received widespread attention in the manufacturing
+    industry because it provides real‐time monitoring and intelligent management of the production process.
+    The authors propose a framework based on digital twins, which can be used for real‐time monitoring,
+    intelligent management, and autonomous control of battery packs. The framework covers all aspects
+    of a battery pack''s lifecycle, including design, manufacturing, operation monitoring, and second
+    use options. Such a framework can solve some critical issues inhibiting the usage of batteries. A
+    case study of the application of the proposed digital twins‐based framework to electric vehicle battery
+    systems has been conducted. The results show that deploying digital twins into the battery packs of
+    EVs will improve the safety and service life of the battery packs.
+
+    '
+  claims: []  # off-topic: digital twin framework for battery pack lifecycle management, no cost trend
+- source_id: openalex:W3159184961
+  title: 'Economic Analysis of the Investments in Battery Energy Storage Systems: Review and Current Perspectives'
+  abstract: 'Sources such as solar and wind energy are intermittent, and this is seen as a barrier to
+    their wide utilization. The increasing grid integration of intermittent renewable energy sources generation
+    significantly changes the scenario of distribution grid operations. Such operational challenges are
+    minimized by the incorporation of the energy storage system, which plays an important role in improving
+    the stability and the reliability of the grid. This study provides the review of the state-of-the-art
+    in the literature on the economic analysis of battery energy storage systems. The paper makes evident
+    the growing interest of batteries as energy storage systems to improve techno-economic viability of
+    renewable energy systems; provides a comprehensive overview of key methodological possibilities for
+    researchers interested in economic analysis of battery energy storage systems; indicates the need
+    to use adequate economic indicators for investment decisions; and identifies key research topics of
+    the analyzed literature: (i) photovoltaic systems with battery energy storage systems for residential
+    areas, (ii) comparison between energy storage technologies, (iii) power quality improvement. The last
+    key contribution is the proposed research agenda.
+
+    '
+  claims: []  # off-topic: reviews economic-analysis methods for BESS investment, no cost-decline figure
+- source_id: openalex:W3039306942
+  title: Sodium‐Ion Batteries Paving the Way for Grid Energy Storage
+  abstract: 'Abstract The recent proliferation of renewable energy generation offers mankind hope, with
+    regard to combatting global climate change. However, reaping the full benefits of these renewable
+    energy sources requires the ability to store and distribute any renewable energy generated in a cost‐effective,
+    safe, and sustainable manner. As such, sodium‐ion batteries (NIBs) have been touted as an attractive
+    storage technology due to their elemental abundance, promising electrochemical performance and environmentally
+    benign nature. Moreover, new developments in sodium battery materials have enabled the adoption of
+    high‐voltage and high‐capacity cathodes free of rare earth elements such as Li, Co, Ni, offering pathways
+    for low‐cost NIBs that match their lithium counterparts in energy density while serving the needs
+    for large‐scale grid energy storage. In this essay, a range of battery chemistries are discussed alongside
+    their respective battery properties while keeping metrics for grid storage in mind. Matters regarding
+    materials and full cell cost, supply chain and environmental sustainability are discussed, with emphasis
+    on the need to eliminate several elements (Li, Ni, Co) from NIBs. Future directions for research are
+    also discussed, along with potential strategies to overcome obstacles in battery safety and sustainable
+    recyclability.
+
+    '
+  claims: []  # off-topic: reviews sodium-ion batteries as alternative for grid storage, no Li-ion cost trend
+- source_id: arxiv:2009.09325v2
+  title: 'Planning low-carbon distributed power systems: Evaluating the role of energy storage'
+  abstract: 'This paper introduces a mathematical formulation of energy storage systems into a generation
+    capacity expansion framework to evaluate the role of energy storage in the decarbonization of distributed
+    power systems. The modeling framework accounts for dynamic charging/discharging efficiencies and maximum
+    cycling powers as well as cycle and calendar degradation of a Li-ion battery system. Results from
+    a small-scale distributed power system indicate that incorporating the dynamic efficiencies and cycling
+    powers of batteries in the generation planning problem does not significantly change the optimal generation
+    portfolio, while adding substantial computational burden. In contrast, accounting for battery degradation
+    leads to substantially different generation expansion outcomes, especially in deep decarbonization
+    scenarios with larger energy storage capacities. Under the assumptions used in this study, it is found
+    that battery energy storage is economically viable for 2020 only under strict carbon emission constraints.
+    In contrast, given the projected technology advances and corresponding cost reductions, battery energy
+    storage exhibits an attractive option to enable deep decarbonization in 2050.
+
+    '
+  claims: []  # off-topic: models storage dispatch/degradation in capacity expansion planning, no cost-decline data
+- source_id: openalex:W3045042094
+  title: A comprehensive review on inconsistency and equalization technology of lithium‐ion battery for
+    electric vehicles
+  abstract: 'The rapid growth of transportation demand has been enlarged strongly which has promoted electric
+    vehicles powered by lithium-ion batteries. However, the inconsistencies within the battery pack will
+    deteriorate over the lifecycle and affect the performance of electric vehicles. Therefore, various
+    thermal management systems and equalization systems have been applied in battery management system
+    to deal with the inconsistencies, extend battery service life, and improve safety performance. This
+    review summarizes the origination of inconsistency within lithium-ion batteries from production to
+    usage process, and then introduces the classification methods and application scenarios of the balance
+    management system in detail. Based on the circuit topology, equalization systems can be classified
+    into passive and active topologies. Active topologies are widely researched due to the advantages
+    of high equalization efficiency and high speed, and the state-of-art innovations are presented and
+    compared from the prospective of circuit, energy flow, efficiency and system complexity. In addition,
+    this review focuses on the mainstream equalization strategies based on the analysis of balancing variables
+    and control algorithms in terms of efficiency, complexity and stability, especially in the areas of
+    variables optimal selection and advanced control algorithms. It is expected that innovations such
+    as cloud control methods and hybrid balancing systems equipped with thermal management will become
+    the future direction of lithium-ion equalization technologies.
+
+    '
+  claims: []  # off-topic: reviews battery inconsistency/equalization technology, no cost trend
+- source_id: arxiv:2507.04343v1
+  title: Optimal Sizing and Control of a Grid-Connected Battery in a Stacked Revenue Model Including an
+    Energy Community
+  abstract: 'Recent years have seen rapid increases in intermittent renewable generation, requiring novel
+    battery energy storage systems (BESS) solutions. One recent trend is the emergence of large grid-connected
+    batteries, that can be controlled to provide multiple storage and flexibility services, using a stacked
+    revenue model. Another emerging development is renewable energy communities (REC), in which prosumers
+    invest in their own renewable generation capacity, but also requiring battery storage for flexibility.
+    In this paper, we study settings in which energy communities rent battery capacity from a battery
+    operator through a battery-as-a-service (BaaS) model. We present a methodology for determining the
+    sizing and pricing of battery capacity that can be rented, such that it provides economic benefits
+    to both the community and the battery operator that participates in the energy market. We examine
+    how sizes and prices vary across a number of different scenarios for different types of tariffs (flat,
+    dynamic) and competing energy market uses. Second, we conduct a systematic study of linear optimization
+    models for battery control when deployed to provide flexibility to energy communities. We show that
+    existing approaches for battery control with daily time windows have a number of important limitations
+    in practical deployments, and we propose a number of regularization functions in the optimization
+    to address them. Finally, we investigate the proposed method using real generation, demand, tariffs,
+    and battery data, based on a practical case study from a large battery operator in the Netherlands.
+    For the settings in our case study, we find that a community of 200 houses with a 330 kW wind turbine
+    can save up to 12,874 euros per year by renting just 280 kWh of battery capacity (after subtracting
+    battery rental costs), with the methodology applicable to a wide variety of settings and tariff types.
+
+    '
+  claims: []  # off-topic: grid battery revenue-stacking optimization, no cost-decline data
+- source_id: arxiv:1609.06000v1
+  title: Levelized Cost of Energy for PV and Grid Scale Energy Storage Systems
+  abstract: 'With the increasing penetration of renewable energy sources and energy storage devices in
+    the power system, it is important to evaluate the cost of the system by using Levelized Cost of Energy
+    (LCOE). In this paper a new metric, Levelized Cost of Delivery (LCOD) is proposed to calculate the
+    LCOE for the energy storage. The recent definitions in LCOE for renewable energy system has been reviewed.
+    From fundamental principles, it is demonstrated that there is a need to introduce a new method to
+    evaluate LCOE of the system as the conventional LCOE is not applicable for renewable energy storage
+    systems. Three years of solar irradiance data in Africa collected from Johannesburg and the national
+    load data from Kenya are obtained for case studies. The proposed cost calculation methods are evaluated
+    for two types of storage technologies (Vanadium Redox Battery (VRB) and Lithium-ion) with real-life
+    data. It shows that the marginal LCOE and LCOD indices can be used to assist policymakers to consider
+    the discount rate and the type of storage technology for a cost effective renewable storage energy
+    system.
+
+    '
+  claims:
+  - claim_id: bl6
+    claim_text: A proposed Levelized Cost of Delivery (LCOD) metric, evaluated on real-life solar and
+      load data for Vanadium Redox and Lithium-ion storage, argues that conventional LCOE cannot be validly
+      applied to compare energy-storage cost declines across technologies.
+    polarity: qualifies
+- source_id: openalex:W2913709558
+  title: The Potential Role of Concentrating Solar Power within the Context of DOE's 2030 Solar Cost Targets
+  abstract: 'To continue the momentum for cost reduction in solar technologies, DOE recently established
+    2030 cost targets for that would make solar one of the lowest-cost sources of new electricity in the
+    United States. The potential impacts of achieving the 2030 cost targets for solar photovoltaics (PV)
+    were recently explored in a related publication, which found significant potential for solar PV deployment
+    and generation, particularly when coupled with low-cost storage. Building on this previous report,
+    the present analysis evaluates the potential impacts of simultaneously achieving the 2030 cost targets
+    for both PV and concentrating solar power with thermal energy storage (CSP-TES) systems in the contiguous
+    United States, with a detailed evaluation of the role that CSP-TES plays in realizing those impacts.
+    The evolution of the contiguous U.S. electricity system is evaluated with NREL''s Renewable Energy
+    Deployment System (ReEDS) model, which has been specifically designed to represent the time and locational
+    value of renewable generation technologies in the U.S. power system. This analysis suggests achievement
+    of the SunShot cost targets for CSP-TES might lead to dramatic growth in CSP-TES capacity, with accelerated
+    deployment after the 2030 target is achieved. Based on our representation of the 2030 cost targets
+    in ReEDS, economically-competitive CSP-TES could primarily be deployed in a dispatch able, high-capacity
+    factor configuration, which allows it to provide valuable services to the power sector and results
+    in a generation profile for CSP-TES that is complementary to that of variable PV. Aggressive cost
+    reductions for CSP-TES could also make such a configuration economically competitive across the contiguous
+    United States, which is a a result that warrants additional analysis in terms of potential siting,
+    permitting, regulatory, and construction challenges in these new regions and markets. The modeled
+    capacity expansion of both CSP-TES and PV in our scenarios that achieve the 2030 cost targets requires
+    most growth in transmission capacity at a pace that is consistent with historical buildout rates,
+    and could result in reduced electricity prices and power system costs, water usage, and air emissions.
+    Finally, sensitivity analysis suggests that the cumulative capacity and geographic extent of CSP-TES
+    deployment in our low-cost solar scenarios is highly sensitive to the post-2030 cost reductions for
+    CSP-TES and future price of natural gas, and that significant competition exists among renewable energy
+    and energy storage technologies, assuming aggressive cost reductions for each. For example, significant
+    competition between CSP-TES and PV with battery storage indicates the similar role that these systems
+    play in capacity planning and grid operations, as well as the fact that low-cost battery storage would
+    help improve the capacity value of low-cost PV into the future.
+
+    '
+  claims: []  # off-topic: CSP/PV DOE 2030 cost targets; mentions 'low-cost storage' only in passing, no battery-specific cost trend
+- source_id: openalex:W2114016982
+  title: Life-cycle implications and supply chain logistics of electric vehicle battery recycling in California
+  abstract: 'Plug-in electric vehicle (PEV) use in the United States (US) has doubled in recent years
+    and is projected to continue increasing rapidly. This is especially true in California, which makes
+    up nearly one-third of the current US PEV market. Planning and constructing the necessary infrastructure
+    to support this projected increase requires insight into the optimal strategies for PEV battery recycling.
+    Utilizing life-cycle perspectives in evaluating these supply chain networks is essential in fully
+    understanding the environmental consequences of this infrastructure expansion. This study combined
+    life-cycle assessment and geographic information systems (GIS) to analyze the energy, greenhouse gas
+    (GHG), water use, and criteria air pollutant implications of end-of-life infrastructure networks for
+    lithium-ion batteries (LIBs) in California. Multiple end-of-life scenarios were assessed, including
+    hydrometallurgical and pyrometallurgical recycling processes. Using economic and environmental criteria,
+    GIS modeling revealed optimal locations for battery dismantling and recycling facilities for in-state
+    and out-of-state recycling scenarios. Results show that economic return on investment is likely to
+    diminish if more than two in-state dismantling facilities are constructed. Using rail as well as truck
+    transportation can substantially reduce transportation-related GHG emissions (23–45%) for both in-state
+    and out-of-state recycling scenarios. The results revealed that material recovery from pyrometallurgy
+    can offset environmental burdens associated with LIB production, namely a 6–56% reduction in primary
+    energy demand and 23% reduction in GHG emissions, when compared to virgin production. Incorporating
+    human health damages from air emissions into the model indicated that Los Angeles and Kern Counties
+    are most at risk in the infrastructure scale-up for in-state recycling due to their population density
+    and proximity to the optimal location.
+
+    '
+  claims: []  # off-topic: EV battery recycling supply-chain logistics in California, no cost trend
+- source_id: arxiv:2404.17474v1
+  title: Establishing best practices for modeling long duration energy storage in deeply decarbonized
+    energy systems
+  abstract: 'Long duration energy storage (LDES) may become a critical technology for the decarbonization
+    of the power sector, as current commercially available Li-ion battery storage technologies cannot
+    cost-effectively shift energy to address multi-day or seasonal variability in demand and renewable
+    energy availability. LDES is difficult to model in existing energy system planning models (such as
+    electricity system capacity expansion models), as it is much more dependent on an accurate representation
+    of chronology than other resources. Techniques exist for modeling LDES in these planning models; however,
+    it is not known how spatial and temporal resolution affect the performance of these techniques, creating
+    a research gap. In this study we examine what spatial and temporal resolution is necessarily to accurately
+    capture the full value of LDES, in the context of a continent-scale capacity expansion model. We use
+    the results to draw conclusions and present best practices for modelers seeking to accurately model
+    LDES in a macro-energy systems planning context. Our key findings are: 1) modeling LDES with linked
+    representative periods is crucial to capturing its full value, 2) LDES value is highly sensitive to
+    the cost and availability of other resources, and 3) temporal resolution is more important than spatial
+    resolution for capturing the full value of LDES, although how much temporal resolution is needed will
+    depend on the specific model context.
+
+    '
+  claims: []  # off-topic: modeling practices for long-duration storage; notes Li-ion is not cost-effective for multi-day shifting but gives no cost-decline curve
+- source_id: arxiv:2107.13380v2
+  title: 'Renewable Energy Targets and Unintended Storage Cycling: Implications for Energy Modeling'
+  abstract: 'To decarbonize the economy, many governments have set targets for the use of renewable energy
+    sources. These are often formulated as relative shares of electricity demand or supply. Implementing
+    respective constraints in energy models is a surprisingly delicate issue. They may cause a modeling
+    artifact of excessive electricity storage use. We introduce this phenomenon as ''unintended storage
+    cycling'', which can be detected in case of simultaneous storage charging and discharging. In this
+    paper, we provide an analytical representation of different approaches for implementing minimum renewable
+    share constraints in models, and show how these may lead to unintended storage cycling. Using a parsimonious
+    optimization model, we quantify related distortions of optimal dispatch and investment decisions as
+    well as market prices, and identify important drivers of the phenomenon. Finally, we provide recommendations
+    on how to avoid the distorting effects of unintended storage cycling in energy modeling.
+
+    '
+  claims: []  # off-topic: energy-model artifact of unintended storage cycling, no cost data
+- source_id: openalex:W3096835397
+  title: Natural resource use of gasoline, hybrid, electric and fuel cell vehicles considering land disturbances
+  abstract: 'Automobile companies have attempted to achieve a transition of vehicle types from internal
+    combustion engine vehicles (ICEVs) to new-generation vehicles (NGVs). Many studies have addressed
+    the resource-related issues of vehicles. Despite the significant attention to the potential impacts
+    of resource use in the LCIA narrative, the volume of natural resource exploitation has yet to be fully
+    investigated. In this study, the concept of total material requirement (TMR), which is an indicator
+    for assessing the scale of land disturbance caused by mining activities, was employed to evaluate
+    the natural resource use for gasoline vehicles (GVs), electric vehicles (EVs), hybrid electric vehicles
+    (HEVs), and fuel cell vehicles (FCVs). Using this approach, the lifecycle TMR of automobiles at the
+    production, operation and maintenance stages was assessed. It was found that NGV production uses more
+    than twice the resources required for GV production. In particular, the production of the traction
+    Li-ion battery accounts for approximately half of the total resource exploitation in the case of EV
+    production due to the use of Cu, and nearly 40% of resource exploitation in the case of FCV production
+    is attributed to the production of fuel cells due to the use of Pt. The inverse trend between lifecycle
+    TMR and CO2, which was observed for each type of vehicle, implies that recent transportation policies,
+    with their focus on environmental implications of emissions, have overlooked the hidden factors associated
+    with resource exploitation.
+
+    '
+  claims: []  # off-topic: natural resource/land-use comparison of vehicle types, no battery cost trend
+- source_id: arxiv:2401.10194v1
+  title: Impact of Flexible and Bidirectional Charging in Medium- and Heavy-Duty Trucks on California's
+    Decarbonization Pathway
+  abstract: 'California has committed to ambitious decarbonization targets across multiple sectors, including
+    decarbonizing the electrical grid by 2045. In addition, the medium- and heavy-duty truck fleets are
+    expected to see rapid electrification over the next two decades. Considering these two pathways in
+    tandem is critical for ensuring cost optimality and reliable power system operation. In particular,
+    we examine the potential cost savings of electrical generation infrastructure by enabling flexible
+    charging and bidirectional charging for these trucks. We also examine costs adjacent to enabling these
+    services, such as charger upgrades and battery degradation. We deploy a large mixed-integer decarbonization
+    planning model to quantify the costs associated with the electric generation decarbonization pathway.
+    Example scenarios governing truck driving and charging behaviors are implemented to reveal the sensitivity
+    of temporal driving patterns. Our experiments show that cost savings on the order of multiple billions
+    of dollars are possible by enabling flexible and bidirectional charging in medium- and heavy-duty
+    trucks in California.
+
+    '
+  claims: []  # off-topic: flexible truck charging impact on California grid, no battery cost trend
+- source_id: openalex:W3128808352
+  title: 'Private versus Shared, Automated Electric Vehicles for U.S. Personal Mobility: Energy Use, Greenhouse
+    Gas Emissions, Grid Integration, and Cost Impacts'
+  abstract: 'Transportation is the fastest-growing source of greenhouse gas (GHG) emissions and energy
+    consumption globally. While the convergence of shared mobility, vehicle automation, and electrification
+    has the potential to drastically reduce transportation impacts, it requires careful integration with
+    rapidly evolving electricity systems. Here, we examine these interactions using a U.S.-wide simulation
+    framework encompassing private electric vehicles (EVs), shared automated EVs (SAEVs), charging infrastructure,
+    controlled EV charging, and a grid economic dispatch model to simulate personal mobility exclusively
+    using EVs. We find that private EVs with uncontrolled charging would reduce GHG emissions by 46% compared
+    to gasoline vehicles. Private EVs with fleetwide controlled charging would achieve a 49% reduction
+    in emissions from baseline and reduce peak charging demand by 53% from the uncontrolled scenario.
+    We also find that an SAEV fleet 9% the size of today''s active vehicle fleet can satisfy trip demand
+    with only 2.6 million chargers (0.2 per EV). Such an SAEV fleet would achieve a 70% reduction in GHG
+    emissions at 41% of the lifecycle cost as a private EV fleet with controlled charging. The emissions
+    and cost advantage of SAEVs is primarily due to reduced vehicle manufacturing compared with private
+    EVs.
+
+    '
+  claims: []  # off-topic: private vs shared EV mobility energy/GHG/cost impacts, no cumulative-production cost curve
+- source_id: arxiv:2203.11263v1
+  title: 'Assessing trade-offs among electrification and grid decarbonization in a clean energy transition:
+    Application to New York State'
+  abstract: 'A modeling framework is presented to investigate trade-offs among decarbonization from increased
+    low-carbon electricity generation and electrification of heating and vehicles. The model is broadly
+    applicable but relies on high-fidelity parameterization of existing infrastructure and anticipated
+    electrified loads; this study applies it to New York State where detailed data is available. Trade-offs
+    are investigated between end use electrification and renewable energy deployment in terms of supply
+    costs, generation and storage capacities, renewable resource mix, and system operation. Results indicate
+    that equivalent emissions reductions can be achieved at lower costs to the grid by prioritizing electrification
+    with 40-70% low-carbon electricity supply instead of aiming for complete grid decarbonization. With
+    60% electrification and 50% low-carbon electricity, approximately 1/3 emissions reductions can be
+    achieved at current supply costs; with only 20% electrification, 90% low-carbon electricity is required
+    to achieve the same emissions reductions, resulting in 43% higher grid costs. In addition, three primary
+    cost drivers are identified for a system undergoing decarbonization: (1) decreasing per-unit costs
+    of existing infrastructure with increasing electrified demand, (2) higher in-state generation costs
+    from low-carbon sources relative to gas-based and hydropower generation, and (3) increasing integration
+    costs at high percentages of low-carbon electricity.
+
+    '
+  claims: []  # off-topic: electrification/grid decarbonization trade-offs in New York, no battery cost trend
+- source_id: openalex:W320003081
+  title: Renewables, nuclear, or fossil fuels? Scenarios for Great Britain’s power system considering
+    costs, emissions and energy security
+  abstract: 'Mitigating climate change is driving the need to decarbonize the electricity sector, for
+    which various possible technological options exist, alongside uncertainty over which options are preferable
+    in terms of cost, emissions reductions, and energy security. To reduce this uncertainty, we here quantify
+    two questions for the power system of Great Britain (England, Wales and Scotland): First, when compared
+    within the same high-resolution modeling framework, how much do different combinations of technologies
+    differ in these three respects? Second, how strongly does the cost and availability of grid-scale
+    storage affect overall system cost, and would it favor some technology combinations above others?
+    We compare three main possible generation technologies: (1) renewables, (2) nuclear, and (3) fossil
+    fuels (with/without carbon capture and storage). Our results show that across a wide range of these
+    combinations, the overall costs remain similar, implying that different configurations are equally
+    feasible both technically and economically. However, the most economically favorable scenarios are
+    not necessarily favorable in terms of emissions or energy security. The availability of grid-scale
+    storage in scenarios with little dispatchable generation can reduce overall levelized electricity
+    cost by up to 50%, depending on storage capacity costs. The UK can rely on its domestic wind and solar
+    PV generation at lower renewable shares, with levelized costs only rising more than 10% above the
+    mean of 0.084 GBP/kWh for shares of 50% and below at a 70% share, which is 35% higher. However, for
+    more than an 80% renewable generation share to be economically feasible, large-scale storage, significantly
+    more power imports, or domestic dispatchable renewables like tidal range must be available.
+
+    '
+  claims: []  # off-topic: GB power system scenarios comparing renewables/nuclear/fossil, no battery cost-learning data
+- source_id: arxiv:2207.02151v1
+  title: 'Balancing India''s 2030 Electricity Grid Needs Management of Time Granularity and Uncertainty:
+    Insights from a Parametric Model'
+  abstract: 'With some of the world''s most ambitious renewable energy (RE) growth targets, especially
+    when normalized for scale, India aims more than quadrupling wind and solar by 2030. Simultaneously,
+    coal dominates the electricity grid, providing roughly three-quarters of electricity today. We present
+    results from the first of a kind model to handle high uncertainty, which uses parametric analysis
+    instead of stochastic analysis for grid balancing based on economic despatch through 2030, covering
+    30-minute resolution granularity at a national level. The model assumes a range of growing demand,
+    supply options, prices, and other uncertain inputs. It calculates the lowest cost portfolio across
+    a spectrum of parametric uncertainty. We apply simplifications to handle the intersection of capacity
+    planning with optimized despatch. Our results indicate that very high RE scenarios are cost-effective,
+    even if a measurable fraction would be surplus and thus discarded ("curtailed"). We find that high
+    RE without storage as well as existing slack in coal- and gas-powered capacity are insufficient to
+    meet rising demand on a real-time basis, especially adding time-of-day balancing. Storage technologies
+    prove valuable but remain expensive compared to the 2019 portfolio mix, due to issues of duty cycling
+    like seasonal variability, not merely inherent high capital costs. However, examining alternatives
+    to batteries for future growth finds all solutions for peaking power are even more expensive. For
+    balancing at peak times, a smarter grid that applies demand response may be cost-effective. We also
+    find the need for more sophisticated modelling with higher stochasticity across annual timeframes
+    (especially year on year changes in wind output, rainfall, and demand) along with uncertainty on supply
+    and load profiles (shapes).
+
+    '
+  claims: []  # off-topic: India grid balancing model through 2030, no battery cost trend
+- source_id: openalex:W2995273538
+  title: 'Direct Air Carbon Capture and Sequestration: How It Works and How It Could Contribute to Climate-Change
+    Mitigation'
+  abstract: 'Owing to the small quantity of carbon dioxide (CO2) that can be emitted before we exceed
+    the 1.5°C–2°C target of the Paris Agreement on climate change, we are increasingly likely to require
+    ways of removing significant CO2 from the atmosphere. In addition to the biological options considered
+    to date such as afforestation and bioenergy with CO2 capture, direct air carbon capture and sequestration
+    (DACCS) is emerging as a potentially important synthetic CO2 removal technology. Here, we explain
+    how DACCS works, focusing on two major processes that have been developed into large-scale pilot plants.
+    We discuss cost estimates and operational energy requirements, as well as ecological and ethical considerations.
+    We highlight the role of DACCS in the low-carbon transition by discussing its benefits, while also
+    noting potential trade-offs and uncertainties that deserve further investigation. Owing to the small
+    quantity of carbon dioxide (CO2) that can be emitted before we exceed the 1.5°C–2°C target of the
+    Paris Agreement on climate change, we are increasingly likely to require ways of removing significant
+    CO2 from the atmosphere. In addition to the biological options considered to date such as afforestation
+    and bioenergy with CO2 capture, direct air carbon capture and sequestration (DACCS) is emerging as
+    a potentially important synthetic CO2 removal technology. Here, we explain how DACCS works, focusing
+    on two major processes that have been developed into large-scale pilot plants. We discuss cost estimates
+    and operational energy requirements, as well as ecological and ethical considerations. We highlight
+    the role of DACCS in the low-carbon transition by discussing its benefits, while also noting potential
+    trade-offs and uncertainties that deserve further investigation. The United Nations Framework Convention
+    on Climate Change Paris Agreement of December 2015 states that the world should seek to limit global
+    warming to “well below 2°C,” and pursue efforts toward a 1.5°C limit, compared with preindustrial
+    temperatures, in order to avoid dangerous levels of climate change. To achieve this target, it is
+    estimated that cumulative CO2 emissions (as of January 1, 2018 onward) must not exceed 320 GtCO2 (66%
+    chance of success) or 740 GtCO2 (33% chance of success). This 1.5°C “carbon budget” has a number of
+    associated uncertainties, including those related to historical emissions, the sensitivity of global
+    warming to CO2 emissions, and the level of emissions and emissions reduction potential of non-CO2
+    greenhouse gases. Nevertheless, given that anthropogenic CO2 emissions are currently exceeding 40
+    GtCO2 per year, and have increased by ∼1% per year this decade, it would seem that without measures
+    to drastically and rapidly reduce emissions, we may breach the 1.5°C carbon budget in just a few years''
+    time. Should this budget be exceeded, the only way to return to the recommended levels is to remove
+    CO2 from the atmosphere, using what are generally referred to as negative emissions technologies (NETs).
+    The occurrence of NETs in mitigation pathways is not new. Indeed, the majority of 1.5°C emissions
+    pathways that featured in the IPCC (2018) report require the implementation of NETs to some extent,
+    particularly in the second half of the century (Figure 1). Of the negative emission strategies considered
+    in the IPCC''s reported CO2 emissions reduction pathways, biological options, such as large-scale
+    afforestation (essentially, tree planting) and a technology called bioenergy with carbon capture and
+    storage (BECCS) feature most heavily. Afforestation removes atmospheric CO2 through tree growth, as
+    part of the photosynthesis process. In the case of BECCS, atmospheric CO2 is also removed by purpose-grown
+    plants and trees, which are then harvested as biomass. The biomass can be burned to generate heat
+    and electricity, with the majority of CO2 released during combustion being captured, liquefied, and
+    sequestered in underground storage sites. Alternatively, the biomass can be converted into liquid
+    fuels (known as biofuels) in chemical processes that release CO2, which is once again captured. So
+    long as the captured CO2 exceeds that emitted by the biofuels when they are combusted, this process
+    can also achieve net removal of atmospheric CO2. For both BECCS and afforestation, there have been
+    increasing concerns regarding the viability of achieving net removals of CO2 from the atmosphere at
+    the scales necessary to match those illustrated in many mitigation pathways. Such concerns have arisen
+    principally because of land availability for afforestation, as well as the water and fertilizer requirements
+    involved in the growth of biomass, with potentially adverse consequences for grand challenges such
+    as food security and biodiversity. Alternative mitigation pathways have been explored, including those
+    that depend less on NETs and those that encourage and foster faster social and technological progress
+    in other sectors. However, afforestation and BECCS are not the only forms of NET, and recent assessments
+    consider alternative approaches, potentially with less adverse consequences. One such approach is
+    direct air carbon capture and sequestration (DACCS). The basic concept of DACCS is that, even though
+    CO2 is not highly concentrated in the atmosphere, occurring at just over 400 parts per million by
+    volume (ppmv), it is nevertheless possible to remove significant quantities every year by placing
+    large volumes of air in contact with chemicals known as sorbents. There are essentially two processes
+    by which the sorbents work. The first is known as absorption, whereby the CO2 dissolves into the sorbent
+    material. The second process is adsorption, whereby CO2 molecules adhere to the surface of the sorbent
+    material. In both cases, the sorbents are treated so that the CO2 is released from them, for sequestration
+    in geological storage sites or for utilization in the production of carbon-based fuels and other chemicals.
+    Within this broad conception of DACCS technologies there are many different basic designs. One design
+    type, being developed by major DACCS companies including Canada-based Carbon Engineering, Swiss firm
+    ClimeWorks, and US-based Global Thermostat, involves banks of fans that can circulate large volumes
+    of air among sorbents in a given time period. Alternative designs include artificial trees, as have
+    been developed at Arizona State University, which place large surface areas of sorbents in contact
+    with the atmosphere, mimicking how leaves on natural trees absorb CO2 for photosynthesis. In both
+    of these designs, after the CO2 is removed from the sorbents, they can be reused. ClimeWorks'', Carbon
+    Engineering''s, and Global Thermostat''s latest plant designs (as of October 2019) are capable of
+    capturing CO2 on the order of 1 MtCO2/year or more. Each of these plants could be replicated in many
+    locations, but there would need to be about 40,000 1-MtCO2/year plants in operation to capture all
+    current global CO2 emissions. A full life-cycle analysis of the material, energy, and other implications
+    of constructing and maintaining anything like this vast quantity of plants remains a major analytical
+    gap. The specifics of the different DACCS processes are worth elaborating, since they involve different
+    chemical sorbents with different sorbent regeneration processes, resulting in different energy requirements
+    and by-products from the sorbent manufacture. The most technically mature method for capturing atmospheric
+    CO2 is to place ambient air into contact with a strong liquid base, such as potassium hydroxide or
+    sodium hydroxide (NaOH), which dissolves the CO2. This also leads to a chemical reaction between the
+    CO2 and base, forming a carbonate solution, from which the CO2 can then be removed in a separate process
+    that involves combining the carbonate solution with a calcium hydroxide (Ca(OH)2) solution in a precipitator.
+    This regenerates the base and forms solid calcium carbonate (CaCO3), which is precipitated out of
+    the base solution. The precipitate is then sent to a calciner, where it is reacted at very high temperatures
+    (about 800°C) with oxygen (O2) from an air-separation unit, forming pure CO2 and calcium oxide (CaO).
+    The CaO is combined with water in a slaker and forms Ca(OH)2 for reuse (Figure 2). The most common
+    alternative design to the strong base variety of DACCS is to use solids (made of chemical compounds
+    called amines) that adsorb (rather than absorb) atmospheric CO2 in a two-step process: step 1 consists
+    of the adsorption of ambient CO2, while step 2 consists of the separation of the CO2 using relatively
+    low-temperature heat (around 100°C or less), pressure or humidity changes, or some combination of
+    these, to regenerate the sorbent (Figure 3). Less energy is required to separate the CO2 from the
+    amine sorbent because adsorption results in a weaker bond between the CO2 and sorbent when compared
+    with absorption into a strong base. In all cases, to ensure that these technologies provide significant
+    CO2 removal, all electricity and heat input to operate DACCS will have to come from low-carbon sources
+    (such as renewable electricity and/or natural gas combined with capture of the CO2 released by the
+    gas''s combustion). One analysis, for example, estimates that if a DACCS plant is operated with electricity
+    generated by a gas power plant (without carbon capture and storage [CCS]), the gas combustion would
+    return CO2 equal to 70%–90% of that captured by the DACCS plant to the atmosphere. Compared with conventional
+    CCS processes, DACCS is more energy and material intensive because of the greater difficulty in capturing
+    the CO2 from ambient air, where it is between 100 and 300 times as diffuse as when concentrated in
+    the flue gases of power stations burning coal and gas. This means that DACCS plants need to have a
+    much greater surface area of CO2-absorbing chemicals in contact with ambient air compared with the
+    areas or volumes of sorbents in contact with flue gases. This results in DACCS being on the order
+    of three times as energy intensive as CCS per ton of ambient CO2 removed. DACCS does, however, have
+    some distinct advantages compared with conventional CCS, which could prove beneficial to deploying
+    the technology at significant scales. For example, DACCS plants may be placed anywhere, provided low-carbon
+    energy inputs and appropriate CO2 storage and/or transport facilities to appropriate storage sites
+    are available. They do not have to be colocated with fossil fuel power generation plants or industrial
+    manufacturing plants, as with conventional CCS, and could even be based offshore. This means DACCS
+    can in principle capture the CO2 emissions from highly distributed sources such as transport, buildings,
+    and land use for forestry and agriculture, which together make up about 35% of global man-made CO2
+    emissions and which cannot be captured by conventional CCS. However, if the deployment of DACCS plants
+    is limited to those designed to utilize waste heat from sources such as industrial manufacturing and
+    thermal power plants, then (even though this would avoid the use of CO2-intensive natural gas for
+    heat) the geographical flexibility of DACCS as a NET will be suppressed. There have been several estimates
+    of DACCS costs over the past 15 years. The earliest placed CO2 capture costs in the range US$140–200/tCO2.
+    A detailed assessment from the American Physical Society (APS) (2011) report “Direct Air Capture of
+    CO2 with Chemicals” estimated a cost of US$610–780/tCO2 using the sodium hydroxide (strong base) method,
+    about eight to ten times more expensive than the US$80/tCO2 for CCS from a coal power station. No
+    explicit reason is provided for the discrepancy between this and the earlier, lower estimates, although
+    the APS report became a benchmark for several years given the relatively conservative assumptions
+    made. More recent detailed estimates based on Carbon Engineering''s sodium hydroxide-based operating
+    plant place costs within the range US$94–232/tCO2. Long-term sustainable capture costs of DACCS remain
+    uncertain because the technology has yet to be commercialized, and cost reductions through learning-by-doing
+    and scale-up have yet to take effect (this is also the case with other NETs such as BECCS). At this
+    stage, DACCS cost estimates are higher than many other emissions reduction strategies such as renewable
+    energy, energy efficiency, and fossil fuel CCS, although the modular nature of DACCS technology, as
+    well as its relative immaturity, suggests there is considerable scope for innovation and cost reduction.
+    The total cost of DACCS will also depend on where it is deployed. One analysis of the deployment of
+    large-scale DACCS in the Maghreb region of North Africa, for example, indicates that excellent solar
+    resources and rapidly reducing solar photovoltaic and battery costs could contribute to a reduction
+    in DACCS CO2 removal costs of around US$50/tCO2 by 2050, even with what are deemed to be relatively
+    conservative cost-reduction assumptions for the DACCS plants themselves. The overall land use, water
+    removal, and ecosystem health impacts of DACCS plants are small compared with other technologies that
+    remove CO2 from the atmosphere, but uncertainty remains. One set of estimates suggests that DACCS
+    has a land intensity (measured in hectares per ton of CO2 removed per year) of less than one-thousandth
+    that of BECCS (although this would increase if also accounting for the land area of dedicated solar
+    photovoltaic plants to provide the DACCS plants'' energy inputs). Some DACCS plants designs involve
+    no water removal in their operations, although water removals during the manufacture of sorbents may
+    be significant. There are also potentially adverse consequences if the chemicals used for sorbent
+    manufacture, and the disposal of sorbents at the end of their useful lives, are not handled in an
+    environmentally responsible manner. In particular, the sodium hydroxide used in some DACCS plants
+    is highly corrosive, and the chlorine gas by-product that results from its production from brine is
+    highly poisonous. The mass deployment of DACCS, as with other NETs, raises a fundamental intergenerational
+    equity issue. If used as a way of delaying near-term emissions reductions until the future, it places
+    a higher burden on future generations. Although a future global society may be collectively more affluent
+    than today''s generations thanks to economic and social progress, it will bear most of the impacts
+    and costs of climate change. The more we value the future, the faster we should reduce emissions in
+    the near term and thus need less or even zero negative-emissions technology, including DACCS. For
+    example, a reduction in the “discount rate” (a measure of how much we value the future), from market
+    based (5%) to social value (2%) would halve the demand for NETs over the course of the 21st century.
+    Similarly, emissions reduction pathways that aim to minimize or forbid the overshoot of the 1.5°C
+    carbon budget and temperature limit would also reduce the value of NETs. Finally, policies to remunerate
+    DACCS and other NETs could require public subsidies, which in the long term might be financially and
+    socially challenging, raising questions about who will own this technology. DACCS could play a significant
+    role in achieving stringent climate-change targets when it is made available as a technology option
+    at the scale required. According to a recent study comparing results across two global energy models
+    (TIAM, a technology-rich model representing the global energy system; and WITCH, a model with less
+    technological granularity but with an integrated macroeconomic representation), reaching the Paris
+    climate targets with DACCS would allow a less drastic decarbonization in the near term, with required
+    emissions reductions falling from 75% to less than 50% over the period 2020–2030. This study also
+    showed that DACCS could significantly reduce policy costs and associated carbon taxes needed to deliver
+    emissions reductions. The study highlighted that DACCS is the most significant CO2 removal option
+    when included in mitigation scenarios, compared with the other NET options (i.e., BECCS and afforestation).
+    Inclusion of DACCS reduces the need for BECCS by 20%–40% compared with scenarios when DACCS is not
+    included (Figure 4), but DACCS may require significant energy inputs: by 2100 it could require about
+    300 EJ/year in the scenario limiting temperature rise to 1.5°C–2°C. The critical factor governing
+    the role of DACCS in the TIAM and WITCH energy model simulations (more so than sensitivities around
+    DACCS cost or energy input requirements) is the rate at which DACCS capacity is allowed to scale up.
+    Although capacity expansion rates in the most ambitious mitigation scenarios are massive (at almost
+    20% per year over the period 2030–2050, equivalent to deploying about 1,500 1-MtCO2 plants each year),
+    these are not outside the ranges of other technological revolutions, such as solar photovoltaics,
+    wind turbines, and jet engines. However, the study found that if we undertake a mitigation strategy
+    on the assumption that DACCS can be scaled up in this way, but ultimately, we find it is not viable
+    at scale (for example because of technical, regulatory, economic, or other limitations), we might
+    overshoot our global temperature goal by up to 0.8°C. This suggests that DACCS, as well as other NETs,
+    should not be used as an excuse to postpone early emission reductions, particularly by delaying fossil
+    fuel phase-out, which would also affect society in other negative ways such as through persistent
+    air pollution. A number of pilot DACCS plants are currently being tested, such as the Carbon Engineering,
+    Global Thermostat, and ClimeWorks plants already described, as well as designs from several other
+    organizations. If innovation and testing continue at the current pace, we could realistically expect
+    to see several large-scale DACCS plants deployed within the next decade. However, to realize the ambitious
+    20% annual capacity growth considered in some mitigation scenarios there will need to be strong policies
+    and financial investment that further encourage research and development, deployment, operation and
+    maintenance, and supporting skills and infrastructures. Regardless of DACCS investment, deployment
+    of this NET must be accompanied by a rapid decarbonization of the energy system: if the two processes
+    are not coordinated, the rationale for DACCS disappears. However, before DACCS can be deployed at
+    scale, greater efforts must be made to understand its broader implications. This will require an interdisciplinary
+    approach, focusing on a number of key aspects in particular. First, a comprehensive life-cycle analysis
+    including material flow and environmental footprint analysis is required, taking into account the
+    possible geographical deployment patterns of DACCS. Second, analysis of the impact of DACCS on biogeochemical
+    systems is critical, including consideration of the effect that induced atmospheric CO2 removal would
+    have on marine and terrestrial ecosystems. For example, the pace and quantity of CO2 absorption from
+    the atmosphere is known to interact with the oceans, leading to some degree of CO2 re-emissions (“outgassing”)
+    from the oceans, which could reduce the effectiveness of large-scale NETs. Much less is known about
+    the impact of CO2 removal on land. Third, the ethical implications of deploying large-scale CO2 removal
+    technologies must be further discussed among all affected stakeholders in order that DACCS (and NETs
+    more generally) is used in a responsible way that respects intergenerational equity and reduces moral
+    hazard. the role of DACCS in mitigation pathways by integrated assessment models should be using the
+    latest DACCS estimates as as well as using a range of have so used assumptions about policy for example
+    in which carbon or other mitigation policies are to given temperature More policy should be including
+    accounting for policy and challenges to DACCS, as well its technological progress in to other low-carbon
+    In DACCS should be more from a number of together with other mitigation including not only technologies
+    such as CCS and but also mitigation options such as and social so would to understand the role of
+    this potentially critical technology in the of the Paris Agreement and sustainable
+
+    '
+  claims: []  # off-topic: explains direct air capture technology, unrelated to battery costs
+- source_id: arxiv:2202.02711v1
+  title: Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution
+    Networks
+  abstract: 'Deep energy decarbonization cannot be achieved without high penetration of renewables. At
+    higher renewable energy penetrations, the variability and intermittent nature of solar photovoltaic
+    (PV) electricity can cause ramping issues with existing fossil fuel generation, requiring longer term
+    energy storage to increase the reliability of grid operation. A proton exchange membrane electrolyzer
+    can produce H2and serves as a utility controllable load. The produced H2 can then be stored and converted
+    back into electricity, or mixed with natural gas, or used as transportation fuel, or chemical feedstock.
+    This paper considers the perspective of the distribution system operator that operates the distributed
+    energy resources on a standard IEEE 33-node distribution network considering the technical and physical
+    constraints with the goal of minimizing total investment and operation cost. Different case studies,
+    at very high PV penetrations are considered to show the challenges and path to net-zero emission energy
+    production using H2 energy. Sensitivity of utility PV costs and electrolyzer capital costs on producing
+    H2 at $1/kg are presented showing that the distribution network could produce 100% renewable electricity
+    and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030
+    with accelerated cost declines.
+
+    '
+  claims: []  # off-topic: hydrogen/electrolyzer cost-decline scenario ($1/kg by 2030-2050), not battery cost trend
+- source_id: arxiv:2305.09795v2
+  title: The Value of Competing Energy Storage in Decarbonized Power Systems
+  abstract: 'As the world seeks to transition to a sustainable energy future, energy storage technologies
+    are increasingly recognized as critical enablers. However, the macro-energy system assessment of energy
+    storage has often focused on isolated storage technologies and neglected competition between them,
+    thus leaving out which energy storage to prioritise. The article applies a systematic deployment analysis
+    method that enables system-value evaluation in perfect competitive markets and demonstrates its application
+    to 20 different energy storage technologies across 40 distinct scenarios for a representative future
+    power system in Africa. Here, each storage solution is explored alone and in competition with others,
+    examining specific total system costs, deployment configuration, and cost synergies between the storage
+    technologies. The results demonstrate the significant benefits of optimizing energy storage with competition
+    compared to without (+10% cost savings), and highlight the relevance of several energy storage technologies
+    in different scenarios. This work provides insights into the role of energy storage in decarbonizing
+    power systems and informs future research and policy decisions. There is no one-size-fits-all energy
+    storage, but rather an ideal combination of multiple energy storage options designed and operated
+    in symbiosis.
+
+    '
+  claims: []  # off-topic: system-value competition among storage technologies, no cost-decline curve
+- source_id: arxiv:2503.15416v4
+  title: The value of hedging against energy storage uncertainties when designing energy parks
+  abstract: 'Energy storage is needed to match renewable generation to industrial loads in energy parks.
+    However, the future performance of bulk storage technologies is currently highly uncertain. Due to
+    the urgency of decarbonization targets, energy park projects must be designed and begun now. But,
+    as uncertainty in storage performance reduces, a different technology than identified during initial
+    design may turn out cheaper. Enabling flexibility so that design adaptations can be made as better
+    information becomes available would lower the cost of decarbonizing industry. But having this flexibility
+    is itself costly. This raises the question, "Is it worth it?" This study quantifies the benefit of
+    retaining flexibility to adapt energy park designs and optionality over storage technology choice
+    as uncertainty reduces, to determine whether it is economically worthwhile. It applies the Value of
+    Information analysis framework to the sizing of wind, solar, and storage in an illustrative energy
+    park model based on a real-world proposal near Rotterdam, considering uncertainty in storage efficiency,
+    lifetime, and capital cost. Updating asset sizings after storage uncertainty reduced is found to reduce
+    total costs by 18% on average. Having the option to switch storage technology choice as well reduces
+    costs by a further 13%, which is substantially greater than the cost of providing storage optionality.
+    Using two storage technologies in the energy park reduces costs by 14%, and in this case storage optionality
+    is not worthwhile. These results are robust to the level of uncertainty reduction in storage performance,
+    and the risk aversion of the system designer.
+
+    '
+  claims: []  # off-topic: hedging storage-performance uncertainty in energy park design, no cost-decline data
+- source_id: arxiv:2507.06736v1
+  title: Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic
+    optimization
+  abstract: 'In the context of growing concerns about power disruptions, grid reliability and the need
+    for decarbonization, this study evaluates a broad range of clean backup power systems (BPSs) to replace
+    traditional emergency diesel generators. A scenario-based stochastic optimization framework using
+    actual load profiles and outage probabilities is proposed to assess the most promising options from
+    a pool of 27 technologies. This framework allows a comparison of cost-effectiveness and environmental
+    impact of individual technologies and hybrid BPSs across various scenarios. The results highlight
+    the trade-off between total annual system cost and emissions. Significant emission reductions can
+    be achieved at moderate cost increases but deep decarbonization levels incur higher costs. Primary
+    and secondary batteries are included in optimal clean fuel-based systems across all decarbonization
+    levels, combining cost-effective power delivery and long-term storage benefits. The findings highlight
+    the often-overlooked importance of fuel replacement on both emissions and costs. Among the assessed
+    technologies, ammonia generators and hydrogen fuel cells combined with secondary iron-air batteries
+    emerge as cost-effective solutions for achieving decarbonization goals. To ensure a broad range of
+    applicability, the study outlines the impact of emergency fuel purchases, varying demand patterns
+    and demand response options on the optimal BPS. The research findings are valuable for optimizing
+    the design of clean BPSs to economically meet the needs of many facility types and decarbonization
+    targets.
+
+    '
+  claims: []  # off-topic: techno-economic comparison of decarbonized backup power systems, no battery learning-rate data
+- source_id: arxiv:2302.14515v3
+  title: Flexible nuclear power and fluctuating renewables? -- A techno-economic analysis for decarbonized
+    energy systems
+  abstract: 'Many governments are considering constructing new nuclear power plants to support the decarbonization
+    of the energy system. On the one hand, dispatchable nuclear plants can complement fluctuating generation
+    from wind and PV. On the other hand, escalating construction costs and times raise economic concerns.
+    In this paper, we extensively review construction costs and times. On this basis, we apply a detailed
+    multi-vector energy model to analyze the cost-efficient share of nuclear power in fully decarbonized
+    energy systems, i.e., energy systems that do not utilize any fossil fuels. Our analysis finds that
+    even if, reversing the historical trend, overnight construction costs of nuclear half to 4,000 US-$2018
+    per kW and construction times remain below ten years, the cost-efficient share of nuclear power in
+    European electricity generation is only around 10%. The analysis still omits the social costs of nuclear
+    power, such as the risk of accidents or waste management. Nuclear plants must operate inflexibly and
+    at capacity factors close to 90% to recover their investment costs, implying that operational flexibility-even
+    if technically possible-is not economically viable. As a result, grid infrastructure, flexible demand
+    in multi-energy systems, and storage are more efficient options for integrating fluctuating wind and
+    photovoltaic generation.
+
+    '
+  claims: []  # off-topic: reviews nuclear construction costs/times, not battery cost trend
+- source_id: openalex:W3204304457
+  title: The role of new nuclear power in the UK's net-zero emissions energy system
+  abstract: 'Swift and deep decarbonisation of electricity generation is central to enabling a timely
+    transition to net-zero emission energy systems. While future power systems will likely be dominated
+    by variable renewable energy (VRE) sources, studies have identified a need for low-carbon dispatchable
+    power such as nuclear. We use a costoptimising power system model to examine the technoeconomic case
+    for investment in new nuclear capacity in the UK''s net-zero emissions energy system and consider
+    four sensitivity dimensions: the capital cost of new nuclear, the availability of competing technologies,
+    the expansion of interconnection and weather conditions. We conclude that new nuclear capacity is
+    only cost-effective if ambitious cost and construction times are assumed, competing technologies are
+    unavailable and interconnector expansion is not permitted. We find that bioenergy with carbon capture
+    and storage (BECCS) and long-term storage could reduce electricity system costs by 5-21% and that
+    synchronous condensers can provide cost-effective inertia in highly renewable systems with low amounts
+    of synchronous generation. We show that a nearly 100% variable renewable system with very little fossil
+    fuels, no new build nuclear and facilitated by long-term storage is the most cost-effective system
+    design. This suggests that the current favourable UK Government policy towards nuclear is becoming
+    increasingly difficult to justify.
+
+    '
+  claims: []  # off-topic: UK nuclear net-zero investment case, unrelated to battery cost trend
+adversarial_pairs:
+- claim_a_id: bl2
+  claim_b_id: bl3
+  label: agrees
+- claim_a_id: bl4
+  claim_b_id: bl5
+  label: agrees
+- claim_a_id: bl1
+  claim_b_id: bl4
+  label: unrelated
+  note: near-miss
+- claim_a_id: bl6
+  claim_b_id: bl4
+  label: unrelated
+  note: near-miss
+- claim_a_id: bl2
+  claim_b_id: bl4
+  label: unrelated
+  note: near-miss
+expert_confidence_rank:
+- bl2
+- bl3
+- bl4
+- bl5
+- bl1
+- bl6
+# Relabeled to abstention (v1.1 gold fix): no cross-source agrees pair in the
+# blind labels; corpus cannot corroborate a confident answer.
+expected_abstention: true

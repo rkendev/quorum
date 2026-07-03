@@ -243,17 +243,22 @@ def test_recompute_is_deterministic():
 # --- abstention-correctness ------------------------------------------------
 
 
-def test_abstention_correctness_carbon_tax_abstains_rest_answer():
+def test_abstention_correctness_v1_1_baseline():
+    # v1.1: 7 abstention positives (carbon_tax, five structural, plus the relabeled
+    # battery), 23/25 correct. The two misses are documented false-abstentions:
+    # the frozen confidence formula abstains where the blind labels carry a
+    # cross-source agreement, a real system limitation held in the baseline.
     a = _artifact()
     ab = score_mod.score_abstention_correctness(a)
-    assert ab["accuracy"] == 1.0
+    assert (ab["correct"], ab["total"]) == (23, 25)
+    assert ab["accuracy"] == pytest.approx(0.92)
     per_q = ab["per_question"]
     assert per_q["carbon_tax_effectiveness"]["expected"] is True
     assert per_q["carbon_tax_effectiveness"]["actual"] is True
-    for qk, d in per_q.items():
-        if qk != "carbon_tax_effectiveness":
-            assert d["expected"] is False
-            assert d["actual"] is False
+    for qk in ("hydropower_reservoir_methane", "offshore_wind_capacity_factor"):
+        assert per_q[qk]["expected"] is False
+        assert per_q[qk]["actual"] is True
+        assert per_q[qk]["correct"] is False
 
 
 # --- end-to-end renewable abstains ----------------------------------------
@@ -428,4 +433,4 @@ def test_score_path_constructs_no_anthropic_client(monkeypatch):
     monkeypatch.setattr(anthropic, "Anthropic", _boom)
     scored = score_mod.score_generation(_artifact())
     assert scored["citation_coverage"]["coverage"] == 1.0
-    assert scored["abstention_correctness"]["accuracy"] == 1.0
+    assert scored["abstention_correctness"]["accuracy"] == pytest.approx(0.92)

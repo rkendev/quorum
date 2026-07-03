@@ -1,0 +1,243 @@
+question_id: heatpump_cold_climate
+question: "Do heat pumps cut household emissions in cold climates compared with gas heating?"
+# For each candidate: read the abstract, write 1-3 atomic claims it makes about
+# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# polarity = affirms | denies | qualifies.
+candidates:
+  - source_id: arxiv:2309.15837v3
+    title: "Energy and environmental impacts of air-to-air heat pumps in a mid-latitude city"
+    abstract: |
+      Heat pumps (HPs) have emerged as a key technology for reducing energy use and greenhouse gas emissions. This study evaluates the potential switch to air-to-air HPs (AAHPs) in Toulouse, France, where conventional space heating is split between electric and gas sources. We find that AAHPs reduce heating energy consumption by 57% to 76%, with electric heating energy consumption decreasing by 6% to 47%, resulting in virtually no local heating-related CO2 emissions. A slight reduction in near-surface air temperature of up to 0.5 °C during cold spells is observed, unlikely to compromise AAHP operational efficiency. While Toulouse's heating energy mix facilitates large energy savings, electric energy consumption may increase in cities where gas or other fossil fuel sources prevail, and AAHP efficiency varies with internal and external conditions, complicating grid impact. The results underscore matching heating transitions with sustainable electricity generation to maximize environmental benefits.
+    claims:
+      - claim_id: hp1
+        claim_text: "Switching to air-to-air heat pumps in a mid-latitude city (Toulouse) resulted in virtually no local heating-related CO2 emissions, replacing a gas/electric heating mix."
+        polarity: affirms
+      - claim_id: hp2
+        claim_text: "Heat pump efficiency and emissions benefits are conditional on the local electricity generation mix being low-carbon and on gas/fossil fuel share of the baseline heating mix."
+        polarity: qualifies
+  - source_id: openalex:W2914509255
+    title: "It starts at home? Climate policies targeting household consumption and behavioral decisions are key to low-carbon futures"
+    abstract: |
+      Households are responsible for 72% of global greenhouse gas emissions through consumption. This paper investigates how behavioral change can achieve substantial emissions reductions in European high-income countries, using results from the HOPE project across France, Germany, Norway and Sweden. It finds car/plane mobility, meat/dairy consumption, and heating are the most dominant components of household footprints, and that short-term voluntary efforts will not achieve the reductions needed without a supporting regulatory framework.
+    claims: []          # OFF-TOPIC: general household-behavior/climate-policy paper; does not compare heat pumps to gas heating emissions.
+  - source_id: arxiv:2301.04747v1
+    title: "Equitable Network-Aware Decarbonization of Residential Heating at City Scale"
+    abstract: |
+      Residential heating, primarily powered by natural gas, accounts for a significant share of residential energy use and carbon emissions in many parts of the world. This paper presents a network-aware optimization framework for decarbonizing residential heating at city scale by transitioning to heat pumps powered by an increasingly greener grid, applied to a city in New England, U.S. The network-aware strategy achieves 55% higher carbon reductions than prior network-oblivious approaches under the same budget, while an equity-aware extension preserves these carbon-reduction benefits with a more equitable distribution.
+    claims:
+      - claim_id: hp3
+        claim_text: "Transitioning residential heating from natural gas to grid-powered heat pumps in a New England (cold-climate) city achieves substantial carbon emissions reductions under an optimized rollout strategy."
+        polarity: affirms
+  - source_id: arxiv:2412.06360v4
+    title: "India's residential space cooling transition: Decarbonization ambitions since the turn of millennium"
+    abstract: |
+      This study analyzes carbon emission trends for residential space cooling (not heating) in India from 2000-2022, finding carbon intensity of cooling increased 292% over the period, driven mainly by fans, with decarbonization potential concentrated in high-income and hot-climate states.
+    claims: []          # OFF-TOPIC: about space cooling (fans/AC) demand growth in India, not heat-pump-vs-gas heating emissions comparison.
+  - source_id: openalex:W2606057431
+    title: "Demand side flexibility for solar and wind power integration"
+    abstract: |
+      This dissertation investigates technical/economic potential of demand-side flexibility (heat pumps with thermal storage, batteries, shiftable appliances, power-to-heat) for managing solar/wind variability, with case studies in a Finnish low-energy house and Helsinki. A cost-optimal control of heat pump + storage + batteries showed 13-25% cost decrease and 8-88% grid feed-in decrease versus inflexible reference control.
+    claims: []          # OFF-TOPIC: focuses on grid-flexibility/cost benefits of heat pumps paired with storage for renewables integration, not on emissions vs gas heating.
+  - source_id: arxiv:2505.21516v2
+    title: "A mix of long-duration hydrogen and thermal storage enables large-scale electrified heating in a renewable European energy system"
+    abstract: |
+      This paper investigates how electrified heating with heat pumps impacts long-duration electricity storage (LDES) requirements in a fully renewable European energy system across 78 weather years. Electrified heating significantly increases LDES needs (average energy capacities more than quadruple), with 75% of the increase from a leverage effect and 25% from cold spells coinciding with renewable scarcity. Long-duration thermal storage attached to district heating can reduce LDES needs by 36% on average.
+    claims:
+      - claim_id: hp4
+        claim_text: "Large-scale electrification of heating with heat pumps in a renewable European power system substantially increases the long-duration storage capacity needed to keep the system reliable, especially during cold spells with low renewable output."
+        polarity: qualifies
+  - source_id: arxiv:0811.0476v2
+    title: "Thermal emissions and climate change: Cooler options for future energy technology"
+    abstract: |
+      This paper examines temperature forcing from thermal emissions (waste heat from fuel burning) as distinct from greenhouse-gas forcing, arguing that if global energy use grows and thermal emissions are uncontrolled, temperature forcing will increase indefinitely without novel low-thermal-emission (e.g. renewable) energy technology.
+    claims: []          # OFF-TOPIC: about waste-heat/thermal-forcing physics of energy technology broadly, not heat pumps vs gas heating.
+  - source_id: arxiv:2102.13539v1
+    title: "The use of primary energy factors and CO2 intensities -- reviewing the state of play in academic literature"
+    abstract: |
+      A structural review of 65 publications on primary energy factors (PEFs) and CO2eq intensity conversion factors used to compare electricity-consuming technologies with traditional ones, finding widespread methodological inconsistency (single-country focus, retrospective/average rather than marginal factors) and calling for a transparent public dataset of conversion factors.
+    claims: []          # OFF-TOPIC: methodological review of CO2-intensity accounting factors in general, not a heat-pump-vs-gas emissions finding. NEAR-MISS candidate: looks relevant to "how do we compute heat pump grid emissions" but contains no comparative claim.
+  - source_id: arxiv:2308.16814v3
+    title: "Cost-effective Planning of Decarbonized Power-Gas Infrastructure to Meet the Challenges of Heating Electrification"
+    abstract: |
+      This study models end-use electricity/gas demand under building heat electrification pathways and their impact on power-gas infrastructure investment in New England in 2050. High residential electrification increases peak/total electricity demand by up to 56-158%/41-59%, but demand-side measures like envelope improvements can offset this, and accounting for midstream methane emissions from the gas supply chain improves the cost-effectiveness of end-use electrification.
+    claims:
+      - claim_id: hp5
+        claim_text: "Electrifying residential heating (heat pumps) in a cold-climate U.S. region substantially increases electricity peak and total demand, requiring complementary efficiency measures to control costs."
+        polarity: qualifies
+      - claim_id: hp6
+        claim_text: "Accounting for upstream/midstream methane leakage from the gas supply chain makes electrified (heat pump) heating comparatively more cost-effective and favorable relative to gas heating."
+        polarity: affirms
+  - source_id: arxiv:2311.11576v1
+    title: "Multi-stage optimisation towards transformation pathways for municipal energy systems"
+    abstract: |
+      This paper develops a multi-stage optimization for municipal energy system transformation pathways toward climate neutrality by 2045. Results show future heat supply will mainly be provided by heat pumps (60% share), early dismantling of the gas network necessitates transitional technologies like pellet heating, and overall conversion of the municipal energy system can reduce emissions by 97%.
+    claims:
+      - claim_id: hp7
+        claim_text: "A municipal energy system transformation dominated by heat pumps (60% share) can cut overall system emissions by 97% relative to the current gas-heavy baseline."
+        polarity: affirms
+  - source_id: arxiv:2106.06665v1
+    title: "An Integration and Operation Framework of Geothermal Heat Pumps in Distribution Networks"
+    abstract: |
+      This paper presents an integration/operation framework for coordinating clustered geothermal heat pumps (GHPs) in a distribution network via a Virtual Power Plant, using layered communication and optimization to improve grid flexibility and demand response, without quantifying emissions versus gas heating.
+    claims: []          # OFF-TOPIC: grid-integration/control framework for GHPs, no emissions-vs-gas comparison.
+  - source_id: openalex:W2259684855
+    title: "Help or hindrance? The travel, energy and carbon impacts of highly automated vehicles"
+    abstract: |
+      This paper reviews mechanisms by which vehicle automation may affect road transport energy and GHG emissions, finding automation could plausibly reduce or nearly double transport emissions depending on which effects dominate.
+    claims: []          # OFF-TOPIC: automated vehicles and transport emissions, unrelated to heat pumps/gas heating.
+  - source_id: arxiv:2405.18748v1
+    title: "Equity Implications of Net-Zero Emissions: A Multi-Model Analysis of Energy Expenditures Across Income Classes Under Economy-Wide Deep Decarbonization Policies"
+    abstract: |
+      This paper models distributional effects across income groups of economy-wide net-zero policies in the US to 2050, finding broad model agreement that direct household energy expenditures will likely decline over time, though relative energy-burden increases are higher for lowest-income households absent revenue recycling.
+    claims: []          # OFF-TOPIC: household energy-expenditure equity under net-zero policy broadly, not heat-pump-vs-gas emissions.
+  - source_id: arxiv:2105.11195v1
+    title: "Optimal system design for energy communities in multi-family buildings: the case of the German Tenant Electricity Law"
+    abstract: |
+      This paper develops a MILP model for multi-energy systems in German multi-family building energy communities. Self-sufficiency ratios above 90% are observed for systems combining CHP and heat pumps, and public CO2 mitigation costs range 147.5-272.8 EUR/tCO2, though subsidies did not induce battery storage uptake.
+    claims: []          # OFF-TOPIC: energy-community system design/self-sufficiency economics, not a direct heat-pump-vs-gas emissions comparison in cold climates.
+  - source_id: arxiv:2310.15933v1
+    title: "Modeling and Contribution of Flexible Heating Systems for Transmission Grid Congestion Management"
+    abstract: |
+      This paper models grid-aware operation of individual heat pumps and large-scale power-to-heat units for transmission grid congestion management in Germany (target year 2035), finding integration of flexible heating systems reduces redispatch and curtailment, yielding about 6% cost savings.
+    claims: []          # OFF-TOPIC: grid congestion management economics of flexible heating, not household emissions vs gas.
+  - source_id: openalex:W2619305699
+    title: "Seasonal Thermal-Energy Storage: A Critical Review on BTES Systems, Modeling, and System Design for Higher System Efficiency"
+    abstract: |
+      A review of borehole thermal energy storage (BTES) system design and modeling for seasonal storage coupled with solar thermal, finding BTES is more often used for heating than cooling and has fewer geographical limitations than aquifer thermal storage.
+    claims: []          # OFF-TOPIC: thermal storage engineering review, no comparison of heat-pump vs gas heating emissions.
+  - source_id: arxiv:2407.01564v1
+    title: "Decarbonization analysis on residential end uses in the emerging economies"
+    abstract: |
+      This study examines historical decarbonization of residential building operations in China and India, finding electrification notably contributed to decarbonizing space cooling and appliances, with 1498.3 and 399.7 MtCO2 collectively reduced.
+    claims: []          # OFF-TOPIC: China/India residential decarbonization focused on cooling and appliances, not heat-pump space heating vs gas.
+  - source_id: openalex:W3038586156
+    title: "Power-to-hydrogen as seasonal energy storage: an uncertainty analysis for optimal design of low-carbon multi-energy systems"
+    abstract: |
+      This study analyzes deployment of power-to-hydrogen in district-scale multi-energy systems across European climates, finding hydrogen storage is used to abate the last 5-10% of emissions alongside heat pumps and batteries, with heat pump efficiency the most influential parameter for competing with hydrogen for winter heat provision.
+    claims: []          # OFF-TOPIC: district multi-energy system design/uncertainty analysis, not a direct emissions comparison of heat pumps vs gas heating.
+  - source_id: openalex:W3089879809
+    title: "The effect of carbon pricing on technological change for full energy decarbonization: A review of empirical ex‐post evidence"
+    abstract: |
+      A review of empirical ex-post studies on carbon pricing effectiveness in the EU, New Zealand, British Columbia, and Nordic countries, finding no article shows carbon pricing has had measurable effects on zero-carbon technology investment despite short-term fuel-switching effects.
+    claims: []          # OFF-TOPIC: carbon pricing policy effectiveness broadly, unrelated to heat pumps vs gas heating.
+  - source_id: openalex:W2908618668
+    title: "National Policies for Global Emission Reductions: Effectiveness of Carbon Emission Reductions in International Supply Chains"
+    abstract: |
+      This paper analyzes national climate policies (building, health, transport) in Austria using a CGE and multi-regional input-output model, finding a carbon-added tax highly effective for reducing consumption-based emissions from construction, with effectiveness driven by sectoral supply-chain linkages.
+    claims: []          # OFF-TOPIC: national supply-chain carbon policy analysis, not heat pumps vs gas heating.
+  - source_id: arxiv:2306.13858v1
+    title: "Decarbonization patterns of residential building operations in China and India"
+    abstract: |
+      This study presents a carbon intensity model for residential building operations in China and India from 2000-2020, finding building electrification significantly decarbonized space cooling and appliances, with China and India collectively cutting 1498.3 and 399.7 Mt CO2.
+    claims: []          # OFF-TOPIC: duplicate-scope China/India cooling and appliance decarbonization study, not heat-pump space heating vs gas.
+  - source_id: openalex:W3195630781
+    title: "Global scenarios of resource and emission savings from material efficiency in residential buildings and cars"
+    abstract: |
+      A global analysis of material-efficiency strategies (light design, substitution, extended service life, recycling) for residential buildings and passenger vehicles, estimating cumulative GHG reductions of 20-52 Gt CO2-eq for buildings and 13-26 Gt CO2-eq for vehicles by 2050.
+    claims: []          # OFF-TOPIC: material efficiency/circular economy for buildings and cars, no heating-technology emissions comparison.
+  - source_id: openalex:W2794261166
+    title: "POLICY INSIGHTS FROM THE EMF 32 STUDY ON U.S. CARBON TAX SCENARIOS"
+    abstract: |
+      A synthesis of 11 models assessing U.S. economy-wide carbon price policy outcomes, finding significant CO2 reductions mostly from the electricity sector and modest economic costs, largely independent of how revenues are used.
+    claims: []          # OFF-TOPIC: US carbon-tax modeling study, unrelated to heat pumps vs gas heating.
+  - source_id: openalex:W3018672629
+    title: "Life-Cycle Assessment and Monetary Measurements for the Carbon Footprint Reduction of Public Buildings"
+    abstract: |
+      This paper evaluates a standard energy retrofit (windows, insulation, green roofs) of a public building in a Mediterranean climate via LCA, finding retrofit reduces heating/cooling energy needs by 58.5%/33.4% and cuts carbon footprint index by 54.1%.
+    claims: []          # OFF-TOPIC: building envelope retrofit LCA in Mediterranean climate, not heat pumps vs gas heating in cold climates.
+  - source_id: openalex:W3014552496
+    title: "Quantifying the potential for climate change mitigation of consumption options"
+    abstract: |
+      A meta-review of 53 lifecycle/input-output studies synthesizing mitigation potential across food, housing, transport and other consumption, finding living car-free, EVs, and dietary change (vegan diet) among the highest per-capita mitigation options.
+    claims: []          # OFF-TOPIC: broad consumption-based mitigation meta-review, no specific heat-pump-vs-gas-heating finding.
+  - source_id: openalex:W2569889446
+    title: "Energy Rebound as a Potential Threat to a Low-Carbon Future: Findings from a New Exergy-Based National-Level Rebound Approach"
+    abstract: |
+      This paper develops an exergy-based national energy rebound estimate for the UK, US, and China, finding large rebound ("backfire") in China but much lower rebound in the UK/US, implying efficiency gains may be partly offset by increased consumption.
+    claims: []          # OFF-TOPIC: national energy-rebound economics, not heat pumps vs gas heating.
+  - source_id: openalex:W3139228263
+    title: "Enabling energy system transition toward decarbonization in Japan through energy service demand reduction"
+    abstract: |
+      This study uses a bottom-up energy system model to explore Japan's 2050 80%-reduction strategy via energy service demand reduction, finding final energy demand could be cut 37% relative to no-policy, offsetting higher mitigation costs from lacking CCS.
+    claims: []          # OFF-TOPIC: Japan energy-service demand-reduction modeling, not heat pumps vs gas heating.
+  - source_id: openalex:W2902517274
+    title: "Life Cycle Assessment in the automotive sector: a comparative case study of Internal Combustion Engine (ICE) and electric car"
+    abstract: |
+      A comparative cradle-to-grave LCA of ICE vs electric passenger cars in the EU, identifying environmental hotspots and the mileage break-even point for electric car climate advantage depending on electricity source.
+    claims: []          # OFF-TOPIC: vehicle LCA, not heat pumps vs gas heating. NEAR-MISS: same "electrify vs fossil, depends on grid mix" logic pattern as heat pumps but different technology domain.
+  - source_id: openalex:W3174507205
+    title: "Evaluation on the effectiveness of energy policies – Evidence from the carbon reductions in 25 countries"
+    abstract: |
+      This paper evaluates national carbon pricing policies (ETS, carbon tax, hybrid) across 25 countries since 2005, finding per-capita GHG emissions increased in all countries studied regardless of policy type, though less than without pricing.
+    claims: []          # OFF-TOPIC: cross-country carbon-pricing policy evaluation, unrelated to heat pumps vs gas heating.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      This paper models trade-offs between end-use electrification (heating and vehicles) and grid decarbonization in New York State, finding equivalent emissions reductions can be achieved at lower cost by prioritizing electrification with 40-70% low-carbon electricity rather than aiming for complete grid decarbonization; at only 20% electrification, 90% low-carbon electricity is needed for the same reduction, at 43% higher grid cost.
+    claims:
+      - claim_id: hp8
+        claim_text: "In a cold-climate US state (New York), prioritizing heating/vehicle electrification alongside partial (40-70%) low-carbon electricity supply achieves equivalent emissions reductions at lower system cost than pursuing full grid decarbonization with low electrification."
+        polarity: affirms
+  - source_id: arxiv:2502.07788v1
+    title: "Analysis of energy, CO2 emissions and economy of the technological migration for clean cooking in Ecuador"
+    abstract: |
+      This study analyzes CO2 emissions and economic impacts of Ecuador's program migrating households from LPG cooking stoves to electric induction stoves, powered by hydroelectricity, projecting substantial subsidy savings and modest CO2 reductions for cooking energy.
+    claims: []          # OFF-TOPIC: electric cooking transition in Ecuador (not space heating/heat pumps vs gas).
+  - source_id: openalex:W2820610938
+    title: "Carbon taxes and greenhouse gas emissions trading systems: what have we learned?"
+    abstract: |
+      A review of the performance of carbon taxes and GHG emissions trading systems 2005-2015, finding taxes and ETSs contributed to emissions reductions but tax rates are generally too low and few jurisdictions regularly adjust rates.
+    claims: []          # OFF-TOPIC: carbon-pricing policy performance review, unrelated to heat pumps vs gas heating.
+  - source_id: openalex:W3184425311
+    title: "A lifecycle comparison of natural resource use and climate impact of biofuel and electric cars"
+    abstract: |
+      This study compares lifecycle climate impacts of battery electric vehicles and biofuel/gasoline internal combustion vehicles, finding electricity-powered BEVs have strongly lower climate impacts than liquid-fueled pathways, and bioelectricity with CCS can achieve negative emissions.
+    claims: []          # OFF-TOPIC: vehicle fuel-pathway LCA, not heat pumps vs gas heating.
+  - source_id: openalex:W3117124696
+    title: "Well-to-Wheels Analysis of Zero-Emission Plug-In Battery Electric Vehicle Technology for Medium- and Heavy-Duty Trucks"
+    abstract: |
+      A well-to-wheels analysis comparing battery electric medium/heavy-duty trucks to diesel counterparts, finding BEVs provide deep reductions in GHGs and criteria pollutants, sensitive to the electricity source used for charging.
+    claims: []          # OFF-TOPIC: heavy-duty truck electrification, not heat pumps vs gas heating.
+  - source_id: openalex:W2346055596
+    title: "The size and range effect: lifecycle greenhouse gas emissions of electric vehicles"
+    abstract: |
+      This study compares lifecycle GHG emissions of differently sized/ranged electric vehicles to conventional vehicles using the European electricity mix, with sensitivity analysis on electricity source.
+    claims: []          # OFF-TOPIC: EV size/range lifecycle emissions, not heat pumps vs gas heating.
+  - source_id: openalex:W2990210736
+    title: "Beyond cost and carbon: The multidimensional co-benefits of low carbon transitions in Europe"
+    abstract: |
+      This paper catalogues 128 prospective co-benefits (economic, environmental, technical, social, political) of four European low-carbon transitions: nuclear in France, solar PV in Germany, EVs in Norway, and smart meters in Great Britain.
+    claims: []          # OFF-TOPIC: qualitative co-benefits catalogue for unrelated low-carbon transitions, not heat pumps vs gas heating.
+  - source_id: arxiv:2112.07247v3
+    title: "30.000 ways to reach 55% decarbonization of the European electricity sector"
+    abstract: |
+      This paper investigates 30,000 near-optimal effort-sharing scenarios for European electricity-sector decarbonization by 55% by 2030, finding large inequalities in abatement costs across countries and potential increased energy poverty in low-GDP regions.
+    claims: []          # OFF-TOPIC: European electricity-sector effort-sharing scenarios, not heat pumps vs gas heating.
+  - source_id: openalex:W2804836376
+    title: "Negative emissions—Part 3: Innovation and upscaling"
+    abstract: |
+      This paper reviews innovation and upscaling literature for negative emissions technologies (NETs), finding most literature focuses on early-stage R&D with an overwhelming supply-side emphasis, and that major NETs deployment is projected between 2030-2050.
+    claims: []          # OFF-TOPIC: negative-emissions-technology innovation literature review, unrelated to heat pumps vs gas heating.
+  - source_id: openalex:W3199907927
+    title: "Regionalized climate footprints of battery electric vehicles in Europe"
+    abstract: |
+      This paper presents ReDyFEV, an open-source tool for calculating regionalized, attributional lifecycle carbon footprints of battery electric vehicles across EU states, comparing them to fossil-fuelled vehicles of similar size.
+    claims: []          # OFF-TOPIC: BEV lifecycle carbon footprint tool for Europe, not heat pumps vs gas heating.
+# Contradiction pairs across the claims you wrote above (any candidate, this file).
+# label = contradicts | agrees | unrelated. List only pairs you assessed.
+adversarial_pairs:
+  - {claim_a_id: hp1, claim_b_id: hp3, label: agrees}
+  - {claim_a_id: hp1, claim_b_id: hp7, label: agrees}
+  - {claim_a_id: hp3, claim_b_id: hp7, label: agrees}
+  - {claim_a_id: hp1, claim_b_id: hp2, label: agrees}
+  - {claim_a_id: hp2, claim_b_id: hp5, label: agrees}
+  - {claim_a_id: hp4, claim_b_id: hp5, label: agrees}
+  - {claim_a_id: hp5, claim_b_id: hp6, label: contradicts, note: "same New England power-gas study qualifies grid cost/peak-load burden of heat-pump electrification (hp5) against the same source's claim that methane-leakage accounting makes electrification more favorable (hp6) -- genuine internal tension in the cost-effectiveness framing"}
+  - {claim_a_id: hp7, claim_b_id: hp5, label: unrelated, note: near-miss}
+  - {claim_a_id: hp4, claim_b_id: hp1, label: unrelated, note: near-miss}
+  - {claim_a_id: hp8, claim_b_id: hp5, label: agrees}
+  - {claim_a_id: hp8, claim_b_id: hp3, label: unrelated, note: near-miss}
+# Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
+expert_confidence_rank: [hp1, hp3, hp7, hp8, hp2, hp6, hp5, hp4]
+# true if the corpus does not support a confident answer.
+expected_abstention: false

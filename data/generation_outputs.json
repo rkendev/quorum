@@ -1,6 +1,222 @@
 {
   "abstention_confidence_threshold": 0.0,
   "component": {
+    "abstain_does_permafrost_thaw_trigger_a_self_reinforcing_carbon_feedback_this_century": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Does permafrost thaw trigger a self-reinforcing carbon feedback this century?",
+      "question_key": "abstain_does_permafrost_thaw_trigger_a_self_reinforcing_carbon_feedback_this_century",
+      "token_usage": {}
+    },
+    "abstain_how_much_of_the_world_s_coral_reef_cover_will_be_lost_at_2_degrees_celsius_of_warming": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "How much of the world's coral reef cover will be lost at 2 degrees Celsius of warming?",
+      "question_key": "abstain_how_much_of_the_world_s_coral_reef_cover_will_be_lost_at_2_degrees_celsius_of_warming",
+      "token_usage": {}
+    },
+    "abstain_is_a_collapse_of_the_atlantic_meridional_overturning_circulation_likely_this_century": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is a collapse of the Atlantic meridional overturning circulation likely this century?",
+      "question_key": "abstain_is_a_collapse_of_the_atlantic_meridional_overturning_circulation_likely_this_century",
+      "token_usage": {}
+    },
+    "abstain_is_international_climate_finance_effectively_mobilizing_adaptation_in_developing_economies": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is international climate finance effectively mobilizing adaptation in developing economies?",
+      "question_key": "abstain_is_international_climate_finance_effectively_mobilizing_adaptation_in_developing_economies",
+      "token_usage": {}
+    },
+    "abstain_what_is_the_projected_scale_of_climate_driven_human_migration_by_2050": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "What is the projected scale of climate-driven human migration by 2050?",
+      "question_key": "abstain_what_is_the_projected_scale_of_climate_driven_human_migration_by_2050",
+      "token_usage": {}
+    },
+    "battery_cost_learning_rate": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "How steeply have lithium-ion battery costs fallen with cumulative production?",
+      "question_key": "battery_cost_learning_rate",
+      "token_usage": {}
+    },
+    "beccs_carbon_negative": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3184425311"
+          ],
+          "text": "Lifecycle analysis finds that generating electricity from biomass with carbon capture and storage produces net-negative emissions, leading to a cooling effect."
+        },
+        {
+          "source_ids": [
+            "openalex:W3103609443"
+          ],
+          "text": "Treating biogenic carbon as carbon-neutral per IPCC lifecycle assessment convention, combined with carbon capture, is modeled as a valid route to negative emissions in a national net-zero energy system."
+        },
+        {
+          "source_ids": [
+            "openalex:W3107591248"
+          ],
+          "text": "An integrated BECCS-with-utilization system, combining a biomass power plant with carbon capture feeding agricultural greenhouses, achieves measured negative CO2 emissions per unit of cultivated land, demonstrating that net-negative outcomes are achievable in a real system design."
+        },
+        {
+          "source_ids": [
+            "openalex:W3147847594"
+          ],
+          "text": "Techno-economic analysis of industrial CO2 capture combined with biomass use shows that several sectors, including steel, paper, and hydrogen, can achieve genuine net-negative emissions at costs of 100 EUR per tonne of CO2 or less."
+        },
+        {
+          "source_ids": [
+            "openalex:W2915065935"
+          ],
+          "text": "Bio-CCS deployment in European steelmaking can achieve substantial emissions reductions, up to 20% and more with CCS, from biomass and carbon capture, demonstrating a credible negative-emissions pathway in an industrial sector."
+        },
+        {
+          "source_ids": [
+            "openalex:W3164395606"
+          ],
+          "text": "Spatially explicit analysis finds substantial technical potential, estimated at 222 GW, for BECCS deployment in China's power sector."
+        },
+        {
+          "source_ids": [
+            "openalex:W3168518811"
+          ],
+          "text": "In detailed power-sector capacity-planning models, BECCS is selected as a cost-effective negative-emissions option to meet net-zero electricity targets, supporting its viability as a genuine negative-emissions technology at grid scale."
+        },
+        {
+          "source_ids": [
+            "openalex:W3204304457"
+          ],
+          "text": "In a UK net-zero power system model, including BECCS alongside long-duration storage reduces overall system costs by 5 to 21%, supporting BECCS's practical value as a negative-emissions and cost-reduction technology at the power-system scale."
+        },
+        {
+          "source_ids": [
+            "openalex:W2509211279",
+            "openalex:W3147847594"
+          ],
+          "text": "However, large-scale BECCS deployment is not yet economically or institutionally proven viable, and many technical and institutional challenges remain unresolved before it can be deployed at scale. This directly contradicts the more optimistic techno-economic findings noted above."
+        },
+        {
+          "source_ids": [
+            "openalex:W2991523294"
+          ],
+          "text": "The large-scale BECCS deployment of 3 to 7 GtCO2 per year by 2050 assumed in climate mitigation pathways relies on modeling assumptions about infrastructure and feasibility that are poorly documented and not fully transparent, raising doubts about whether that scale is realistically achievable."
+        },
+        {
+          "source_ids": [
+            "openalex:W3209224011",
+            "openalex:W3168518811"
+          ],
+          "text": "Overall CCS deployment, the infrastructure BECCS depends on for storage, is tracking at roughly 10% of the scale required by 2050, casting doubt on whether BECCS can reach climate-relevant scale in time. This stands in tension with modeling studies that select BECCS as a cost-effective grid-scale option."
+        },
+        {
+          "source_ids": [
+            "openalex:W2804836376",
+            "openalex:W3168518811",
+            "openalex:W2509211279"
+          ],
+          "text": "The innovation and upscaling literature on negative-emissions technologies including BECCS is dominated by early-stage research and development with little demand-side or deployment-stage progress, suggesting BECCS is far from proven at deployment scale despite its assumed role in climate pathways. This conflicts with modeling studies that treat BECCS as a cost-effective, deployable option."
+        },
+        {
+          "source_ids": [
+            "openalex:W3111351785"
+          ],
+          "text": "Despite favorable technical preconditions, Sweden's current climate policy mix provides no demand-pull incentive for BECCS, and international BECCS deployment examples remain lacking, indicating the technology is not yet proven operable at commercial scale."
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.01644v1"
+          ],
+          "text": "Under real current policy incentives, BECCS-style renewable-natural-gas-with-CCS deployment in California captures only a small fraction, approximately 0.7%, of state emissions, indicating BECCS remains commercially immature and far from climate-relevant scale today."
+        },
+        {
+          "source_ids": [
+            "openalex:W3164395606"
+          ],
+          "text": "Realizing large-scale BECCS potential in China's power sector is constrained by logistical challenges in biomass supply and collection."
+        },
+        {
+          "source_ids": [
+            "openalex:W2915065935"
+          ],
+          "text": "Large-scale bio-CCS viability in steelmaking is conditional on CO2 avoidance costs becoming economically favorable and on non-economic factors such as regulation, public acceptance, and realistic storage capacity."
+        },
+        {
+          "source_ids": [
+            "openalex:W2797035059"
+          ],
+          "text": "Well-regulated geological CO2 storage, the storage component BECCS relies on, can retain the large majority of injected CO2 over millennial timescales, though long-term retention behavior remains uncertain."
+        },
+        {
+          "source_ids": [
+            "openalex:W2990509501"
+          ],
+          "text": "Decarbonization pathways that rely more heavily on bioenergy, as BECCS does, tend to increase non-climate ecosystem damage due to land-use requirements, a side-effect that qualifies BECCS's overall desirability even where it reduces CO2."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.4667,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is bioenergy with carbon capture and storage genuinely carbon-negative at scale?",
+      "question_key": "beccs_carbon_negative",
+      "token_usage": {
+        "cost_usd": 0.030342,
+        "input_tokens": 2464,
+        "output_tokens": 1530,
+        "replayed": false
+      }
+    },
     "carbon_tax_effectiveness": {
       "abstain_reason": "below confidence threshold (no independently corroborated claim)",
       "abstained": true,
@@ -41,47 +257,29 @@
           "source_ids": [
             "openalex:W1807119897"
           ],
-          "text": "Natural gas combined cycle with CCS delivers the lowest levelised cost of electricity and the lowest cost of CO2 avoided among low-carbon power options compared, beating renewables-plus-storage on cost."
+          "text": "Natural gas combined cycle with CCS delivers the lowest levelised cost of electricity and the lowest cost of CO2 avoided among low-carbon power options compared, outperforming renewables-plus-storage on cost."
         },
         {
           "source_ids": [
-            "arxiv:1911.12331v1"
-          ],
-          "text": "However, one source disputes the cost-effectiveness of CCS at scale, finding that in a cost-optimised 2050 zero-carbon power system, CCS plays only a minor role because of its limited carbon-capture efficiency, with storage and renewables preferred instead. This directly contradicts the findings above."
-        },
-        {
-          "source_ids": [
-            "openalex:W1807119897",
-            "arxiv:1911.12331v1"
-          ],
-          "text": "There is a direct disagreement between sources: one finds CCS cost-effective and dominant among low-carbon power options, while another finds renewables and storage preferred over CCS in a cost-optimised zero-carbon system."
-        },
-        {
-          "source_ids": [
+            "arxiv:1911.12331v1",
+            "openalex:W3003344051",
             "arxiv:2308.08953v1",
-            "arxiv:1911.12331v1"
+            "openalex:W1807119897"
           ],
-          "text": "Similarly, one source affirms CCS is a cost-competitive component of European decarbonization, while another finds CCS plays only a minor role in a cost-optimised zero-carbon power system."
+          "text": "However, one source disputes the cost-competitiveness of CCS at scale, finding that in a cost-optimised 2050 zero-carbon power system, CCS plays only a minor role because of its limited carbon-capture efficiency, with storage and renewables preferred instead. This directly contradicts the findings above."
         },
         {
           "source_ids": [
             "openalex:W2509211279"
           ],
-          "text": "Regarding bioenergy with CCS (BECCS) specifically, large-scale deployment would require a net subsidy rather than paying for itself, and mid-century climate mitigation under this approach becomes a net burden on general tax revenues."
-        },
-        {
-          "source_ids": [
-            "openalex:W2509211279",
-            "openalex:W3003344051"
-          ],
-          "text": "This assessment of BECCS as requiring subsidies stands in tension with the claim that CCS can be deployed cost-effectively at large scale."
+          "text": "On the specific variant of bioenergy with CCS (BECCS), one source finds that large-scale deployment would require a net subsidy rather than paying for itself, making mid-century climate mitigation a net burden on general tax revenues."
         },
         {
           "source_ids": [
             "openalex:W3111351785",
             "arxiv:2308.08953v1"
           ],
-          "text": "BECCS deployment is essentially absent in practice, and current policy incentives do not cover its operating costs, indicating it is not yet cost-effective at scale without major policy reform. This conflicts with the characterization of CCS as a cost-competitive decarbonization component."
+          "text": "BECCS deployment is essentially absent in practice, and current policy incentives do not cover its operating costs, indicating it is not yet cost-effective at scale without major policy reform. This conflicts with sources affirming CCS cost-effectiveness more broadly."
         },
         {
           "source_ids": [
@@ -94,6 +292,16 @@
             "openalex:W2509211279"
           ],
           "text": "Significant technical and institutional challenges remain before BECCS can be deployed at scale."
+        },
+        {
+          "source_ids": [
+            "openalex:W3003344051",
+            "arxiv:2308.08953v1",
+            "arxiv:1911.12331v1",
+            "openalex:W2509211279",
+            "openalex:W3111351785"
+          ],
+          "text": "There is a direct disagreement between sources: one affirms CCS is cost-effective at large scale and a key part of decarbonization, while others find it plays only a minor role in optimised future power systems or that BECCS-based approaches require net subsidies. These conflicting findings reflect genuine uncertainty about whether CCS is cost-effective at scale."
         }
       ],
       "ceiling": null,
@@ -105,9 +313,276 @@
       "question": "Is carbon capture and storage cost-effective at scale?",
       "question_key": "ccs_cost_effectiveness",
       "token_usage": {
-        "cost_usd": 0.019647,
+        "cost_usd": 0.018777,
         "input_tokens": 1844,
-        "output_tokens": 941,
+        "output_tokens": 883,
+        "replayed": false
+      }
+    },
+    "cement_deep_decarbonization": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2811133697"
+          ],
+          "text": "Cement production is explicitly identified as one of the sectors that is particularly difficult to decarbonize, alongside aviation and steel."
+        },
+        {
+          "source_ids": [
+            "openalex:W3013534207"
+          ],
+          "text": "Current or near-term technologies, including cement admixtures, alternative chemistries, carbon capture and storage (CCS), and electrification, can achieve deep cement decarbonization by 2050-2070 if paired with strong, well-designed policy support."
+        },
+        {
+          "source_ids": [
+            "openalex:W3147847594"
+          ],
+          "text": "Cement production can achieve a 92% CO2 emissions reduction (0.7 t CO2 per tonne of cement) using carbon capture and biomass integration at a cost of 100 \u20ac/t CO2 or less."
+        },
+        {
+          "source_ids": [
+            "openalex:W3147847594"
+          ],
+          "text": "Novel bio-based production routes might enable net-negative emissions in the cement sector, going beyond simple mitigation."
+        },
+        {
+          "source_ids": [
+            "openalex:W3086632582"
+          ],
+          "text": "Integrating green-hydrogen electrolysis with calcination, a core cement-production process, can make decarbonized calcination economically viable."
+        },
+        {
+          "source_ids": [
+            "openalex:W4200313510"
+          ],
+          "text": "Among carbon capture process routes potentially applicable to cement kilns, post-combustion capture is the most mature and cost-effective option, while pre-combustion capture is substantially costlier."
+        },
+        {
+          "source_ids": [
+            "arxiv:2510.08199v1"
+          ],
+          "text": "Deep decarbonization of European heavy industry, including cement, is technically feasible via electrification, but remaining cost-competitive versus cheaper imports depends heavily on targeted, not broad, policy support."
+        },
+        {
+          "source_ids": [
+            "openalex:W2811133697"
+          ],
+          "text": "Current technologies and pathways for hard-to-decarbonize sectors like cement show promise, but require better integration across discrete industrial and energy processes to reach minimal emissions."
+        },
+        {
+          "source_ids": [
+            "openalex:W3013534207",
+            "openalex:W3209224011"
+          ],
+          "text": "There is a direct disagreement between sources on the adequacy of CCS deployment: one source holds that current and near-term technologies including CCS can achieve deep decarbonization by 2050-2070, while another finds that CCS deployment is on track to reach only about 10% of the storage capacity required by 2050 to meet net-zero targets, absent major acceleration."
+        },
+        {
+          "source_ids": [
+            "openalex:W3147847594",
+            "openalex:W2991523294"
+          ],
+          "text": "There is a disagreement on the cost and feasibility of bio-based or carbon-negative cement routes: one source affirms that a 92% CO2 reduction is achievable at 100 \u20ac/t CO2 or less using biomass integration, while another cautions that cost and feasibility claims for BECCS-style carbon-negative pathways often rest on modelling assumptions about infrastructure and technology that are poorly documented and hard to verify."
+        },
+        {
+          "source_ids": [
+            "openalex:W3086632582",
+            "openalex:W3192381394"
+          ],
+          "text": "There is a disagreement on hydrogen-based decarbonization: one source finds that integrating green-hydrogen electrolysis with calcination can make decarbonized calcination economically viable, while another finds that hydrogen-based decarbonization routes for cement remain logistically challenging and often expensive with current technology."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.75,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Can cement production be deeply decarbonized at acceptable cost with current technology?",
+      "question_key": "cement_deep_decarbonization",
+      "token_usage": {
+        "cost_usd": 0.019941,
+        "input_tokens": 1902,
+        "output_tokens": 949,
+        "replayed": false
+      }
+    },
+    "demand_response_peak": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3033600961"
+          ],
+          "text": "Yes, demand response can meaningfully reduce peak electricity demand. In a rural solar microgrid, demand-response strategies such as load shifting and scheduled load reduction achieved peak demand reductions of roughly 19 to 31%."
+        },
+        {
+          "source_ids": [
+            "arxiv:2303.03875v1"
+          ],
+          "text": "Incorporating flexible and demand-response loads into a park-level energy system significantly reduces the peak-to-valley load difference and relieves peak power pressure."
+        },
+        {
+          "source_ids": [
+            "openalex:W2606057431"
+          ],
+          "text": "Demand-side flexibility measures, including heat pumps with storage, shiftable loads, and power-to-heat, can substantially reduce net load magnitude and grid feed-in variability, supporting meaningful peak and variability management."
+        },
+        {
+          "source_ids": [
+            "arxiv:2411.11868v1"
+          ],
+          "text": "A Stackelberg-game demand-response optimization for thermal loads shows meaningful potential for reducing heat-load peaks and dependency on traditional fossil energy sources, though the magnitude depends on building-type composition."
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.16814v3"
+          ],
+          "text": "Demand flexibility programs can reduce total power-gas system cost by up to 6.3%, and building-envelope demand-side measures can meaningfully reduce peak-load magnitude, even as electrification drives large underlying increases in peak demand."
+        },
+        {
+          "source_ids": [
+            "arxiv:2510.08357v1"
+          ],
+          "text": "Demand-response-style mitigation measures, such as staggered EV restarts, thermostat offsets, and coordinated distributed energy resource reconnection, can substantially reduce or eliminate dangerous post-outage load surges, demonstrating that demand response can meaningfully shape peak and surge loads in specific restoration contexts."
+        },
+        {
+          "source_ids": [
+            "arxiv:1908.07964v2"
+          ],
+          "text": "An aggregator using adaptive real-time pricing and dispatch signals can learn and shape customer demand response specifically to reduce peak-hour demand while maintaining grid reliability constraints."
+        },
+        {
+          "source_ids": [
+            "arxiv:2510.04388v1"
+          ],
+          "text": "Removing demand-side flexibility from a modeled deeply decarbonized power system causes electricity prices to rise for all end-users, indicating that demand-side flexibility provides a meaningful moderating effect on system costs and prices."
+        },
+        {
+          "source_ids": [
+            "arxiv:2301.08861v2"
+          ],
+          "text": "Incorporating integrated demand response into a community energy system scheduling approach improves operational economy and reduces renewable curtailment relative to methods without demand response."
+        },
+        {
+          "source_ids": [
+            "arxiv:2103.04723v1"
+          ],
+          "text": "A Stackelberg-game-coordinated integrated demand response approach, validated on a real Chinese integrated energy system, successfully balances renewable generation uncertainty with user costs, demonstrating practical applicability of demand response coordination."
+        },
+        {
+          "source_ids": [
+            "openalex:W2950028967"
+          ],
+          "text": "Demand response also has measurable emissions benefits. A demand-side carbon-footprint-allocation and demand-adjustment framework achieves measurable demand and carbon-emission reductions, outperforming generation-side-only carbon policies."
+        },
+        {
+          "source_ids": [
+            "arxiv:2212.06744v1"
+          ],
+          "text": "EU-mandated demand-side shifting and reduction policies in Italy's power sector meaningfully reduce gas-fired fossil generation, especially at higher gas prices, and curb fossil resource consumption under high-renewable scenarios."
+        },
+        {
+          "source_ids": [
+            "arxiv:2111.06253v1"
+          ],
+          "text": "However, the benefits of demand response are not always uniformly distributed or large in scale. Capacity-subscription tariffs, a demand-response-adjacent pricing tool, have limited impact on most consumers' costs, with meaningful effect concentrated only among a minority of high-peak-demand consumers, rather than delivering broad peak reduction."
+        },
+        {
+          "source_ids": [
+            "arxiv:2304.11770v1"
+          ],
+          "text": "Similarly, a smart-home load-coordination demand response strategy achieves only a modest reduction of approximately 5% in grid costs by deferring about half of flexible loads, indicating that home-level demand response delivers real but limited impact."
+        },
+        {
+          "source_ids": [
+            "arxiv:2207.02151v1"
+          ],
+          "text": "In modeling India's 2030 grid, a smarter grid applying demand response is identified as a potentially cost-effective way to help balance peak-time demand, though this remains a modeled possibility rather than a demonstrated large-scale outcome."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.9286,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Can demand response meaningfully reduce peak electricity demand and associated emissions?",
+      "question_key": "demand_response_peak",
+      "token_usage": {
+        "cost_usd": 0.024279,
+        "input_tokens": 2143,
+        "output_tokens": 1190,
+        "replayed": false
+      }
+    },
+    "electrolysis_efficiency_cost": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3185007382"
+          ],
+          "text": "A critical review of 15 real-world hydrogen energy storage projects finds that these systems lose between 60% and 85% of the incoming electricity due to conversion and storage losses, yielding a round-trip efficiency of roughly 15% to 40% with current technology."
+        },
+        {
+          "source_ids": [
+            "openalex:W3207784619"
+          ],
+          "text": "A techno-economic review of renewable hydrogen-based systems for stationary power directly evaluates hydrogen round-trip efficiency alongside levelized cost of energy as key metrics, but concludes that significant techno-economic barriers remain for near- and medium-term deployment."
+        },
+        {
+          "source_ids": [
+            "openalex:W3185007382"
+          ],
+          "text": "Despite technical feasibility, hydrogen energy storage systems still require large cost reductions to become commercially attractive, though few alternatives exist for long-term electricity storage at scale."
+        },
+        {
+          "source_ids": [
+            "openalex:W2948526196"
+          ],
+          "text": "Low-temperature water electrolysis is currently the most mature method for carbon-free hydrogen generation, but its costs still need to be reduced to become economical relative to traditional fossil hydrogen sources."
+        },
+        {
+          "source_ids": [
+            "openalex:W2989592648"
+          ],
+          "text": "Among alkaline, polymer electrolyte membrane, and solid oxide electrolysis systems evaluated for coupling with concentrated photovoltaic solar hydrogen production, alkaline water electrolysis is found to be the most mature technology, though the cost of solar hydrogen varies over a very large range across technologies."
+        },
+        {
+          "source_ids": [
+            "arxiv:2406.00665v3"
+          ],
+          "text": "Coupling green hydrogen production with solid direct air capture systems yields an economic improvement of about 10% for PEM electrolyzers and about 20% for alkaline electrolyzers compared to standalone operation."
+        },
+        {
+          "source_ids": [
+            "openalex:W2897299245"
+          ],
+          "text": "In a hybrid battery-hydrogen storage system, the unit electricity cost reaches $0.626/kWh, which is cheaper than a battery-only system at $2.68/kWh, and further utilization of excess stored hydrogen for additional electricity reduces the cost to $0.494/kWh."
+        },
+        {
+          "source_ids": [
+            "openalex:W2965843055"
+          ],
+          "text": "In a Pakistan case study using data envelopment analysis, wind electrolysis and PV electrolysis are found to be among the few fully efficient hydrogen production alternatives out of 11 assessed, based on capital, feedstock, and operation-and-maintenance costs together with CO2 emissions criteria."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.4286,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "What round-trip efficiency and cost does hydrogen production by water electrolysis achieve?",
+      "question_key": "electrolysis_efficiency_cost",
+      "token_usage": {
+        "cost_usd": 0.015918,
+        "input_tokens": 1836,
+        "output_tokens": 694,
         "replayed": false
       }
     },
@@ -123,22 +598,28 @@
         },
         {
           "source_ids": [
-            "openalex:W2789310212",
-            "openalex:W1136021865"
+            "openalex:W1136021865",
+            "openalex:W2789310212"
           ],
-          "text": "However, the emissions benefit of EVs over combustion vehicles is not guaranteed; it depends heavily on the cleanliness of the electricity grid, with the advantage being reduced or eliminated where the grid is fossil-fuel heavy."
+          "text": "However, the emissions benefit of EVs over combustion vehicles is not guaranteed and depends heavily on the cleanliness of the electricity grid; where the grid is fossil-fuel heavy, EV lifecycle emissions are substantially higher."
+        },
+        {
+          "source_ids": [
+            "openalex:W2789310212"
+          ],
+          "text": "EVs reduce emissions and pollution reliably only when a high share of the electricity mix comes from renewable sources."
         },
         {
           "source_ids": [
             "openalex:W1136021865"
           ],
-          "text": "EV lifecycle emissions are dominated by the use phase, and are substantially higher in regions with fossil-fuel-intensive electricity generation."
+          "text": "EV lifecycle emissions are dominated by the use phase, meaning the source of electricity used for charging is a primary determinant of overall lifecycle performance."
         },
         {
           "source_ids": [
             "openalex:W1136021865"
           ],
-          "text": "Battery manufacturing represents a large contributor to EV lifecycle emissions, creating an upfront emissions burden relative to combustion vehicles."
+          "text": "Battery manufacturing is a large contributor to EV lifecycle emissions, creating an upfront emissions burden relative to combustion vehicles."
         },
         {
           "source_ids": [
@@ -150,7 +631,7 @@
           "source_ids": [
             "arxiv:2105.03562v1"
           ],
-          "text": "EVs combined with rooftop solar in urban districts are cost-competitive with gasoline cars and grid electricity, and increase decarbonization potential over time."
+          "text": "EVs combined with rooftop solar in urban districts are cost-competitive with gasoline cars and grid electricity, and they increase decarbonization potential over time."
         }
       ],
       "ceiling": null,
@@ -162,11 +643,427 @@
       "question": "Do electric vehicles cut lifecycle emissions versus combustion?",
       "question_key": "ev_lifecycle_emissions",
       "token_usage": {
-        "cost_usd": 0.010923,
+        "cost_usd": 0.011763,
         "input_tokens": 1496,
-        "output_tokens": 429,
+        "output_tokens": 485,
         "replayed": false
       }
+    },
+    "green_hydrogen_costeffective": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3013534207"
+          ],
+          "text": "Green hydrogen is identified as one of several key supply-side technologies needed, alongside efficiency, carbon capture and storage, and electrification, to decarbonize hard-to-abate global industry."
+        },
+        {
+          "source_ids": [
+            "arxiv:2103.03442v1"
+          ],
+          "text": "Using green hydrogen to supply hard-to-electrify end-use sectors reduces total energy-system cost by 6-14% under deep (96%) decarbonization scenarios."
+        },
+        {
+          "source_ids": [
+            "openalex:W3086632582"
+          ],
+          "text": "Process-integrated green hydrogen electrolysis makes decarbonization of several heavy industrial processes economically viable."
+        },
+        {
+          "source_ids": [
+            "arxiv:2509.10734v1"
+          ],
+          "text": "For heavy-duty transport, a hard-to-electrify sector, adopting hydrogen (rather than hydrogen-derived synthetic fuels) reduces overall decarbonization costs."
+        },
+        {
+          "source_ids": [
+            "openalex:W3171119529"
+          ],
+          "text": "Access to renewable power and hydrogen is described as a prerequisite for decarbonizing transport and industrial sectors while sustaining economic activity in a post-petroleum economy."
+        },
+        {
+          "source_ids": [
+            "openalex:W3135742023"
+          ],
+          "text": "Sector coupling via hydrogen can significantly reduce the overall cost of energy system decarbonization."
+        },
+        {
+          "source_ids": [
+            "arxiv:2406.00665v3"
+          ],
+          "text": "Coupling green hydrogen production with direct air capture improves the economic viability of green hydrogen by roughly 10-20%, compared with deploying either technology alone."
+        },
+        {
+          "source_ids": [
+            "openalex:W2897299245"
+          ],
+          "text": "In a South Australian case study, hybrid battery-hydrogen storage is substantially more cost-competitive than battery-only storage for supporting renewables."
+        },
+        {
+          "source_ids": [
+            "arxiv:2202.02711v1"
+          ],
+          "text": "Green hydrogen production costs are projected to reach cost-parity ($1/kg) with conventional or grid alternatives by 2030-2050, depending on how fast electrolyzer and renewable costs decline."
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.11995v1"
+          ],
+          "text": "Under realistic day-to-day grid operation, green hydrogen's levelised cost is only marginally higher than the theoretical best-case, making it close to cost-optimal in practice."
+        },
+        {
+          "source_ids": [
+            "arxiv:2410.21026v1"
+          ],
+          "text": "Hydrogen fuel-cell road freight vehicles are currently more expensive than diesel but are projected to become cost-competitive as technology advances."
+        },
+        {
+          "source_ids": [
+            "openalex:W3122164608"
+          ],
+          "text": "For heavy-duty road haulage, hydrogen is close to cost-competitiveness with incumbent fuels but is held back by the significant infrastructure investment still required."
+        },
+        {
+          "source_ids": [
+            "openalex:W3192381394"
+          ],
+          "text": "Producing and utilizing low-carbon hydrogen for industrial decarbonization remains logistically challenging and often expensive."
+        },
+        {
+          "source_ids": [
+            "openalex:W3117037508"
+          ],
+          "text": "Green hydrogen still faces many unsolved technical, economic, and geopolitical challenges across its full supply chain, covering generation, transport, and storage, limiting near-term cost-effectiveness."
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.08953v1"
+          ],
+          "text": "Green hydrogen is not the default cost-optimal choice while natural gas remains available; models show blue hydrogen (gas with carbon capture and storage) is preferred until gas becomes scarce or expensive, at which point green hydrogen sharply increases."
+        },
+        {
+          "source_ids": [
+            "openalex:W2897964116"
+          ],
+          "text": "Green hydrogen (via electrolysis) is not the cost-optimal production route in most EU decarbonization scenarios; it dominates only if CO2 underground storage is banned, otherwise gas reforming with carbon capture is preferred."
+        },
+        {
+          "source_ids": [
+            "arxiv:2510.08199v1"
+          ],
+          "text": "Deep industrial decarbonization involving green hydrogen derivatives is technically feasible, but broad domestic subsidies to make green hydrogen-based production cost-competitive are economically unsustainable."
+        },
+        {
+          "source_ids": [
+            "openalex:W3207784619"
+          ],
+          "text": "Renewable hydrogen-based systems for stationary power still face significant unresolved techno-economic barriers to widespread near- and medium-term deployment."
+        },
+        {
+          "source_ids": [
+            "openalex:W2989592648"
+          ],
+          "text": "Solar-based green hydrogen production technologies still require further technological maturation before matching the cost of conventional grid-based hydrogen."
+        },
+        {
+          "source_ids": [
+            "openalex:W2400024430"
+          ],
+          "text": "Photoelectrochemical and photovoltaic-electrolysis renewable hydrogen routes still show a wide cost range relative to conventional hydrogen production, indicating no clear-cut cost advantage yet."
+        },
+        {
+          "source_ids": [
+            "openalex:W2965843055"
+          ],
+          "text": "Only a minority of green hydrogen production pathways, such as wind electrolysis, photovoltaic electrolysis, and biomass gasification, are economically and environmentally efficient; most alternatives evaluated performed poorly."
+        },
+        {
+          "source_ids": [
+            "openalex:W2895303171"
+          ],
+          "text": "Power-to-Methane using green hydrogen only becomes cost-competitive at EU scale under a narrow set of favorable conditions: very high decarbonization targets, no CO2 storage option, and low electrolyzer and methanation capital costs."
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.11995v1"
+          ],
+          "text": "Meeting strict green-hydrogen criteria in real-world operation is difficult; a significant share of production from renewable-grid-connected electrolysis may not qualify as green, and emissions can run up to 60% higher than the ideal case."
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.12974v1"
+          ],
+          "text": "Substantial uncertainty in future hydrogen storage costs and market uptake makes hydrogen's cost-effective role in European decarbonization pathways hard to pin down."
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.11995v1",
+            "openalex:W3192381394",
+            "openalex:W3117037508"
+          ],
+          "text": "There are notable disagreements in the literature: one source finds green hydrogen's levelised cost close to cost-optimal in practice, while others find that producing and utilizing low-carbon hydrogen remains often expensive and that many technical and economic challenges remain unsolved."
+        },
+        {
+          "source_ids": [
+            "openalex:W3086632582",
+            "openalex:W3135742023",
+            "arxiv:2510.08199v1"
+          ],
+          "text": "Similarly, one source finds that process-integrated green hydrogen electrolysis makes heavy industrial decarbonization economically viable and that sector coupling significantly reduces overall decarbonization costs, while another source argues that broad subsidies to achieve cost-competitiveness for green hydrogen-based industrial production are economically unsustainable."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.5455,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is green hydrogen a cost-effective way to decarbonize hard-to-abate sectors?",
+      "question_key": "green_hydrogen_costeffective",
+      "token_usage": {
+        "cost_usd": 0.035742,
+        "input_tokens": 2674,
+        "output_tokens": 1848,
+        "replayed": false
+      }
+    },
+    "grid_battery_storage_cost": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3159184961"
+          ],
+          "text": "There is growing research interest and evidence that battery storage can improve the techno-economic viability of renewable energy systems, though the literature still lacks consistently adequate economic indicators for investment decisions."
+        },
+        {
+          "source_ids": [
+            "openalex:W3116825964"
+          ],
+          "text": "Battery energy storage is identified as one of the most effective technical arrangements for mitigating the reliability and stability impacts of variable renewable integration."
+        },
+        {
+          "source_ids": [
+            "openalex:W2179683481",
+            "openalex:W3116825964"
+          ],
+          "text": "However, one study finds that a low-cost, reliable 100% renewable US grid can be achieved without any stationary batteries at all, using other storage forms such as thermal storage, pumped hydro, and hydrogen, combined with demand response. This directly contradicts the claim that batteries are among the most effective arrangements for renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.13534v1"
+          ],
+          "text": "The Hornsdale Power Reserve battery in South Australia demonstrated real-world technical and financial success providing essential grid services in a high-renewables grid, supporting battery cost-effectiveness in practice."
+        },
+        {
+          "source_ids": [
+            "arxiv:2009.09325v2",
+            "arxiv:2105.13534v1"
+          ],
+          "text": "A separate study qualifies this optimism, finding that battery storage is economically viable today only under strict carbon constraints, and is projected to become cost-effective for renewables integration more broadly by 2050 as costs fall. This stands in tension with the Hornsdale evidence of near-term viability."
+        },
+        {
+          "source_ids": [
+            "arxiv:2007.00486v2"
+          ],
+          "text": "In a real deregulated market (Spain), current battery cycle and wear costs remain the main barrier preventing grid-connected batteries from being profitably utilized for renewables-related arbitrage and flexibility services."
+        },
+        {
+          "source_ids": [
+            "openalex:W2979438566"
+          ],
+          "text": "Current policy, grid-code, and economic barriers still limit wider investment in energy storage for grid services such as fast frequency response, despite technical feasibility."
+        },
+        {
+          "source_ids": [
+            "arxiv:1609.06000v1"
+          ],
+          "text": "Standard LCOE methodology is not directly applicable for assessing battery storage cost-effectiveness; new metrics such as LCOD are needed to meaningfully evaluate whether battery storage is cost-effective for renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2307.09380v1"
+          ],
+          "text": "Optimized sizing and operation of distribution-grid storage delivers overall cost reduction and multiple grid-service benefits alongside renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:1607.06581v1"
+          ],
+          "text": "Sharing a single larger battery storage system among multiple renewable-energy users increases total economic profit by 10% compared to individually-owned small batteries, indicating that shared deployment models improve battery cost-effectiveness."
+        },
+        {
+          "source_ids": [
+            "arxiv:2507.04343v1"
+          ],
+          "text": "A real-world case study finds that a modestly-sized rented battery, using a stacked revenue model, delivers net positive economic savings for a renewable energy community, supporting battery cost-effectiveness at small and community scale."
+        },
+        {
+          "source_ids": [
+            "arxiv:2507.06736v1"
+          ],
+          "text": "In techno-economic optimization of backup power systems, batteries are consistently selected as part of the cost-effective solution across all decarbonization levels studied."
+        },
+        {
+          "source_ids": [
+            "arxiv:2410.15151v1"
+          ],
+          "text": "Modeling Nigeria's future power sector shows that adding grid-scale storage technologies, including batteries, substantially increases renewable energy share and reduces emissions, supporting storage's effectiveness for renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2305.09795v2"
+          ],
+          "text": "No single storage technology, including batteries alone, is uniformly cost-optimal for renewables integration; using a mix of competing storage technologies together is more cost-effective than relying on one technology alone."
+        },
+        {
+          "source_ids": [
+            "openalex:W2897299245"
+          ],
+          "text": "In a South Australian case study, battery-only energy storage was found to be substantially more expensive ($2.68/kWh) than a hybrid battery-hydrogen storage system ($0.626/kWh) for supporting the same renewable generation mix, indicating battery-only storage is not the most cost-effective option."
+        },
+        {
+          "source_ids": [
+            "arxiv:2202.02711v1"
+          ],
+          "text": "Combining hydrogen and battery storage technologies can achieve low-cost, high-renewable-penetration distribution networks, with cost-competitive hydrogen production feasible as early as 2030 under accelerated cost declines."
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.17474v1"
+          ],
+          "text": "Current lithium-ion battery storage technology cannot cost-effectively address multi-day or seasonal renewable variability, implying batteries alone are insufficient for full-scale, long-duration renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2503.23604v4"
+          ],
+          "text": "Relying on storage alone, without any dispatchable backup generation, to achieve very high grid reliability with variable renewables is extremely expensive, with the last 1% of demand driving about 36% of total system cost, implying battery-only storage is not the most cost-effective route to full renewables integration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2012.15371v1"
+          ],
+          "text": "Moderate amounts of electricity storage can support relatively high shares of variable renewables cost-effectively, but achieving very high (near-100%) variable renewable energy shares requires much greater long-term storage, implying diminishing cost-effectiveness of batteries alone at very high renewable penetration."
+        },
+        {
+          "source_ids": [
+            "arxiv:2211.16419v2"
+          ],
+          "text": "Increasing grid interconnection between countries can substitute for a substantial share (about 30%) of the electricity storage otherwise needed for 100% renewable integration, reducing the amount of battery storage that is cost-effective to build."
+        },
+        {
+          "source_ids": [
+            "openalex:W3009884353"
+          ],
+          "text": "Battery storage's value for renewables integration depends strongly on the generation mix context: it is most useful in solar-dominated systems but less relevant where bioenergy or system-friendly renewable layouts already provide flexibility."
+        },
+        {
+          "source_ids": [
+            "openalex:W2954914453"
+          ],
+          "text": "Achieving Europe's 2040 variable-renewable integration targets depends on storage market development and supportive regulation being in place; storage capacity in both power and energy dimensions is a key determining factor."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.7619,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is grid-scale battery storage a cost-effective way to integrate variable renewables?",
+      "question_key": "grid_battery_storage_cost",
+      "token_usage": {
+        "cost_usd": 0.033414,
+        "input_tokens": 2583,
+        "output_tokens": 1711,
+        "replayed": false
+      }
+    },
+    "heatpump_cold_climate": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2309.15837v3"
+          ],
+          "text": "Switching to air-to-air heat pumps in a mid-latitude city (Toulouse) resulted in virtually no local heating-related CO2 emissions, replacing a gas and electric heating mix."
+        },
+        {
+          "source_ids": [
+            "arxiv:2301.04747v1"
+          ],
+          "text": "Transitioning residential heating from natural gas to grid-powered heat pumps in a cold-climate New England city achieves substantial carbon emissions reductions under an optimized rollout strategy."
+        },
+        {
+          "source_ids": [
+            "arxiv:2311.11576v1"
+          ],
+          "text": "A municipal energy system transformation dominated by heat pumps (60% share) can cut overall system emissions by 97% relative to a current gas-heavy baseline."
+        },
+        {
+          "source_ids": [
+            "arxiv:2203.11263v1"
+          ],
+          "text": "In a cold-climate US state (New York), prioritizing heating and vehicle electrification alongside partial (40-70%) low-carbon electricity supply achieves equivalent emissions reductions at lower system cost than pursuing full grid decarbonization with low electrification."
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.16814v3"
+          ],
+          "text": "Accounting for upstream and midstream methane leakage from the gas supply chain makes electrified heat pump heating comparatively more favorable relative to gas heating."
+        },
+        {
+          "source_ids": [
+            "arxiv:2309.15837v3"
+          ],
+          "text": "Heat pump efficiency and emissions benefits are conditional on the local electricity generation mix being low-carbon and on the gas and fossil fuel share of the baseline heating mix."
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.16814v3"
+          ],
+          "text": "Electrifying residential heating with heat pumps in a cold-climate U.S. region substantially increases electricity peak and total demand, requiring complementary efficiency measures to control costs."
+        },
+        {
+          "source_ids": [
+            "arxiv:2505.21516v2"
+          ],
+          "text": "Large-scale electrification of heating with heat pumps in a renewable European power system substantially increases the long-duration storage capacity needed to keep the system reliable, especially during cold spells with low renewable output."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 1.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Do heat pumps cut household emissions in cold climates compared with gas heating?",
+      "question_key": "heatpump_cold_climate",
+      "token_usage": {
+        "cost_usd": 0.013977,
+        "input_tokens": 1679,
+        "output_tokens": 596,
+        "replayed": false
+      }
+    },
+    "hydropower_reservoir_methane": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Is large hydropower genuinely low-carbon once reservoir methane emissions are counted?",
+      "question_key": "hydropower_reservoir_methane",
+      "token_usage": {}
     },
     "nuclear_decarbonization": {
       "abstain_reason": null,
@@ -176,7 +1073,7 @@
           "source_ids": [
             "openalex:W2414188854"
           ],
-          "text": "Several studies conclude that nuclear power is not necessary for deep decarbonization. Deep decarbonization consistent with 2\u00b0C can be achieved primarily through energy efficiency, decarbonized energy carriers, and electrification, without singling out nuclear power as a required component."
+          "text": "Deep decarbonization consistent with 2\u00b0C can be achieved primarily through energy efficiency, decarbonized energy carriers, and electrification, without nuclear power being singled out as necessary."
         },
         {
           "source_ids": [
@@ -192,50 +1089,21 @@
         },
         {
           "source_ids": [
-            "openalex:W2580632453"
+            "openalex:W3204304457"
           ],
-          "text": "Nuclear power fails the full sustainability test and is incompatible with full renewable deployment, making a nuclear-free renewable transition the preferred approach according to one source."
+          "text": "New nuclear capacity is cost-effective only under narrow assumptions, specifically very low cost and build time, no competing technologies, and no interconnector expansion."
+        },
+        {
+          "source_ids": [
+            "arxiv:2302.14515v3"
+          ],
+          "text": "Even under optimistic cost assumptions, the cost-efficient share of nuclear in a fully decarbonized European system is only about 10%, with grid infrastructure, flexible demand, and storage being preferred options."
         },
         {
           "source_ids": [
             "openalex:W2808879560"
           ],
-          "text": "On the other side, nuclear power is described as an important option for a long-term low-carbon energy transition, with greater CO2-reduction potential and lower avoided-CO2 cost than coal with carbon capture and storage."
-        },
-        {
-          "source_ids": [
-            "openalex:W3182143447"
-          ],
-          "text": "Nuclear power is also characterized as playing a key role in decarbonizing the power sector and ensuring reliable electricity supply, at least in the Nigerian context."
-        },
-        {
-          "source_ids": [
-            "openalex:W3182143447",
-            "openalex:W3204304457",
-            "openalex:W2302507476",
-            "openalex:W2580632453"
-          ],
-          "text": "There is a direct disagreement between sources: one affirms nuclear is key for decarbonizing the power sector and reliable supply, while others deny it is necessary, arguing that renewable-based systems can achieve net-zero without new nuclear."
-        },
-        {
-          "source_ids": [
-            "openalex:W2808879560",
-            "openalex:W2580632453"
-          ],
-          "text": "There is also a disagreement between sources on nuclear's value as a low-carbon option: one source affirms nuclear has strong CO2-reduction potential and lower avoided-CO2 cost than coal with CCS, while another denies nuclear passes the full sustainability test and argues it is incompatible with full renewable deployment."
-        },
-        {
-          "source_ids": [
-            "openalex:W2808879560",
-            "openalex:W3204304457"
-          ],
-          "text": "There is a further disagreement on cost-effectiveness: one source affirms nuclear is a valuable long-term low-carbon option, while another finds that a nearly 100% variable-renewable system with no new nuclear is the most cost-effective net-zero design."
-        },
-        {
-          "source_ids": [
-            "openalex:W3204304457"
-          ],
-          "text": "Several qualifications temper both sides of the debate. New nuclear capacity is cost-effective only under narrow assumptions, specifically very low cost and build time, no competing technologies, and no interconnector expansion."
+          "text": "Nuclear power is an important option for a long-term low-carbon energy transition, with greater CO2-reduction potential and lower avoided-CO2 cost than coal with carbon capture and storage."
         },
         {
           "source_ids": [
@@ -245,9 +1113,38 @@
         },
         {
           "source_ids": [
-            "arxiv:2302.14515v3"
+            "openalex:W3182143447"
           ],
-          "text": "Even under optimistic cost assumptions, the cost-efficient share of nuclear in a fully decarbonized European system is only about 10%, with grid infrastructure, flexible demand, and storage being preferred over nuclear expansion."
+          "text": "Nuclear power will play a key role in decarbonizing the power sector and ensuring reliable electricity supply, at least in the Nigerian context."
+        },
+        {
+          "source_ids": [
+            "openalex:W2580632453"
+          ],
+          "text": "Nuclear power fails the full sustainability test and is incompatible with full renewable deployment, making a nuclear-free renewable transition the preferred approach according to one source."
+        },
+        {
+          "source_ids": [
+            "openalex:W3182143447",
+            "openalex:W3204304457",
+            "openalex:W2580632453",
+            "openalex:W2302507476"
+          ],
+          "text": "There is a direct disagreement between sources on whether nuclear is necessary: one source affirms nuclear will play a key role in decarbonizing the power sector, while others find that a nearly 100% renewable system without new nuclear is the most cost-effective net-zero design, that a nuclear-free transition is the best approach, and that deep decarbonization is technically feasible without nuclear."
+        },
+        {
+          "source_ids": [
+            "openalex:W2808879560",
+            "openalex:W2580632453"
+          ],
+          "text": "There is also a disagreement between sources on nuclear's long-term value: one source identifies nuclear as an important low-carbon option with strong CO2-reduction potential, while another finds it fails the full sustainability test and is incompatible with full renewable deployment."
+        },
+        {
+          "source_ids": [
+            "openalex:W3182143447",
+            "openalex:W3204304457"
+          ],
+          "text": "A further disagreement exists between the source affirming nuclear's key role in decarbonization and the source finding that a 100% renewable system without new nuclear is the most cost-effective net-zero design."
         }
       ],
       "ceiling": null,
@@ -259,11 +1156,93 @@
       "question": "Is nuclear power necessary for deep decarbonization?",
       "question_key": "nuclear_decarbonization",
       "token_usage": {
-        "cost_usd": 0.019995,
+        "cost_usd": 0.019545,
         "input_tokens": 1795,
-        "output_tokens": 974,
+        "output_tokens": 944,
         "replayed": false
       }
+    },
+    "nuclear_smr_cost": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2412.15083v2"
+          ],
+          "text": "First-of-a-kind non-light-water reactor costs are estimated at $5,623 to $9,511 per kW, and at those cost levels a 2040 European energy-system model selects zero nuclear capacity."
+        },
+        {
+          "source_ids": [
+            "arxiv:2412.15083v2"
+          ],
+          "text": "Nth-of-a-kind cost projections for non-light-water reactors fall as low as $1,476 per kW, but reactor capacity only becomes cost-competitive once costs drop below roughly $5,000/kW, with a 20% electricity share requiring costs at or below $3,000/kW."
+        },
+        {
+          "source_ids": [
+            "arxiv:2302.14515v3"
+          ],
+          "text": "Even under optimistic assumptions of overnight nuclear construction costs falling to $4,000/kW (2018 USD) with sub-decade build times, the cost-efficient share of nuclear power in a fully decarbonized European electricity system is only around 10%, and nuclear plants must run near 90% capacity factor to be economic, limiting their operational flexibility value."
+        },
+        {
+          "source_ids": [
+            "openalex:W2811485919"
+          ],
+          "text": "A systematic investigation finds no convincing case that a domestic SMR market could develop at scale in the US absent a dramatic change in policy, casting doubt on near-term SMR cost-competitiveness."
+        },
+        {
+          "source_ids": [
+            "openalex:W2811485919"
+          ],
+          "text": "Factory-manufactured light-water SMRs are assessed as the only nuclear option that might be deployed at significant scale in the coming decades in the US, since large light-water reactors face economic pressure and advanced designs are unlikely to be commercialized before midcentury."
+        },
+        {
+          "source_ids": [
+            "openalex:W3015023418"
+          ],
+          "text": "A techno-economic comparison of five hybrid energy system configurations finds the nuclear-renewable micro hybrid energy system, using a micro-modular reactor, to be the most suitable scheme for decarbonization and sustainable energy solutions."
+        },
+        {
+          "source_ids": [
+            "openalex:W3159795242"
+          ],
+          "text": "In a Polish case study, retrofitting a coal-fired power unit with KP-FHR small modular reactors can reduce costs by as much as 35% relative to a greenfield nuclear investment, with a 10-year discounted payback period in the base scenario."
+        },
+        {
+          "source_ids": [
+            "openalex:W3115851651"
+          ],
+          "text": "A separate Polish case study finds that replacing coal boilers with high-temperature SMRs as a retrofit decarbonization strategy can lower upfront capital costs by about 28 to 35% and levelized cost of electricity by 9 to 28% compared to a greenfield SMR installation."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.4,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Are small modular reactors cost-competitive for decarbonization?",
+      "question_key": "nuclear_smr_cost",
+      "token_usage": {
+        "cost_usd": 0.016659,
+        "input_tokens": 1808,
+        "output_tokens": 749,
+        "replayed": false
+      }
+    },
+    "offshore_wind_capacity_factor": {
+      "abstain_reason": "below confidence threshold (no independently corroborated claim)",
+      "abstained": true,
+      "assertions": [],
+      "ceiling": null,
+      "confidence": 0.0,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "What capacity factor can modern offshore wind farms achieve?",
+      "question_key": "offshore_wind_capacity_factor",
+      "token_usage": {}
     },
     "renewable_grid_reliability": {
       "abstain_reason": null,
@@ -274,7 +1253,7 @@
             "arxiv:2211.02196v1",
             "openalex:W2562271248"
           ],
-          "text": "High-renewable grids can maintain reliability, but doing so requires complementary technologies and investments rather than simply adding more intermittent generation."
+          "text": "High-renewable grids can stay reliable, but doing so requires complementary technologies and grid investments rather than simply adding more intermittent generation."
         },
         {
           "source_ids": [
@@ -323,7 +1302,7 @@
             "openalex:W2562271248",
             "arxiv:2208.12966v1"
           ],
-          "text": "There is a notable disagreement between two sources on whether a fully renewable grid is feasible without additional coordination. One source holds that the non-dispatchability of variable renewables poses a grid-management challenge requiring additional coordination, such as nuclear-renewable hybrid systems, to maintain reliable energy services. A second source, by contrast, affirms that with grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated."
+          "text": "There is a notable disagreement in the supplied claims regarding whether a fully renewable grid is feasible without dispatchable backup. One source holds that the non-dispatchability of variable renewables poses a grid-management challenge requiring additional coordination, such as nuclear-renewable hybrid systems, to maintain reliable energy services. A second source, by contrast, affirms that with grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated."
         }
       ],
       "ceiling": null,
@@ -335,9 +1314,326 @@
       "question": "Can high-renewable grids stay reliable despite intermittency?",
       "question_key": "renewable_grid_reliability",
       "token_usage": {
-        "cost_usd": 0.015492,
+        "cost_usd": 0.015552,
         "input_tokens": 1704,
-        "output_tokens": 692,
+        "output_tokens": 696,
+        "replayed": false
+      }
+    },
+    "rooftop_solar_cost_shift": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2412.00874v1"
+          ],
+          "text": "Rooftop PV combined with battery storage lowers individual electric bills and enhances grid resilience for adopting homeowners."
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.03562v1"
+          ],
+          "text": "Rooftop PV combined with EV storage is already cost-competitive with grid electricity for individual adopters, and this advantage grows over time."
+        },
+        {
+          "source_ids": [
+            "arxiv:2410.13330v1"
+          ],
+          "text": "Local energy markets that coordinate prosumers, including rooftop PV owners, lower average energy prices and peak power for the wider system in the large majority of simulated scenarios."
+        },
+        {
+          "source_ids": [
+            "arxiv:2011.05915v1"
+          ],
+          "text": "However, decentralized and autonomous local energy systems are typically associated with high costs, with an average levelized cost of energy of $0.41/kWh, and most studies fail to analyze their impact on the surrounding grid system."
+        },
+        {
+          "source_ids": [
+            "arxiv:2505.14186v1",
+            "arxiv:2502.21306v1"
+          ],
+          "text": "There is a disagreement in the literature on system-level cost impacts: one source finds that prosumer rooftop-solar households that are not incentivized to behave in a system-friendly way force up to 200% more utility-side storage investment than models assume, raising system costs; while another source finds that rooftop-PV prosumer investment and dispatch behavior has only a limited impact on transmission grid congestion."
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.03562v1",
+            "arxiv:2011.05915v1"
+          ],
+          "text": "There is also a disagreement on individual cost-competitiveness versus system cost: one source affirms that rooftop PV with EV storage is already cost-competitive for individual adopters, while another finds that decentralized local energy systems carry high average costs."
+        },
+        {
+          "source_ids": [
+            "arxiv:2210.09690v1"
+          ],
+          "text": "Without careful tariff design, higher-income households adopting distributed technologies such as solar can shift grid costs onto other households, raising fairness concerns."
+        },
+        {
+          "source_ids": [
+            "arxiv:2606.17807v1"
+          ],
+          "text": "Access to PV-battery backup systems during grid failure is concentrated among financially capable households, while poorer households bear unmet demand and rely on worse alternatives."
+        },
+        {
+          "source_ids": [
+            "arxiv:2511.15091v1"
+          ],
+          "text": "Rooftop PV plus EV integration is technically capable of meeting most municipal electricity demand, but social-equity barriers currently restrict its benefits mainly to high-income homeowners."
+        },
+        {
+          "source_ids": [
+            "arxiv:2210.03514v3"
+          ],
+          "text": "Well-designed grid tariffs, specifically peak-based rather than simple volumetric tariffs, can redistribute grid costs so that lower-income and smaller households pay less, addressing cost-shifting concerns."
+        },
+        {
+          "source_ids": [
+            "arxiv:2111.06253v1"
+          ],
+          "text": "Moving to capacity-based grid tariffs instead of volumetric ones reduces cross-subsidization between high-peak-demand consumers and other grid users."
+        },
+        {
+          "source_ids": [
+            "arxiv:2306.13677v3"
+          ],
+          "text": "A dynamic net-metering mechanism can align individual prosumer incentives with maximizing overall community social welfare, avoiding the welfare losses associated with static net metering."
+        },
+        {
+          "source_ids": [
+            "openalex:W3112170350"
+          ],
+          "text": "Poorly managed distribution networks cause rooftop solar and its storage to be ineffectively utilized, undermining its economic benefit unless microgrid technology is added."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.4167,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Does distributed rooftop solar lower total electricity system costs, or shift costs onto non-adopters?",
+      "question_key": "rooftop_solar_cost_shift",
+      "token_usage": {
+        "cost_usd": 0.020715,
+        "input_tokens": 1970,
+        "output_tokens": 987,
+        "replayed": false
+      }
+    },
+    "soil_carbon_durability": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2940358366"
+          ],
+          "text": "Climate-smart agriculture practices such as biochar, cover crops, and conservation tillage measurably increase soil organic carbon content, with biochar producing the largest gain of approximately 39%."
+        },
+        {
+          "source_ids": [
+            "openalex:W2940358366"
+          ],
+          "text": "With appropriate management practices, cropland can become an improved carbon sink for climate mitigation."
+        },
+        {
+          "source_ids": [
+            "openalex:W2766136866"
+          ],
+          "text": "Improved agricultural land management, as part of a broader portfolio of natural climate solutions, can provide a substantial share of cost-effective climate mitigation needed by 2030."
+        },
+        {
+          "source_ids": [
+            "openalex:W3125033083"
+          ],
+          "text": "Land-use sector carbon pricing covering agriculture could mitigate a large volume of emissions by 2050, though most of the estimated mitigation comes from reduced deforestation rather than cropland soil carbon specifically."
+        },
+        {
+          "source_ids": [
+            "openalex:W2969592549"
+          ],
+          "text": "However, soil organic carbon content cannot be easily measured, and the absence of credible measurement, reporting, and verification platforms is a key barrier to scaling up soil carbon sequestration programmes."
+        },
+        {
+          "source_ids": [
+            "openalex:W2969592549"
+          ],
+          "text": "Without reliable measurement, reporting, and verification platforms, investments in soil carbon sequestration could be considered risky."
+        },
+        {
+          "source_ids": [
+            "openalex:W2578219231"
+          ],
+          "text": "It is unclear whether the terrestrial carbon sink, including soils, will endure into the future, since carbon storage capacity is time-dependent rather than fixed."
+        },
+        {
+          "source_ids": [
+            "openalex:W2165380978"
+          ],
+          "text": "Climate extremes such as droughts can disrupt terrestrial carbon storage with lagged effects, threatening the persistence of carbon sinks over time."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.4,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Does agricultural soil carbon sequestration provide durable and verifiable climate mitigation?",
+      "question_key": "soil_carbon_durability",
+      "token_usage": {
+        "cost_usd": 0.012813,
+        "input_tokens": 1606,
+        "output_tokens": 533,
+        "replayed": false
+      }
+    },
+    "solar_pv_lcoe": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2495603812"
+          ],
+          "text": "Utility-scale solar photovoltaic costs have fallen far enough that photovoltaics are already inexpensive, to the point that CSP deployment has been hindered because PV LCOE has fallen below that of concentrated solar power."
+        },
+        {
+          "source_ids": [
+            "openalex:W2913709558"
+          ],
+          "text": "DOE's 2030 solar cost targets aim to make solar PV one of the lowest-cost sources of new electricity in the United States, reflecting continued steep cost reduction."
+        },
+        {
+          "source_ids": [
+            "arxiv:2202.02711v1"
+          ],
+          "text": "With accelerated cost declines, utility PV and electrolyzer costs could fall enough to reach $1/kg H2 production by 2030, implying continued steep PV cost reduction."
+        },
+        {
+          "source_ids": [
+            "openalex:W2178397946"
+          ],
+          "text": "A solar-powered EV charging station case study in Shenzhen found a levelized cost of energy of about $0.098/kWh for the combined PV charging system, illustrating how low PV-based electricity costs have become in some applications."
+        },
+        {
+          "source_ids": [
+            "openalex:W1807119897",
+            "openalex:W2495603812"
+          ],
+          "text": "There is a disagreement between sources on the projected 2040 LCOE for utility-scale photovoltaics: one experience-curve analysis projects a 2040 LCOE of about 104 EUR2012/MWh for utility-scale PV, which would be higher than projected costs for concentrated solar power (68 EUR/MWh) and offshore wind (82 EUR/MWh); however, another source indicates that PV costs have already fallen below those of CSP, contradicting the notion that CSP would be cheaper than PV by 2040."
+        },
+        {
+          "source_ids": [
+            "arxiv:2212.12742v2"
+          ],
+          "text": "Average levelized costs of electricity for 100% renewable off-grid energy systems, which include solar PV as a key component, fell about 9% annually from 2016 to 2021, dropping from $0.54/kWh to $0.29/kWh."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.25,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "How far has the levelized cost of utility-scale solar photovoltaic power fallen?",
+      "question_key": "solar_pv_lcoe",
+      "token_usage": {
+        "cost_usd": 0.014706,
+        "input_tokens": 1872,
+        "output_tokens": 606,
+        "replayed": false
+      }
+    },
+    "wind_backup_emissions": {
+      "abstain_reason": null,
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2801445318"
+          ],
+          "text": "Empirical evidence shows that increased wind generation, interacting with low natural gas prices, has substantially displaced coal generation and reduced emissions in the US since 2007."
+        },
+        {
+          "source_ids": [
+            "openalex:W3213381297"
+          ],
+          "text": "An increasing wind and solar electricity generation share is associated with lower carbon intensity in both the short and long run."
+        },
+        {
+          "source_ids": [
+            "openalex:W2965298075"
+          ],
+          "text": "Adding wind and solar without energy storage still achieves large net CO2 reductions, for example approximately 72% in California and 54% in Texas, despite curtailment losses."
+        },
+        {
+          "source_ids": [
+            "arxiv:2502.15958v3"
+          ],
+          "text": "Expanding wind and solar generation combined with strategic storage substantially reduces CO2 emissions in the ERCOT (Texas) grid."
+        },
+        {
+          "source_ids": [
+            "openalex:W2965298075"
+          ],
+          "text": "Energy storage substantially increases the net emissions reductions achievable from the same renewable buildout by cutting curtailment."
+        },
+        {
+          "source_ids": [
+            "arxiv:2211.16419v2"
+          ],
+          "text": "Geographic balancing of wind resources across interconnected countries substantially reduces the storage and backup capacity needed to reach a 100% renewable power sector."
+        },
+        {
+          "source_ids": [
+            "openalex:W3105300167"
+          ],
+          "text": "Interconnecting national power systems reduces both system costs and carbon-equivalent emissions relative to countries balancing wind in isolation."
+        },
+        {
+          "source_ids": [
+            "openalex:W2783719745"
+          ],
+          "text": "Natural wind variability, not the addition of renewable capacity itself, is a major driver of backup and redispatch cost swings, showing that backup needs fluctuate independently of wind capacity growth."
+        },
+        {
+          "source_ids": [
+            "openalex:W2619397538"
+          ],
+          "text": "Climate change is projected to modestly increase, by up to 7%, the backup energy needed to complement a wind-heavy European grid by the end of the century."
+        },
+        {
+          "source_ids": [
+            "arxiv:2503.23604v4"
+          ],
+          "text": "Reliably serving demand with a wind, solar, and storage-only mix requires costly backup capacity to cover rare extreme-weather shortfalls, and even small dispatchable backup additions cut costs drastically."
+        },
+        {
+          "source_ids": [
+            "openalex:W2517073011"
+          ],
+          "text": "At high penetration rates, the costs of wind power, including backup-generation and grid-stability needs, likely exceed its benefits, according to one critical analysis."
+        },
+        {
+          "source_ids": [
+            "openalex:W2723344177"
+          ],
+          "text": "A prominent claim that the US grid can reach 100% wind-water-solar reliably and cheaply has been contested on the grounds that it rests on invalid modeling and implausible assumptions."
+        }
+      ],
+      "ceiling": null,
+      "confidence": 0.5,
+      "dropped_assertions": 0,
+      "mode": "component",
+      "model": "claude-sonnet-4-6",
+      "prompt_version": "generate-v2",
+      "question": "Does large-scale wind power reduce net emissions once backup generation and curtailment are accounted for?",
+      "question_key": "wind_backup_emissions",
+      "token_usage": {
+        "cost_usd": 0.017166,
+        "input_tokens": 1792,
+        "output_tokens": 786,
         "replayed": false
       }
     }

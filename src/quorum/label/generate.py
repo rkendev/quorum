@@ -84,9 +84,13 @@ def generate_worksheets(
     candidates_path: Path = CORE_CANDIDATES_PATH,
     snapshot_path: Path = SNAPSHOT_PATH,
     out_dir: Path = WORKSHEETS_DIR,
-) -> list[Path]:
-    """Write one worksheet per contested question. Returns the written paths,
-    sorted by question_id. Raises if a candidate source_id is missing from the
+) -> tuple[list[Path], list[Path]]:
+    """Write one empty worksheet per contested question. Returns (written, skipped)
+    paths, each sorted by question_id.
+
+    Non-destructive: a question whose worksheet file already exists is skipped, so a
+    re-run never overwrites a worksheet a labeler has filled in. To regenerate one,
+    delete its file first. Raises if a candidate source_id is missing from the
     snapshot (the snapshot test guards this, but the generator fails loud too)."""
     snapshot = {row.source_id: row for row in load_snapshot(snapshot_path)}
     candidates = _load_candidates(candidates_path)
@@ -98,7 +102,12 @@ def generate_worksheets(
     out_dir.mkdir(parents=True, exist_ok=True)
 
     written: list[Path] = []
+    skipped: list[Path] = []
     for question_id in sorted(grouped):
+        path = out_dir / f"{question_id}.yaml"
+        if path.exists():
+            skipped.append(path)
+            continue
         bucket = grouped[question_id]
         cands = [
             {"source_id": c["source_id"], "title": snapshot[c["source_id"]].title}
@@ -111,7 +120,6 @@ def generate_worksheets(
         # Defensive: a worksheet that does not round-trip through the YAML parser is
         # a generator bug, not something to ship.
         yaml.safe_load(text)
-        path = out_dir / f"{question_id}.yaml"
         path.write_text(text, encoding="utf-8")
         written.append(path)
-    return written
+    return written, skipped

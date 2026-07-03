@@ -31,10 +31,12 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.do_generate:
-        written = generate_worksheets()
+        written, skipped = generate_worksheets()
         for path in written:
             print(f"wrote {path}")
-        print(f"generated {len(written)} worksheets")
+        for path in skipped:
+            print(f"skipped (exists) {path}")
+        print(f"generated {len(written)} worksheets, skipped {len(skipped)} existing")
         return 0
 
     result = import_worksheets()

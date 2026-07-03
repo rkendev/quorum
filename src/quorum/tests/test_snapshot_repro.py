@@ -19,6 +19,8 @@ from quorum.db.models import Chunk, Document, Embedding
 from quorum.db.session import make_engine, make_sessionmaker
 from quorum.ingest import pipeline, snapshot
 
+from .db_guard import guard_test_db
+
 pytestmark = pytest.mark.skipif(
     not os.environ.get("DATABASE_URL"), reason="DATABASE_URL not set; reproducibility test skipped"
 )
@@ -43,6 +45,7 @@ def clean_db():
     engine = make_engine()
     Session_ = make_sessionmaker(engine)
     with Session_() as s:
+        guard_test_db(s)
         s.execute(delete(Document))
         s.commit()
     yield Session_

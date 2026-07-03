@@ -11,9 +11,11 @@ import json
 from pathlib import Path
 
 from quorum.eval import harness
+from quorum.reasoning import metrics as reasoning_metrics
 
 REAL_RETRIEVAL = harness.RETRIEVAL_ARTIFACT
 REAL_REASONING = harness.REASONING_ARTIFACT
+REAL_GENERATION = harness.GENERATION_ARTIFACT
 REAL_SNAPSHOT = harness.SNAPSHOT_MANIFEST
 REAL_THRESHOLDS = harness.THRESHOLDS_PATH
 
@@ -77,6 +79,87 @@ def test_gated_floor_fails_just_below(tmp_path):
     assert abs(row.value - 1 / 3) < 1e-9
     assert row.value < row.floor
     assert row.passed is False
+
+
+# --- below-floor gate tests for the three v1.1 flips ----------------------
+# Each newly gated metric (contradiction_recall, abstention_correctness,
+# confidence_rank_spearman) gets a planted sub-floor value and must fail the
+# gate. The committed artifacts are never mutated; regressions live on a copy.
+
+
+def _gated_row(report, key):
+    return next(r for r in report["metrics"] if r.key == key)
+
+
+def test_gated_floor_fails_contradiction_recall():
+    # Flip every detection to `agrees`: no gold contradict pair is flagged, so
+    # contradiction_recall collapses to 0.0, well below the 0.35 floor.
+    thresholds = harness.load_thresholds()
+    retrieval = json.loads(REAL_RETRIEVAL.read_text(encoding="utf-8"))
+    reasoning = json.loads(REAL_REASONING.read_text(encoding="utf-8"))
+    planted = copy.deepcopy(reasoning)
+    for d in planted["detections"]:
+        d["verdict"] = "agrees"
+
+    report = harness.build_report(retrieval, planted, thresholds)
+    row = _gated_row(report, "contradiction_recall")
+    assert row.status == "gated"
+    assert row.value < row.floor
+    assert row.passed is False
+    # Committed reasoning artifact untouched.
+    assert json.loads(REAL_REASONING.read_text(encoding="utf-8")) == reasoning
+
+
+def test_gated_floor_fails_abstention_correctness():
+    # Flip two questions that abstain correctly (carbon_tax, battery) to answer:
+    # accuracy drops 23/25 -> 21/25 = 0.84, just below the 0.85 floor.
+    thresholds = harness.load_thresholds()
+    retrieval = json.loads(REAL_RETRIEVAL.read_text(encoding="utf-8"))
+    reasoning = json.loads(REAL_REASONING.read_text(encoding="utf-8"))
+    generation = json.loads(REAL_GENERATION.read_text(encoding="utf-8"))
+    planted = copy.deepcopy(generation)
+    for qk in ("carbon_tax_effectiveness", "battery_cost_learning_rate"):
+        planted["component"][qk]["abstained"] = False
+
+    report = harness.build_report(retrieval, reasoning, thresholds, planted)
+    row = _gated_row(report, "abstention_correctness")
+    assert row.status == "gated"
+    assert abs(row.value - 0.84) < 1e-9
+    assert row.value < row.floor
+    assert row.passed is False
+    assert json.loads(REAL_GENERATION.read_text(encoding="utf-8")) == generation
+
+
+def test_gated_floor_fails_confidence_rank_spearman(monkeypatch):
+    # Force every per-question Spearman to 0.0: the mean falls to 0.0, below the
+    # 0.10 floor. Monkeypatching the closed-form scorer is the cleanest way to
+    # plant a sub-floor rank correlation without hand-crafting rankings.
+    monkeypatch.setattr(reasoning_metrics, "spearman", lambda pred, gold: 0.0)
+    thresholds = harness.load_thresholds()
+    retrieval = json.loads(REAL_RETRIEVAL.read_text(encoding="utf-8"))
+    reasoning = json.loads(REAL_REASONING.read_text(encoding="utf-8"))
+
+    report = harness.build_report(retrieval, reasoning, thresholds)
+    row = _gated_row(report, "confidence_rank_spearman")
+    assert row.status == "gated"
+    assert row.value < row.floor
+    assert row.passed is False
+
+
+def test_confidence_rank_flip_criterion_both_branches():
+    # The conditional flip criterion (n >= 15 rankable questions AND bootstrap
+    # 90% CI half-width <= 0.15) is exercised in both directions.
+    reasoning = json.loads(REAL_REASONING.read_text(encoding="utf-8"))
+    conf = harness.score_outputs(reasoning)["confidence_rank"]
+    # Branch A (met): the committed artifact clears both arms of the criterion.
+    assert conf["rankable_n"] >= 15
+    assert conf["spearman_ci90_half_width"] <= 0.15
+    # Branch B (not met): a high-variance signal widens the CI past the bar, so
+    # the criterion would keep the metric report-only.
+    noisy = [1.0, -1.0] * 9
+    ci = reasoning_metrics.bootstrap_mean_ci(noisy, confidence=0.90)
+    assert ci["n"] >= 15
+    assert ci["half_width"] > 0.15
 
 
 # --- gate FAILS on staleness ----------------------------------------------

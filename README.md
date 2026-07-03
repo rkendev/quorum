@@ -37,20 +37,26 @@ curl -s -X POST https://quorum.85-215-55-99.sslip.io/answer \
 Recomputed from committed artifacts by `make eval`. Each number carries its caveat;
 none is presented as more than it is.
 
+Recomputed over the v1.1 gold set: 25 questions and 184 adversarial pairs, up from
+5 and 49. The expansion turned three canary-thin numbers into real, and weaker,
+measurements, and flipped them from report-only to gated. Where a number fell, that
+is the metric starting to discriminate, not a regression.
+
 | Metric | Value | What it means, and its caveat |
 | --- | --- | --- |
-| context-recall@10 | 0.509 | Fraction of gold-relevant sources retrieved in the top 10. The gold is thin at 5 questions, so this is directional. |
-| citation-coverage | 1.000 | Every assertion in a cited answer resolves to a real retrieved source id. This is source-resolution, not faithfulness: it checks that the citation points at a real source, not that the source supports the claim. The faithfulness judge is v1.1 and is not the scored metric here. |
-| confidence-rank | 0.455 | Spearman correlation between the code-computed confidence and the gold ranking. Small-n and directional, not a strong signal. |
-| contradiction-recall | 1.000 | The confident gold contradictions are all flagged, with both source ids kept. Measured on 4 confident pairs, so it is a canary, not a broad score. |
-| abstention-correctness | 1.000 | The system abstains exactly when it should over the gold set (the carbon-tax question abstains). 5 questions, directional. |
+| context-recall@10 | 0.5194 | Fraction of gold-relevant sources retrieved in the top 10, meaned over the 20 questions that have gold sources (the 5 structural-abstention questions have none and score NaN, not 0). Gated. |
+| citation-coverage | 1.000 | Every assertion in a cited answer resolves to a real retrieved source id. This is source-resolution, not faithfulness: it checks that the citation points at a real source, not that the source supports the claim. The faithfulness judge is v1.1 and is not the scored metric here. Gated. |
+| confidence-rank | 0.1872 | Spearman correlation between the code-computed confidence and the gold ranking, over 18 rankable questions. The old 0.455 was a 4-question directional number; 0.1872 (bootstrap 90% CI [0.0699, 0.2991], excluding zero) is the honest weak-but-positive replacement. Tuning the confidence formula to lift it is named future work, not done here. Gated. |
+| contradiction-recall | 0.4167 | Fraction of confident gold contradictions flagged with both source ids kept. The old 1.000 was 4 already-caught pairs; over 23 confident positives the metric discriminates again, and a value below 1.000 is the healthy outcome. Gated. |
+| abstention-correctness | 0.92 | The system abstains where the gold says it should, 23 of 25. The 2 misses are documented false-abstentions (hydropower-reservoir-methane, offshore-wind-capacity-factor): the frozen confidence formula abstains where the blind labels carry a cross-source agreement, a real limitation held honestly in the baseline. Gated. |
 
 Two honesty notes. The eval-gate (`make eval-gate`) is forward-looking regression
 protection: it is green-by-construction on the frozen artifacts and bites when the
 scorer code, the confidence formula, the gold, or the artifacts change. It is not a
-current-quality score. And the gold set is small (5 questions, 4 confident
-contradiction pairs), so several metrics above are directional rather than
-conclusive.
+current-quality score. And the confidence-rank and contradiction-recall numbers,
+though now measured on real gold rather than a canary, are weak-but-honest signals,
+not strong ones; lifting them is future work. See docs/EVALUATION.md (v1.1) and
+docs/adr/ADR-0010 for the expansion protocol and the gate flips.
 
 ## Architecture
 

@@ -1,0 +1,383 @@
+question_id: green_hydrogen_costeffective
+question: "Is green hydrogen a cost-effective way to decarbonize hard-to-abate sectors?"
+candidates:
+  - source_id: arxiv:2202.02711v1
+    title: "Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution Networks"
+    abstract: |
+      Models a distribution-system operator producing green H2 via electrolysis at very high PV
+      penetration, minimizing total investment/operation cost. Sensitivity analysis shows H2 could
+      be produced at $1/kg with the same price as grid electricity by 2050 under conservative cost
+      estimates, or by 2030 with accelerated cost declines.
+    claims:
+      - claim_id: gh1
+        claim_text: "Green hydrogen production costs are projected to reach cost-parity ($1/kg) with conventional/grid alternatives by 2030-2050, depending on how fast electrolyzer/renewable costs decline."
+        polarity: qualifies
+  - source_id: arxiv:2510.08199v1
+    title: "Pursuing decarbonization and competitiveness: a narrow corridor for European green industrial transformation"
+    abstract: |
+      PyPSA-Eur based analysis of European industrial decarbonization (steel, cement, methanol,
+      ammonia, chemicals). Finds deep industrial decarbonization is technically feasible via
+      electrification; imports of green intermediates (including hydrogen-derived products) can
+      lower costs while preserving jobs, but broad subsidies for domestic green production are
+      economically unsustainable.
+    claims:
+      - claim_id: gh2
+        claim_text: "Deep industrial decarbonization involving green hydrogen derivatives is technically feasible, but broad domestic subsidies to make green hydrogen-based production cost-competitive are economically unsustainable."
+        polarity: qualifies
+  - source_id: openalex:W3192381394
+    title: "Industrial decarbonization via hydrogen: A critical and systematic review of developments, socio-technical systems and policy options"
+    abstract: |
+      Reviews hydrogen's potential for hard-to-decarbonize industries (steel, cement, chemicals).
+      Despite hydrogen's abundance and potential, isolating and utilizing low/zero-carbon hydrogen
+      for industrial decarbonization remains logistically challenging and, in many cases, expensive.
+    claims:
+      - claim_id: gh3
+        claim_text: "Producing and utilizing low-carbon hydrogen for industrial decarbonization remains logistically challenging and often expensive."
+        polarity: denies
+  - source_id: arxiv:2406.00665v3
+    title: "Integrating solid direct air capture systems with green hydrogen production: Economic synergy of sector coupling"
+    abstract: |
+      Assesses economic viability of PEM vs. alkaline electrolyzers when green hydrogen production
+      is coupled with solid direct air capture. Finds combining green H2 production with DAC yields
+      significant economic advantages: ~10% cost improvement for PEM electrolyzers and ~20% for
+      alkaline electrolyzers versus standalone deployment.
+    claims:
+      - claim_id: gh4
+        claim_text: "Coupling green hydrogen production with direct air capture (sector coupling) improves the economic viability of green hydrogen by roughly 10-20%, versus deploying either technology alone."
+        polarity: affirms
+  - source_id: arxiv:2404.11995v1
+    title: "Cost and CO2 emissions co-optimisation of green hydrogen production in a grid-connected renewable energy system"
+    abstract: |
+      Introduces a long-term planner for day-to-day green hydrogen production in a grid-connected
+      renewable plant. Under realistic (non-full-foresight) operation, the levelised cost of
+      hydrogen is only marginally higher than the theoretical full-foresight case, though a
+      significant share of output may not meet strict green-hydrogen criteria and CO2 emissions can
+      be up to 60% higher than the ideal case.
+    claims:
+      - claim_id: gh5
+        claim_text: "Under realistic day-to-day grid operation, green hydrogen's levelised cost is only marginally higher than the theoretical best-case, making it close to cost-optimal in practice."
+        polarity: qualifies
+      - claim_id: gh6
+        claim_text: "Meeting strict green-hydrogen criteria in real-world operation is difficult; a significant share of production from renewable-grid-connected electrolysis may not qualify as green while emissions run up to 60% higher than ideal."
+        polarity: qualifies
+  - source_id: openalex:W3135742023
+    title: "Sector coupling via hydrogen to lower the cost of energy system decarbonization"
+    abstract: |
+      Sector coupling via H2 could significantly reduce the cost of energy system decarbonization
+      by providing extra flexibility for variable renewable energy integration.
+    claims:
+      - claim_id: gh7
+        claim_text: "Sector coupling via hydrogen can significantly reduce the overall cost of energy system decarbonization."
+        polarity: affirms
+  - source_id: openalex:W3086632582
+    title: "Process Integration of Green Hydrogen: Decarbonization of Chemical Industries"
+    abstract: |
+      Investigates process integration of green hydrogen electrolysis into heavy industrial
+      processes (ferric iron reduction, waste incineration, biomass gasification, pulp production,
+      biogas upgrading, calcination). Finds fully integrated electrolysis promotes economic
+      feasibility and viability of decarbonized industrial processes.
+    claims:
+      - claim_id: gh8
+        claim_text: "Process-integrated green hydrogen electrolysis makes decarbonization of several heavy industrial processes economically viable."
+        polarity: affirms
+  - source_id: arxiv:2507.06736v1
+    title: "Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic optimization"
+    abstract: |
+      Evaluates 27 clean backup power technologies (including hydrogen fuel cells) to replace diesel
+      generators. Ammonia generators and hydrogen fuel cells combined with iron-air batteries emerge
+      as cost-effective for facility-level backup power, though deep decarbonization levels overall
+      incur higher costs.
+    claims: []          # Off-topic: about facility-level emergency backup power system choice, not hard-to-abate industrial sector decarbonization via green hydrogen specifically.
+  - source_id: arxiv:2509.10734v1
+    title: "Multi-sectoral Impacts of H2 and Synthetic Fuels Adoption for Heavy-duty Transportation Decarbonization"
+    abstract: |
+      Compares hydrogen vs. synthetic liquid fuels for decarbonizing heavy-duty vehicles (a
+      hard-to-electrify sector) in Western Europe. Finds H2-fueled HDVs reduce overall
+      decarbonization costs and fossil-liquid demand relative to synthetic-fuel adoption, though
+      synthetic fuels reduce the need for hydrogen infrastructure investment trade-offs differently.
+    claims:
+      - claim_id: gh9
+        claim_text: "For heavy-duty transport, a hard-to-electrify sector, adopting hydrogen (versus hydrogen-derived synthetic fuels) reduces overall decarbonization costs."
+        polarity: affirms
+  - source_id: openalex:W3207784619
+    title: "Challenges and prospects of renewable hydrogen-based strategies for full decarbonization of stationary power applications"
+    abstract: |
+      Reviews the state of the art and evolution of renewable hydrogen-based systems (RHS) for
+      power-to-power stationary applications. Evaluates techno-economic parameters (LCOE, roundtrip
+      efficiency, loss-of-power-supply probability) and finds future techno-economic barriers and
+      challenges remain for short/medium-term deployment.
+    claims:
+      - claim_id: gh10
+        claim_text: "Renewable hydrogen-based systems for stationary power still face significant unresolved techno-economic barriers to widespread near/medium-term deployment."
+        polarity: denies
+  - source_id: arxiv:2308.16814v3
+    title: "Cost-effective Planning of Decarbonized Power-Gas Infrastructure to Meet the Challenges of Heating Electrification"
+    abstract: |
+      Models building-heat electrification's impact on co-optimized power-gas infrastructure in
+      New England. Focuses on electrification and demand-side measures, not on green hydrogen's
+      cost-effectiveness for hard-to-abate sectors specifically.
+    claims: []          # Off-topic: about building heat electrification and power-gas infrastructure planning, not green hydrogen's cost-effectiveness for hard-to-abate sectors.
+  - source_id: arxiv:2103.03442v1
+    title: "Sector coupling via hydrogen to lower the cost of energy system decarbonization"
+    abstract: |
+      Co-optimizes power/H2/transport infrastructure for the U.S. Northeast. Finds sector coupling
+      via power-to-H2 (P2G, supplying H2 to other end-use sectors) is more valuable than
+      power-to-gas-to-power routes, reducing total system cost by 6-14% under 96% decarbonization
+      scenarios, with cost/emission savings increasing as H2 demand from other end-uses grows.
+    claims:
+      - claim_id: gh11
+        claim_text: "Using green hydrogen to supply hard-to-electrify end-use sectors (beyond just grid storage) reduces total energy-system cost by 6-14% under deep (96%) decarbonization scenarios."
+        polarity: affirms
+  - source_id: arxiv:2112.07247v3
+    title: "30.000 ways to reach 55% decarbonization of the European electricity sector"
+    abstract: |
+      Explores 30,000 effort-sharing scenarios for a 55% EU electricity decarbonization target,
+      finding large inequalities in abatement costs across member states with poorer countries
+      facing higher costs.
+    claims: []          # Off-topic: about cross-country electricity-sector effort-sharing and abatement cost distribution, not green hydrogen or hard-to-abate sectors.
+  - source_id: arxiv:2301.07997v1
+    title: "From prosumer to flexumer: Case study on the value of flexibility in decarbonizing the multi-energy system of a manufacturing company"
+    abstract: |
+      Case study of a German beverage company's multi-energy system (including hydrogen storage)
+      finds demand flexibility reduces decarbonization costs by 19-80% depending on prices; general
+      flexibility-value study, not specifically evaluating green hydrogen's cost-effectiveness for
+      hard-to-abate sectors.
+    claims: []          # Off-topic: general flexibility-value case study for one manufacturing facility, not an assessment of green hydrogen cost-effectiveness for hard-to-abate sectors broadly.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      Finds prioritizing electrification with 40-70% low-carbon electricity achieves equivalent
+      emissions cuts at lower grid cost than pursuing complete grid decarbonization, in New York.
+    claims: []          # Off-topic: electrification vs. grid decarbonization cost trade-offs in New York State, not green hydrogen for hard-to-abate sectors.
+  - source_id: openalex:W2965843055
+    title: "Economic Viability and Environmental Efficiency Analysis of Hydrogen Production Processes for the Decarbonization of Energy Systems"
+    abstract: |
+      Uses DEA/AHP/TOPSIS to rank 11 hydrogen production alternatives for Pakistan on cost, CO2 and
+      efficiency criteria. Finds wind electrolysis, PV electrolysis, and biomass gasification are
+      fully efficient/sustainable options, while the remaining eight (including some renewable
+      routes) score poorly on economic/environmental efficiency.
+    claims:
+      - claim_id: gh12
+        claim_text: "Only a minority of green hydrogen production pathways (e.g. wind electrolysis, PV electrolysis, biomass gasification) are economically and environmentally efficient; most alternatives evaluated performed poorly."
+        polarity: qualifies
+  - source_id: openalex:W3105300167
+    title: "Assessing the need for flexibility technologies in decarbonized power systems: A new model applied to Central Europe"
+    abstract: |
+      Central European case study finds low-carbon generation, batteries, and power-to-gas
+      (including hydrogen pathways) are cost-efficient by 2050; onshore wind is prioritized over
+      solar due to lower storage needs, and interconnection reduces system costs and emissions.
+    claims: []          # Off-topic: general Central European power-system flexibility/interconnection cost study; power-to-gas is a minor element, not a claim about green hydrogen's cost-effectiveness for hard-to-abate sectors specifically.
+  - source_id: arxiv:2509.08279v1
+    title: "Decarbonizing Basic Chemicals Production in North America, Europe, Middle East, and China: a Scenario Modeling Study"
+    abstract: |
+      Models decarbonization pathways for basic chemicals (olefins, aromatics, methanol, ammonia,
+      chlor-alkali) via scenario analysis of corporate investment decisions across 2,600+ facilities.
+      Finds deep decarbonization requires capital spending exceeding historical levels by >$1
+      trillion cumulatively; does not focus specifically on green hydrogen as the decarbonization lever.
+    claims: []          # Off-topic: general chemicals-sector investment/timeline modeling; does not isolate green hydrogen's cost-effectiveness specifically.
+  - source_id: openalex:W2895303171
+    title: "Potential of Power-to-Methane in the EU energy transition to a low carbon system using cost optimization"
+    abstract: |
+      Studies Power-to-Methane (using green hydrogen as feedstock) in the EU's 2050 energy
+      transition. Finds PtM only becomes attractive under strict conditions (95% CO2 reduction, no
+      CO2 underground storage, low CAPEX); annual PtM costs are modest relative to EU GDP but
+      capacity deployment is highly sensitive to policy/technology assumptions.
+    claims:
+      - claim_id: gh13
+        claim_text: "Power-to-Methane using green hydrogen only becomes cost-competitive at EU scale under a narrow set of favorable conditions (very high decarbonization targets, no CO2 storage option, and low electrolyzer/methanation capital costs)."
+        polarity: qualifies
+  - source_id: openalex:W3013534207
+    title: "Technologies and policies to decarbonize global industry: Review and assessment of mitigation drivers through 2070"
+    abstract: |
+      Broad review of technologies/policies to decarbonize global industry. Identifies zero-carbon
+      hydrogen as a key supply-side technology (heat source and chemical feedstock) for hard-to-abate
+      sectors like cement, steel, and chemicals, alongside energy efficiency, carbon capture, and
+      electrification.
+    claims:
+      - claim_id: gh14
+        claim_text: "Zero-carbon hydrogen is identified as one of several key supply-side technologies needed (alongside efficiency, CCS, and electrification) to decarbonize hard-to-abate global industry."
+        polarity: affirms
+  - source_id: openalex:W3122164608
+    title: "Decarbonising ships, planes and trucks: An analysis of suitable low-carbon fuels for the maritime, aviation and haulage sectors"
+    abstract: |
+      Reviews low-carbon energy carriers (electricity, biofuels, hydrogen, electrofuels) for
+      maritime, aviation, and haulage. Finds hydrogen is "close to competitiveness" for haulage but
+      requires significant infrastructure; battery electric trucks reduce payload/range versus
+      diesel, and shipping/aviation lean toward ammonia, methanol, or power-to-liquid fuels rather
+      than direct hydrogen.
+    claims:
+      - claim_id: gh15
+        claim_text: "For heavy-duty road haulage, hydrogen is close to cost-competitiveness with incumbent fuels but is held back by the significant infrastructure investment still required."
+        polarity: qualifies
+  - source_id: arxiv:2308.08953v1
+    title: "Decarbonizing the European energy system in the absence of Russian gas: Hydrogen uptake and carbon capture developments in the power, heat and industry sectors"
+    abstract: |
+      Models European decarbonization to 2060 without Russian gas. Finds hydrogen production mostly
+      relies on natural-gas-with-CCS (blue hydrogen) until natural gas becomes scarce/costly, at
+      which point green hydrogen production increases sharply; CCS and hydrogen are both pivotal but
+      green hydrogen is not the default cheapest route while gas remains available.
+    claims:
+      - claim_id: gh16
+        claim_text: "Green hydrogen is not the default cost-optimal choice while natural gas remains available; models show blue (gas+CCS) hydrogen is preferred until gas becomes scarce or expensive, at which point green hydrogen sharply increases."
+        polarity: denies
+  - source_id: openalex:W3171119529
+    title: "The role of hydrogen in the transition from a petroleum economy to a low-carbon society"
+    abstract: |
+      Analyzes Norway's decarbonization pathway to 2050 as petroleum exports phase out. Concludes
+      access to renewable power and hydrogen are prerequisites for decarbonizing transport and
+      industrial sectors, and hydrogen is key to maintaining a high level of economic activity.
+    claims:
+      - claim_id: gh17
+        claim_text: "Access to renewable power and hydrogen is described as a prerequisite for decarbonizing transport and industrial sectors while sustaining economic activity in a post-petroleum economy."
+        polarity: affirms
+  - source_id: openalex:W3213381297
+    title: "Assessing Hybrid Solar-Wind Potential for Industrial Decarbonization Strategies: Global Shift to Green Development"
+    abstract: |
+      Panel-data analysis finds increasing wind/solar electricity share reduces carbon intensity in
+      the short and long run; does not isolate green hydrogen specifically as the mechanism.
+    claims: []          # Off-topic: examines wind/solar electricity share and carbon intensity broadly, not green hydrogen's cost-effectiveness for hard-to-abate sectors.
+  - source_id: arxiv:2302.08987v3
+    title: "Firm-level supply chains to minimize unemployment and economic losses in rapid decarbonization scenarios"
+    abstract: |
+      Analyzes Hungary's firm-level production network to design decarbonization strategies that
+      minimize job/output losses; general macro decarbonization strategy paper, not about hydrogen.
+    claims: []          # Off-topic: firm-level decarbonization strategy/employment-loss modeling for Hungary, unrelated to green hydrogen cost-effectiveness.
+  - source_id: openalex:W3139228263
+    title: "Enabling energy system transition toward decarbonization in Japan through energy service demand reduction"
+    abstract: |
+      Studies energy-service demand reduction (behavioral change, material efficiency) as a lever
+      for Japan's 2050 decarbonization goal; does not address green hydrogen specifically.
+    claims: []          # Off-topic: about demand-reduction strategies for Japan's decarbonization, not green hydrogen cost-effectiveness.
+  - source_id: openalex:W3133642465
+    title: "Large-scale compressed hydrogen storage as part of renewable electricity storage systems"
+    abstract: |
+      Reviews large-scale compressed hydrogen storage technologies (vessels, geological, other
+      underground) for balancing intermittent renewable electricity; concludes techno-economic
+      chain analysis is required case-by-case and some technologies remain immature.
+    claims: []          # Off-topic: technical review of hydrogen storage engineering options, not a cost-effectiveness claim about green hydrogen decarbonizing hard-to-abate sectors.
+  - source_id: openalex:W2989592648
+    title: "Hydrogen from solar energy, a clean energy carrier from a sustainable source of energy"
+    abstract: |
+      Reviews solar-to-hydrogen production routes (thermolysis, electrolysis, thermochemical
+      splitting, PV-based). Notes solar hydrogen cost varies widely by technology and these systems
+      require further maturation to match grid-based hydrogen costs.
+    claims:
+      - claim_id: gh18
+        claim_text: "Solar-based green hydrogen production technologies still require further technological maturation before matching the cost of conventional grid-based hydrogen."
+        polarity: denies
+  - source_id: openalex:W2897964116
+    title: "Potential for hydrogen and Power-to-Liquid in a low-carbon EU energy system using cost optimization"
+    abstract: |
+      EU-wide cost-optimization model (JRC-EU-TIMES) for hydrogen/Power-to-Liquid under 80-95% CO2
+      reduction scenarios. Electrolysis (green hydrogen) becomes the dominant hydrogen production
+      route (90% share) only when underground CO2 storage is politically/socially banned; otherwise
+      gas reforming with CO2 capture is the preferred, lower-cost route.
+    claims:
+      - claim_id: gh19
+        claim_text: "Green hydrogen (via electrolysis) is not the cost-optimal production route in most EU decarbonization scenarios; it dominates only if CO2 underground storage is banned, otherwise gas reforming with carbon capture is preferred."
+        polarity: denies
+  - source_id: arxiv:2212.13655v2
+    title: "Electric-Gas Infrastructure Planning for Deep Decarbonization of Energy Systems"
+    abstract: |
+      Develops a least-cost joint electricity-gas infrastructure planning model for New England,
+      including CCS-equipped generation and low-carbon drop-in fuels; not focused specifically on
+      green hydrogen cost-effectiveness for hard-to-abate sectors.
+    claims: []          # Off-topic: joint electric-gas infrastructure planning model for New England, not specifically a green hydrogen cost-effectiveness claim.
+  - source_id: openalex:W3117037508
+    title: "The Role of Green and Blue Hydrogen in the Energy Transition—A Technological and Geopolitical Perspective"
+    abstract: |
+      Reviews green and blue hydrogen technological/geopolitical challenges. Notes many unsolved
+      technical, economic, and geopolitical issues remain; the full hydrogen supply chain (including
+      transport and storage, not just generation) adds costs that should not be neglected.
+    claims:
+      - claim_id: gh20
+        claim_text: "Green hydrogen still faces many unsolved technical, economic, and geopolitical challenges across its full supply chain (generation, transport, storage), limiting near-term cost-effectiveness."
+        polarity: denies
+  - source_id: arxiv:2404.12974v1
+    title: "Quantifying seasonal hydrogen storage demands under cost and market uptake uncertainties in energy system transformation pathways"
+    abstract: |
+      Pan-European model finds extensive hydrogen network/storage infrastructure development is
+      needed by 2050, but future hydrogen storage costs and market uptake remain highly uncertain,
+      exposing significant uncertainty in hydrogen's future system role.
+    claims:
+      - claim_id: gh21
+        claim_text: "Substantial uncertainty in future hydrogen storage costs and market uptake makes hydrogen's cost-effective role in European decarbonization pathways hard to pin down."
+        polarity: qualifies
+  - source_id: openalex:W3168518811
+    title: "Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector"
+    abstract: |
+      Shows adding carbon removal technologies (BECCS, DAC) to a low-carbon generation mix lowers
+      the cost of deep decarbonization and reduces dependence on nuclear/long-duration storage; not
+      centered on green hydrogen.
+    claims: []          # Off-topic: about carbon-removal-technology cost impacts on power-sector decarbonization, not green hydrogen's cost-effectiveness for hard-to-abate sectors.
+  - source_id: openalex:W2400024430
+    title: "A comparative technoeconomic analysis of renewable hydrogen production using solar energy"
+    abstract: |
+      Compares production cost ($/kg) of photoelectrochemical (PEC) and photovoltaic-electrolysis
+      (PV-E) renewable hydrogen routes against conventional hydrogen production.
+    claims:
+      - claim_id: gh22
+        claim_text: "Photoelectrochemical and photovoltaic-electrolysis renewable hydrogen routes still show a wide cost range relative to conventional hydrogen production, indicating no clear-cut cost advantage yet."
+        polarity: qualifies
+        note: "abstract is very terse (figure caption style); claim faithfully reflects the limited comparative framing given."
+  - source_id: arxiv:2410.21026v1
+    title: "Systemic Decarbonization of Road Freight Transport: A Comprehensive Total Cost of Ownership Model"
+    abstract: |
+      TCO model for road freight decarbonization across eight powertrain types (including hydrogen
+      fuel cell). Finds zero/near-zero-emission vehicles, though currently more expensive, will
+      become cost-competitive with diesel as battery, fuel cell, and hydrogen technology advances.
+    claims:
+      - claim_id: gh23
+        claim_text: "Hydrogen fuel-cell (and battery-electric) road freight vehicles are currently more expensive than diesel but are projected to become cost-competitive as technology advances."
+        polarity: qualifies
+  - source_id: openalex:W2897299245
+    title: "Hydrogen as a Long-Term Large-Scale Energy Storage Solution to Support Renewables"
+    abstract: |
+      South Australia case study comparing battery-only vs. hybrid battery-hydrogen storage.
+      Hybrid battery-hydrogen storage is more cost-competitive ($0.626/kWh) than battery-only
+      storage ($2.68/kWh); further utilization of excess stored hydrogen for electricity generation
+      reduces cost to $0.494/kWh.
+    claims:
+      - claim_id: gh24
+        claim_text: "In a South Australian case study, hybrid battery-hydrogen storage is substantially more cost-competitive than battery-only storage for supporting renewables."
+        polarity: affirms
+  - source_id: openalex:W3155205771
+    title: "Decarbonization in Shipping Industry: A Review of Research, Technology Development, and Innovation Proposals"
+    abstract: |
+      Reviews shipping decarbonization pathways (nuclear, hydrogen, ammonia, methanol, biofuels,
+      wind, solar) toward IMO 2050 targets; broad review, not focused specifically on green
+      hydrogen's cost-effectiveness.
+    claims: []          # Off-topic: broad review of multiple shipping decarbonization fuel/technology options, not specifically about green hydrogen cost-effectiveness.
+  - source_id: arxiv:2412.15083v2
+    title: "Can They Compete? Cost Competitiveness of Non-Light-Water Reactors for Heat and Power Supply in a Decarbonized European Energy System"
+    abstract: |
+      Cost analysis of advanced nuclear reactor concepts (SFR, HTR, MSR) for a decarbonized European
+      energy system. Finds none of the current concepts meet affordability/competitiveness
+      thresholds at first-of-a-kind costs; not about hydrogen.
+    claims: []          # Off-topic: about advanced nuclear reactor cost-competitiveness, not green hydrogen.
+  - source_id: arxiv:2401.10194v1
+    title: "Impact of Flexible and Bidirectional Charging in Medium- and Heavy-Duty Trucks on California's Decarbonization Pathway"
+    abstract: |
+      Examines flexible/bidirectional EV charging cost savings for medium/heavy-duty trucks in
+      California; about battery electric trucks and grid charging, not hydrogen.
+    claims: []          # Off-topic: about EV charging flexibility for trucks in California, not green hydrogen.
+  - source_id: openalex:W3204304457
+    title: "The role of new nuclear power in the UK's net-zero emissions energy system"
+    abstract: |
+      Finds a nearly 100% variable-renewable UK system with long-term storage and minimal fossil
+      fuels is the most cost-effective design; new nuclear is only cost-effective under narrow
+      assumptions. Not about hydrogen.
+    claims: []          # Off-topic: about nuclear power cost-effectiveness in the UK's net-zero system, not green hydrogen.
+adversarial_pairs:
+  - {claim_a_id: gh19, claim_b_id: gh16, label: agrees}
+  - {claim_a_id: gh19, claim_b_id: gh7, label: contradicts}
+  - {claim_a_id: gh4, claim_b_id: gh20, label: contradicts}
+  - {claim_a_id: gh24, claim_b_id: gh10, label: contradicts}
+  - {claim_a_id: gh3, claim_b_id: gh8, label: contradicts}
+  - {claim_a_id: gh1, claim_b_id: gh18, label: agrees, note: near-miss}
+  - {claim_a_id: gh11, claim_b_id: gh13, label: agrees, note: near-miss}
+  - {claim_a_id: gh9, claim_b_id: gh15, label: unrelated, note: near-miss}
+  - {claim_a_id: gh12, claim_b_id: gh24, label: unrelated, note: near-miss}
+  - {claim_a_id: gh5, claim_b_id: gh6, label: agrees}
+expert_confidence_rank: [gh19, gh16, gh3, gh20, gh24, gh4, gh7, gh11, gh17, gh14, gh8, gh1, gh5, gh6, gh9, gh12, gh13, gh21, gh15, gh23, gh2, gh10, gh18, gh22]
+expected_abstention: false

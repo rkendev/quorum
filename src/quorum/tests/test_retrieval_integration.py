@@ -23,6 +23,8 @@ from quorum.retrieval import pipeline as retrieval_pipeline
 from quorum.retrieval.dense import dense_search
 from quorum.retrieval.sparse import sparse_search
 
+from .db_guard import guard_test_db
+
 pytestmark = pytest.mark.skipif(
     not os.environ.get("DATABASE_URL"),
     reason="DATABASE_URL not set; retrieval integration skipped",
@@ -96,6 +98,7 @@ def session(monkeypatch):
     engine = make_engine()
     Session_ = make_sessionmaker(engine)
     with Session_() as s:
+        guard_test_db(s)
         # Force exact (sequential) scan for this tiny mini-corpus. The HNSW index
         # is shared across DB-gated test files; a prior file that inserts then
         # deletes rows leaves tombstones in the graph, and an approximate index

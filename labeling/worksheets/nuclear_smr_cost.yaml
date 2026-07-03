@@ -1,0 +1,904 @@
+question_id: nuclear_smr_cost
+question: Are small modular reactors cost-competitive for decarbonization?
+candidates:
+- source_id: arxiv:2412.15083v2
+  title: Can They Compete? Cost Competitiveness of Non-Light-Water Reactors for Heat and Power Supply
+    in a Decarbonized European Energy System
+  abstract: 'Recent pledges to triple global nuclear capacity by 2050 suggest a "nuclear renaissance,"
+    bolstered by unconventional reactor concepts such as sodium-cooled fast reactors, high-temperature
+    reactors, and molten salt reactors. These technologies claim to address the challenges of today''s
+    high-capacity light-water reactors, i.e., cost overruns, delays, and social acceptance, while also
+    offering additional non-electrical applications. However, this analysis reveals that none of these
+    concepts currently meet the prerequisites of affordability, competitiveness, or commercial availability.
+    Our cost analysis reveals optimistic FOAK cost assumptions of 5,623 to 9,511 USD per kW, and NOAK
+    cost projections as low as 1,476 USD per kW. At FOAK cost, the applied energy system model for Europe
+    in 2040 includes no nuclear power capacity, and thus indicates that significant cost reductions would
+    be required for these technologies to contribute to energy system decarbonization. In lower-cost scenarios,
+    reactors capable of producing high and medium temperature heat compete with other technologies and
+    dominate the system once costs fall below 5,000 USD per kW. Electricity shares reach current levels
+    of approx. 20% once costs are reduced to 3,000 USD per kW or less We conclude that, for reactor capacities
+    to increase significantly, a focus on certain technology lines and streamlined regulation in necessary.
+    Further remaining technological challenges, e.g., new waste streams, must be resolved.
+
+    '
+  claims:
+  - claim_id: sm1
+    claim_text: First-of-a-kind non-light-water reactor costs are estimated at $5,623-$9,511 per kW, at
+      which level a 2040 European energy-system model selects zero nuclear capacity.
+    polarity: denies
+  - claim_id: sm2
+    claim_text: Nth-of-a-kind cost projections for non-light-water reactors fall as low as $1,476 per
+      kW, and reactor capacity only becomes cost-competitive once costs drop below roughly $5,000/kW,
+      with a 20% electricity share requiring costs at or below $3,000/kW.
+    polarity: qualifies
+- source_id: openalex:W3015023418
+  title: Techno-Economic Evaluation of Interconnected Nuclear-Renewable Micro Hybrid Energy Systems with
+    Combined Heat and Power
+  abstract: 'Renewable energy sources (RESs) play an indispensable role in sustainable advancement by
+    reducing greenhouse gas (GHG) emissions. Nevertheless, due to the shortcomings of RESs, an energy
+    mix with RESs is required to support the baseload and to avoid the effects of RES variability. Fossil
+    fuel-based thermal generators (FFTGs), like diesel generators, have been used with RESs to support
+    the baseload. However, using FFTGs with RESs is not a good option to reduce GHG emissions. Hence,
+    the small-scale nuclear power plant (NPPs), such as the micro-modular reactor (MMR), have become a
+    modern alternative to FFTGs. In this paper, the authors have investigated five different hybrid energy
+    systems (HES) with combined heat and power (CHP), named ‘conventional small-scale fossil fuel-based
+    thermal energy system,’ ‘small-scale stand-alone RESs-based energy system,’ ‘conventional small-scale
+    fossil fuel-based thermal and RESs-based HES,’ ‘small-scale stand-alone nuclear energy system,’ and
+    ‘nuclear-renewable micro hybrid energy system (N-R MHES),’ respectively, in terms of net present cost
+    (NPC), cost of energy (COE), and GHG emissions. A sensitivity analysis was also conducted to identify
+    the impact of the different variables on the systems. The results reveal that the N-R MHES could be
+    the most suitable scheme for decarbonization and sustainable energy solutions.
+
+    '
+  claims:
+  - claim_id: sm3
+    claim_text: A techno-economic comparison of five hybrid energy system configurations finds the nuclear-renewable
+      micro hybrid energy system (using a micro-modular reactor) to be the most suitable scheme for decarbonization
+      and sustainable energy solutions.
+    polarity: affirms
+- source_id: openalex:W3159795242
+  title: Techno-Economic Assessment of Coal-Fired Power Unit Decarbonization Retrofit with KP-FHR Small
+    Modular Reactors
+  abstract: 'The near and mid-term future of the existing Polish coal-fired power fleet is uncertain.
+    The longer-term operation of unabated coal power is incompatible with climate policy and is economically
+    challenging because of the increasing price of CO2 emission allowances in the EU. The results of the
+    techno-economic analysis presented in this paper indicate that the retrofit of existing coal-fired
+    units, by means of replacing coal-fired boilers with small modular reactors, may be an interesting
+    option for the Polish energy sector. It has been shown that the retrofit can reduce the costs in relation
+    to greenfield investments by as much as 35%. This analysis focuses on the repowering of a 460 MW supercritical
+    coal-fired unit based on the Łagisza power plant design with high temperature small modular nuclear
+    reactors based on the 320 MWth unit design by Kairos Power. The technical analyses did not show any
+    major difficulties in integrating. The economic analyses show that the proposed retrofits can be economically
+    justified, and, in this respect, they are more advantageous than greenfield investments. For the base
+    economic scenario, the difference in NPV (Net Present Value) is more favorable for the retrofit by
+    556.9 M€ and the discounted payback period for this pathway is 10 years.
+
+    '
+  claims:
+  - claim_id: sm4
+    claim_text: Retrofitting a Polish coal-fired power unit with KP-FHR small modular reactors can reduce
+      costs by as much as 35% relative to a greenfield nuclear investment, with a 10-year discounted payback
+      period in the base scenario.
+    polarity: affirms
+- source_id: openalex:W2811485919
+  title: 'US nuclear power: The vanishing low-carbon wedge'
+  abstract: 'Nuclear power holds the potential to make a significant contribution to decarbonizing the
+    US energy system. Whether it could do so in its current form is a critical question: Existing large
+    light water reactors in the United States are under economic pressure from low natural gas prices,
+    and some have already closed. Moreover, because of their great cost and complexity, it appears most
+    unlikely that any new large plants will be built over the next several decades. While advanced reactor
+    designs are sometimes held up as a potential solution to nuclear power''s challenges, our assessment
+    of the advanced fission enterprise suggests that no US design will be commercialized before midcentury.
+    That leaves factory-manufactured, light water small modular reactors (SMRs) as the only option that
+    might be deployed at significant scale in the climate-critical period of the next several decades.
+    We have systematically investigated how a domestic market could develop to support that industry over
+    the next several decades and, in the absence of a dramatic change in the policy environment, have
+    been unable to make a convincing case. Achieving deep decarbonization of the energy system will require
+    a portfolio of every available technology and strategy we can muster. It should be a source of profound
+    concern for all who care about climate change that, for entirely predictable and resolvable reasons,
+    the United States appears set to virtually lose nuclear power, and thus a wedge of reliable and low-carbon
+    energy, over the next few decades.
+
+    '
+  claims:
+  - claim_id: sm5
+    claim_text: Factory-manufactured light-water SMRs are assessed as the only nuclear option that might
+      be deployed at significant scale in the coming decades in the US, since large light-water reactors
+      face economic pressure and advanced designs are unlikely to be commercialized before midcentury.
+    polarity: qualifies
+  - claim_id: sm6
+    claim_text: A systematic investigation finds no convincing case that a domestic SMR market could develop
+      at scale in the US absent a dramatic change in policy, casting doubt on near-term SMR cost-competitiveness.
+    polarity: denies
+- source_id: arxiv:2203.11263v1
+  title: 'Assessing trade-offs among electrification and grid decarbonization in a clean energy transition:
+    Application to New York State'
+  abstract: 'A modeling framework is presented to investigate trade-offs among decarbonization from increased
+    low-carbon electricity generation and electrification of heating and vehicles. The model is broadly
+    applicable but relies on high-fidelity parameterization of existing infrastructure and anticipated
+    electrified loads; this study applies it to New York State where detailed data is available. Trade-offs
+    are investigated between end use electrification and renewable energy deployment in terms of supply
+    costs, generation and storage capacities, renewable resource mix, and system operation. Results indicate
+    that equivalent emissions reductions can be achieved at lower costs to the grid by prioritizing electrification
+    with 40-70% low-carbon electricity supply instead of aiming for complete grid decarbonization. With
+    60% electrification and 50% low-carbon electricity, approximately 1/3 emissions reductions can be
+    achieved at current supply costs; with only 20% electrification, 90% low-carbon electricity is required
+    to achieve the same emissions reductions, resulting in 43% higher grid costs. In addition, three primary
+    cost drivers are identified for a system undergoing decarbonization: (1) decreasing per-unit costs
+    of existing infrastructure with increasing electrified demand, (2) higher in-state generation costs
+    from low-carbon sources relative to gas-based and hydropower generation, and (3) increasing integration
+    costs at high percentages of low-carbon electricity.
+
+    '
+  claims: []  # off-topic: electrification/grid decarbonization trade-offs for New York, no SMR cost data
+- source_id: openalex:W3204304457
+  title: The role of new nuclear power in the UK's net-zero emissions energy system
+  abstract: 'Swift and deep decarbonisation of electricity generation is central to enabling a timely
+    transition to net-zero emission energy systems. While future power systems will likely be dominated
+    by variable renewable energy (VRE) sources, studies have identified a need for low-carbon dispatchable
+    power such as nuclear. We use a costoptimising power system model to examine the technoeconomic case
+    for investment in new nuclear capacity in the UK''s net-zero emissions energy system and consider
+    four sensitivity dimensions: the capital cost of new nuclear, the availability of competing technologies,
+    the expansion of interconnection and weather conditions. We conclude that new nuclear capacity is
+    only cost-effective if ambitious cost and construction times are assumed, competing technologies are
+    unavailable and interconnector expansion is not permitted. We find that bioenergy with carbon capture
+    and storage (BECCS) and long-term storage could reduce electricity system costs by 5-21% and that
+    synchronous condensers can provide cost-effective inertia in highly renewable systems with low amounts
+    of synchronous generation. We show that a nearly 100% variable renewable system with very little fossil
+    fuels, no new build nuclear and facilitated by long-term storage is the most cost-effective system
+    design. This suggests that the current favourable UK Government policy towards nuclear is becoming
+    increasingly difficult to justify.
+
+    '
+  claims: []  # off-topic: UK net-zero nuclear investment case study concerns large conventional nuclear capital costs, not SMR-specific
+- source_id: arxiv:2507.06736v1
+  title: Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic
+    optimization
+  abstract: 'In the context of growing concerns about power disruptions, grid reliability and the need
+    for decarbonization, this study evaluates a broad range of clean backup power systems (BPSs) to replace
+    traditional emergency diesel generators. A scenario-based stochastic optimization framework using
+    actual load profiles and outage probabilities is proposed to assess the most promising options from
+    a pool of 27 technologies. This framework allows a comparison of cost-effectiveness and environmental
+    impact of individual technologies and hybrid BPSs across various scenarios. The results highlight
+    the trade-off between total annual system cost and emissions. Significant emission reductions can
+    be achieved at moderate cost increases but deep decarbonization levels incur higher costs. Primary
+    and secondary batteries are included in optimal clean fuel-based systems across all decarbonization
+    levels, combining cost-effective power delivery and long-term storage benefits. The findings highlight
+    the often-overlooked importance of fuel replacement on both emissions and costs. Among the assessed
+    technologies, ammonia generators and hydrogen fuel cells combined with secondary iron-air batteries
+    emerge as cost-effective solutions for achieving decarbonization goals. To ensure a broad range of
+    applicability, the study outlines the impact of emergency fuel purchases, varying demand patterns
+    and demand response options on the optimal BPS. The research findings are valuable for optimizing
+    the design of clean BPSs to economically meet the needs of many facility types and decarbonization
+    targets.
+
+    '
+  claims: []  # off-topic: techno-economic comparison of general clean backup power systems, no SMR-specific cost figure
+- source_id: arxiv:2510.08199v1
+  title: 'Pursuing decarbonization and competitiveness: a narrow corridor for European green industrial
+    transformation'
+  abstract: 'This study analyzes how Europe can decarbonize its industrial sector while remaining competitive.
+    Using the open-source model PyPSA-Eur, it examines key energy- and emission-intensive industries,
+    including steel, cement, methanol, ammonia, and high-value chemicals. Two development paths are explored:
+    a continued decline in industrial activity and a reindustrialization driven by competitiveness policies.
+    The analysis assesses cost gaps between European green products and lower-cost imports, and evaluates
+    strategies such as intra-European relocation, selective imports of green intermediates, and targeted
+    subsidies. Results show that deep industrial decarbonization is technically feasible, led by electrification,
+    but competitiveness depends strongly on policy choices. Imports of green intermediates can lower costs
+    while preserving jobs and production, whereas broad subsidies are economically unsustainable. Effective
+    policy should focus support on sectors like ammonia and steel finishing while maintaining current
+    production levels.
+
+    '
+  claims: []  # off-topic: European industrial decarbonization/competitiveness modeling (PyPSA-Eur), no SMR cost figure
+- source_id: arxiv:2302.14515v3
+  title: Flexible nuclear power and fluctuating renewables? -- A techno-economic analysis for decarbonized
+    energy systems
+  abstract: 'Many governments are considering constructing new nuclear power plants to support the decarbonization
+    of the energy system. On the one hand, dispatchable nuclear plants can complement fluctuating generation
+    from wind and PV. On the other hand, escalating construction costs and times raise economic concerns.
+    In this paper, we extensively review construction costs and times. On this basis, we apply a detailed
+    multi-vector energy model to analyze the cost-efficient share of nuclear power in fully decarbonized
+    energy systems, i.e., energy systems that do not utilize any fossil fuels. Our analysis finds that
+    even if, reversing the historical trend, overnight construction costs of nuclear half to 4,000 US-$2018
+    per kW and construction times remain below ten years, the cost-efficient share of nuclear power in
+    European electricity generation is only around 10%. The analysis still omits the social costs of nuclear
+    power, such as the risk of accidents or waste management. Nuclear plants must operate inflexibly and
+    at capacity factors close to 90% to recover their investment costs, implying that operational flexibility-even
+    if technically possible-is not economically viable. As a result, grid infrastructure, flexible demand
+    in multi-energy systems, and storage are more efficient options for integrating fluctuating wind and
+    photovoltaic generation.
+
+    '
+  claims:
+  - claim_id: sm8
+    claim_text: Even under optimistic assumptions of overnight nuclear construction costs falling to $4,000/kW
+      (2018 USD) with sub-decade build times, the cost-efficient share of nuclear power in a fully decarbonized
+      European electricity system is only around 10%, and nuclear plants must run near 90% capacity factor
+      to be economic, limiting operational flexibility value.
+    polarity: qualifies
+- source_id: openalex:W3115851651
+  title: Retrofit Decarbonization of Coal Power Plants—A Case Study for Poland
+  abstract: 'Out of 2 TWe of coal power plant capacity in operation globally today, more than half is
+    less than 14 years old. Climate policy related to limiting CO2-emissions makes the longer-term operation
+    of these plants untenable. In this study, we assess the spectrum of available options for the future
+    of both equipment and jobs in the coal power sector by assessing the full scope of “retrofit decarbonization”
+    options. Retrofit decarbonization is an umbrella term that includes adding carbon capture, fuel conversion,
+    and the replacement of coal boilers with new low-carbon energy sources, in each case re-using as much
+    of the existing equipment as economically practicable while reducing or eliminating emissions. This
+    article explores this idea using the Polish coal power fleet as a case study. Retrofit decarbonization
+    in Poland was shown to be most attractive using high-temperature small modular nuclear reactors (SMRs)
+    to replace coal boilers, which can lower upfront capital costs by ~28–35% and levelized cost of electricity
+    by 9–28% compared to a greenfield installation. If retrofit decarbonization is implemented globally
+    by the late 2020s, up to 200 billion tons of otherwise-committed CO2-emissions could be avoided.
+
+    '
+  claims:
+  - claim_id: sm7
+    claim_text: In a Polish case study, replacing coal boilers with high-temperature SMRs as retrofit
+      decarbonization can lower upfront capital costs by about 28-35% and levelized cost of electricity
+      by 9-28% compared to a greenfield SMR installation.
+    polarity: affirms
+- source_id: arxiv:2305.09795v2
+  title: The Value of Competing Energy Storage in Decarbonized Power Systems
+  abstract: 'As the world seeks to transition to a sustainable energy future, energy storage technologies
+    are increasingly recognized as critical enablers. However, the macro-energy system assessment of energy
+    storage has often focused on isolated storage technologies and neglected competition between them,
+    thus leaving out which energy storage to prioritise. The article applies a systematic deployment analysis
+    method that enables system-value evaluation in perfect competitive markets and demonstrates its application
+    to 20 different energy storage technologies across 40 distinct scenarios for a representative future
+    power system in Africa. Here, each storage solution is explored alone and in competition with others,
+    examining specific total system costs, deployment configuration, and cost synergies between the storage
+    technologies. The results demonstrate the significant benefits of optimizing energy storage with competition
+    compared to without (+10% cost savings), and highlight the relevance of several energy storage technologies
+    in different scenarios. This work provides insights into the role of energy storage in decarbonizing
+    power systems and informs future research and policy decisions. There is no one-size-fits-all energy
+    storage, but rather an ideal combination of multiple energy storage options designed and operated
+    in symbiosis.
+
+    '
+  claims: []  # off-topic: system-value competition among energy storage technologies, no nuclear/SMR content
+- source_id: arxiv:2011.05915v1
+  title: Reviewing energy system modelling of decentralized energy autonomy
+  abstract: 'Research attention on decentralized autonomous energy systems has increased exponentially
+    in the past three decades, as demonstrated by the absolute number of publications and the share of
+    these studies in the corpus of energy system modelling literature. This paper shows the status quo
+    and future modelling needs for research on local autonomous energy systems. A total of 359 studies
+    are roughly investigated, of which a subset of 123 in detail. The studies are assessed with respect
+    to the characteristics of their methodology and applications, in order to derive common trends and
+    insights. Most case studies apply to middle-income countries and only focus on the supply of electricity
+    in the residential sector. Furthermore, many of the studies are comparable regarding objectives and
+    applied methods. Local energy autonomy is associated with high costs, leading to levelized costs of
+    electricity of 0.41 $/kWh on average. By analysing the studies, many improvements for future studies
+    could be identified: the studies lack an analysis of the impact of autonomous energy systems on surrounding
+    energy systems. In addition, the robust design of autonomous energy systems requires higher time resolutions
+    and extreme conditions. Future research should also develop methodologies to consider local stakeholders
+    and their preferences for energy systems.
+
+    '
+  claims: []  # off-topic: reviews decentralized energy-system modeling methods, no SMR cost data
+- source_id: openalex:W3105300167
+  title: 'Assessing the need for flexibility technologies in decarbonized power systems: A new model applied
+    to Central Europe'
+  abstract: 'The increasing use of renewable energy leads to a higher share of intermittent and volatile
+    electricity generation. In this paper, we develop FLEXIES, a new open-source power system optimization
+    model to determine the cost-efficient deployment of renewable electricity generation technologies
+    and flexibility technologies. We apply FLEXIES in a case study of power systems in Central Europe
+    (Switzerland, Austria, France, Germany, and Italy) in 2030, 2040, and 2050. The case study indicates
+    that low-carbon electricity generation, batteries, and power-to-gas, consisting of multiple gas storages,
+    are cost-efficient in 2050 – rather than burning natural gas in gas turbines. Such decarbonized power
+    systems could be cost-efficient earlier assuming sufficiently high carbon prices. Furthermore, we
+    find that onshore wind is prioritized over highly volatile solar generation due to a lower need for
+    electricity storage. Interconnections enable higher shares of uniform generation technologies (on–
+    and offshore wind, nuclear, biomass-waste) and reduce the need for solar and storage. Hence, compared
+    to a case in which countries are isolated, interconnections reduce total electricity generation by
+    up to 8.2%, system costs by up to 16.3%, and carbon equivalent emissions by up to 9.0%. Finally, we
+    observe that decarbonized power systems entail a cost shift from the operational to the investment
+    phase and total normalized costs could be higher than power market prices. Thus, new mechanisms may
+    be needed to incentivize decarbonized power systems.
+
+    '
+  claims: []  # off-topic: introduces FLEXIES flexibility-technology model, no SMR-specific cost data
+- source_id: arxiv:2202.02711v1
+  title: Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution
+    Networks
+  abstract: 'Deep energy decarbonization cannot be achieved without high penetration of renewables. At
+    higher renewable energy penetrations, the variability and intermittent nature of solar photovoltaic
+    (PV) electricity can cause ramping issues with existing fossil fuel generation, requiring longer term
+    energy storage to increase the reliability of grid operation. A proton exchange membrane electrolyzer
+    can produce H2and serves as a utility controllable load. The produced H2 can then be stored and converted
+    back into electricity, or mixed with natural gas, or used as transportation fuel, or chemical feedstock.
+    This paper considers the perspective of the distribution system operator that operates the distributed
+    energy resources on a standard IEEE 33-node distribution network considering the technical and physical
+    constraints with the goal of minimizing total investment and operation cost. Different case studies,
+    at very high PV penetrations are considered to show the challenges and path to net-zero emission energy
+    production using H2 energy. Sensitivity of utility PV costs and electrolyzer capital costs on producing
+    H2 at $1/kg are presented showing that the distribution network could produce 100% renewable electricity
+    and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030
+    with accelerated cost declines.
+
+    '
+  claims: []  # off-topic: hydrogen/battery storage for distribution-network decarbonization, no SMR content
+- source_id: arxiv:2309.07202v2
+  title: Optimizing Deep Decarbonization Pathways in California with Power System Planning Using Surrogate
+    Level-based Lagrangian Relaxation
+  abstract: 'With California''s ambitious goal to achieve decarbonization of the electrical grid by the
+    year 2045, significant challenges arise in power system investment planning. Existing modeling methods
+    and software focus on computational efficiency, which is currently achieved by simplifying the associated
+    unit commitment formulation. This may lead to unjustifiable inaccuracies in the cost and constraints
+    of gas-fired generation operations, and may affect both the timing and the extent of investment in
+    new resources, such as renewable energy and energy storage. To address this issue, this paper develops
+    a more detailed and rigorous mixed-integer model, and more importantly, a solution methodology utilizing
+    surrogate level-based Lagrangian relaxation to overcome the combinatorial complexity that results
+    from the enhanced level of model detail. This allows us to optimize a model with approximately 12
+    million binary and 100 million total variables in under 48 hours. The investment plan is compared
+    with those produced by E3''s RESOLVE software, which is currently employed by the California Energy
+    Commission and California Public Utilities Commission. Our model produces an investment plan that
+    differs substantially from that of the existing method and saves California over 12 billion dollars
+    over the investment horizon.
+
+    '
+  claims: []  # off-topic: California power-system planning with surrogate learning, no SMR cost data
+- source_id: arxiv:2112.07247v3
+  title: 30.000 ways to reach 55% decarbonization of the European electricity sector
+  abstract: 'Climate change mitigation is a global challenge that, however, needs to be resolved by national-level
+    authorities, resembling a tragedy of the commons. This paradox is reflected at European scale, as
+    climate commitments are made by the EU collectively, but implementation is the responsibility of individual
+    Member States. Here, we investigate 30.000 near-optimal effort-sharing scenarios where the European
+    electricity sector is decarbonized by at least 55% relative to 1990, in line with 2030 ambitions.
+    Using a highly detailed brownfield electricity system optimization model, the optimal electricity
+    system is simulated for a suite of effort-sharing scenarios. Results reveal large inequalities in
+    the efforts required to decarbonize national electricity sectors, with some countries facing cost-optimal
+    pathways to reach 55% emission reductions, while others are confronted with relatively high abatement
+    costs. Specifically, we find that several countries with modest or low levels of GDP per capita will
+    experience high abatement costs, and when passed over into electricity prices this may lead to increased
+    energy poverty in certain parts of Europe
+
+    '
+  claims: []  # off-topic: explores European electricity decarbonization scenario diversity, no SMR-specific cost data
+- source_id: arxiv:2503.23604v4
+  title: Modelling reliability under deep decarbonisation of the European electricity grid
+  abstract: 'Conventional feasibility studies of deep decarbonisation are often limited in their temporal
+    scope, and are thus unable to draw conclusions about grid reliability over multi-decadal time periods.
+    To address this problem, we introduce RESCORE, a fast and transparent model that uses 43 years of
+    hourly weather data to evaluate both the cost and reliability characteristics of low-carbon electricity
+    mixes. Applying RESCORE to the European electricity grid, we show that infrequent but extreme weather
+    events play an outsized role in setting the cost for generation mixes without dispatchable backup:
+    reliably meeting the last 1% of demand accounts for about 36% of the entire system cost when the mix
+    contains only solar, onshore wind and storage. We also show that by including small amounts of low-cost,
+    dispatchable generation (e.g., natural gas, hydro, or similar) the cost of a reliable, high-renewables
+    grid can be drastically reduced.
+
+    '
+  claims: []  # off-topic: grid reliability modeling under deep decarbonization, no SMR cost data
+- source_id: arxiv:2301.07997v1
+  title: 'From prosumer to flexumer: Case study on the value of flexibility in decarbonizing the multi-energy
+    system of a manufacturing company'
+  abstract: 'Digitalization and sector coupling enable companies to turn into flexumers. By using the
+    flexibility of their multi-energy system (MES), they reduce costs and carbon emissions while stabilizing
+    the electricity system. However, to identify the necessary investments in energy conversion and storage
+    technologies to leverage demand response (DR) potentials, companies need to assess the value of flexibility.
+    Therefore, this study quantifies the flexibility value of a production company''s MES by optimizing
+    the synthesis, design, and operation of a decarbonizing MES considering self-consumption optimization,
+    peak shaving, and integrated DR based on hourly prices and carbon emission factors (CEFs). The detailed
+    case study of a beverage company in northern Germany considers vehicle-to-X of powered industrial
+    trucks, power-to-heat on multiple temperatures, wind turbines, photovoltaic systems, and energy storage
+    systems (thermal energy, electricity, and hydrogen). We propose and apply novel data-driven metrics
+    to evaluate the intensity of price-based and CEF-based DR. The results reveal that flexibility usage
+    reduces decarbonization costs (by 19-80% depending on electricity and carbon removal prices), total
+    annual costs, operating carbon emissions, energy-weighted average prices and CEFs, and fossil energy
+    dependency. The results also suggest that a net-zero operational carbon emission MES requires flexibility,
+    which, in an economic case, is provided by a combination of different flexible technologies and storage
+    systems that complement each other. While the value of flexibility depends on various market and consumer-specific
+    factors such as electricity or carbon removal prices, this study highlights the importance of demand
+    flexibility for the decarbonization of MESs.
+
+    '
+  claims: []  # off-topic: multi-energy system flexibility value case study, no SMR content
+- source_id: openalex:W2895303171
+  title: Potential of Power-to-Methane in the EU energy transition to a low carbon system using cost optimization
+  abstract: 'Power-to-Methane (PtM) can provide flexibility to the electricity grid while aiding decarbonization
+    of other sectors. This study focuses specifically on the methanation component of PtM in 2050. Scenarios
+    with 80–95% CO2 reduction by 2050 (vs. 1990) are analyzed and barriers and drivers for methanation
+    are identified. PtM arises for scenarios with 95% CO2 reduction, no CO2 underground storage and low
+    CAPEX (75 €/kW only for methanation). Capacity deployed across EU is 40 GW (8% of gas demand) for
+    these conditions, which increases to 122 GW when liquefied methane gas (LMG) is used for marine transport.
+    The simultaneous occurrence of all positive drivers for PtM, which include limited biomass potential,
+    low Power-to-Liquid performance, use of PtM waste heat, among others, can increase this capacity to
+    546 GW (75% of gas demand). Gas demand is reduced to between 3.8 and 14 EJ (compared to ∼20 EJ for
+    2015) with lower values corresponding to scenarios that are more restricted. Annual costs for PtM
+    are between 2.5 and 10 bln€/year with EU28’s GDP being 15.3 trillion €/year (2017). Results indicate
+    that direct subsidy of the technology is more effective and specific than taxing the fossil alternative
+    (natural gas) if the objective is to promote the technology. Studies with higher spatial resolution
+    should be done to identify specific local conditions that could make PtM more attractive compared
+    to an EU scale.
+
+    '
+  claims: []  # off-topic: Power-to-Methane flexibility potential in EU energy transition, no SMR content
+- source_id: openalex:W3086632582
+  title: 'Process Integration of Green Hydrogen: Decarbonization of Chemical Industries'
+  abstract: 'Integrated water electrolysis is a core principle of new process configurations for decarbonized
+    heavy industries. Water electrolysis generates H2 and O2 and involves an exchange of thermal energy.
+    In this manuscript, we investigate specific traditional heavy industrial processes that have previously
+    been performed in nitrogen-rich air environments. We show that the individual process streams may
+    be holistically integrated to establish new decarbonized industrial processes. In new process configurations,
+    CO2 capture is facilitated by avoiding inert gases in reactant streams. The primary energy required
+    to drive electrolysis may be obtained from emerging renewable power sources (wind, solar, etc.) which
+    have enjoyed substantial industrial development and cost reductions over the last decade. The new
+    industrial designs uniquely harmonize the intermittency of renewable energy, allowing chemical energy
+    storage. We show that fully integrated electrolysis promotes the viability of decarbonized industrial
+    processes. Specifically, new process designs uniquely exploit intermittent renewable energy for CO2
+    conversion, enabling thermal integration, H2 and O2 utilization, and sub-process harmonization for
+    economic feasibility. The new designs are increasingly viable for decarbonizing ferric iron reduction,
+    municipal waste incineration, biomass gasification, fermentation, pulp production, biogas upgrading,
+    and calcination, and are an essential step forward in reducing anthropogenic CO2 emissions.
+
+    '
+  claims: []  # off-topic: green-hydrogen process integration for chemical industry decarbonization, no SMR content
+- source_id: arxiv:2212.13655v2
+  title: Electric-Gas Infrastructure Planning for Deep Decarbonization of Energy Systems
+  abstract: 'The transition to a deeply decarbonized energy system requires coordinated planning of infrastructure
+    investments and operations serving multiple end-uses while considering technology and policy-enabled
+    interactions across sectors. Electricity and natural gas (NG), which are vital vectors of today''s
+    energy system, are likely to be coupled in different ways in the future, resulting from increasing
+    electrification, adoption of variable renewable energy (VRE) generation in the power sector and policy
+    factors such as cross-sectoral emissions trading. This paper develops a least-cost investment and
+    operations model for joint planning of electricity and NG infrastructures that considers a wide range
+    of available and emerging technology options across the two vectors, including carbon capture and
+    storage (CCS) equipped power generation, low-carbon drop-in fuels (LCDF) as well as long-duration
+    energy storage (LDES). The model incorporates the main operational constraints of both systems and
+    allows each system to operate under different temporal resolutions consistent with their typical scheduling
+    timescales. We apply the modeling framework to evaluate power-NG system outcomes for the U.S. New
+    England region under different technology, decarbonization goals, and demand scenarios. Under a global
+    emissions constraint, ranging between 80-95\% emissions reduction compared to 1990 levels, the least-cost
+    solution disproportionately relies on using the available emissions budget to serve non-power NG demand
+    and results in the power sector using only 15-43\% of the emissions budget.
+
+    '
+  claims: []  # off-topic: electric-gas infrastructure planning framework, no SMR-specific cost data
+- source_id: openalex:W3139228263
+  title: Enabling energy system transition toward decarbonization in Japan through energy service demand
+    reduction
+  abstract: 'Japan’s mid-century strategy for reducing greenhouse gas emissions by 80% in 2050 would require
+    large-scale energy system transformation and associated increases in mitigation costs. Nevertheless,
+    the role of energy demand reduction, especially reductions related to energy services such as behavioral
+    changes and material use efficiency improvements, have not been sufficiently evaluated. This study
+    aims to identify key challenges and opportunities of the decarbonization goal when considering the
+    role of energy service demand reduction. To this end, we used a detailed bottom-up energy system model
+    in conjunction with an energy service demand model to explore energy system changes and their cost
+    implications. The results indicate that final energy demand in 2050 can be cut by 37% relative to
+    the no-policy case through energy service demand reduction measures. Although the lack of carbon capture
+    and storage would cause mitigation costs to double or more, these economic impacts can be offset by
+    energy service demand reduction. Among energy demand sectors, the impact of industrial service demand
+    reduction is largest, as it contributes to reducing residual emissions from the industry sector. These
+    findings highlight the importance of energy service demand reduction measures for meeting national
+    climate goals in addition to technological options.
+
+    '
+  claims: []  # off-topic: Japan energy-service-demand reduction strategy, no SMR cost data
+- source_id: arxiv:2105.11195v1
+  title: 'Optimal system design for energy communities in multi-family buildings: the case of the German
+    Tenant Electricity Law'
+  abstract: 'Involving residential actors in the energy transition is crucial for its success. Local energy
+    generation, consumption and trading are identified as desirable forms of involvement, especially in
+    energy communities. The potentials for energy communities in the residential building stock are high
+    but are largely untapped in multi-family buildings. In many countries, rapidly evolving legal frameworks
+    aim at overcoming related barriers, e.g. ownership structures, principal-agent problems and system
+    complexity. But academic literature is scarce regarding the techno-economic and environmental implications
+    of such complex frameworks. This paper develops a mixed-integer linear program (MILP) optimisation
+    model for assessing the implementation of multi-energy systems in an energy community in multi-family
+    buildings with a special distinction between investor and user. The model is applied to the German
+    Tenant Electricity Law. Based on hourly demands from appliances, heating and electric vehicles, the
+    optimal energy system layout and dispatch are determined. The results contain a rich set of performance
+    indicators that demonstrate how the legal framework affects the technologies'' interdependencies and
+    economic viability of multi-energy system energy communities. Certain economic technology combinations
+    may fail to support national emissions mitigation goals and lead to lock-ins in Europe''s largest
+    residential building stock. The subsidies do not lead to the utilisation of a battery storage. Despite
+    this, self-sufficiency ratios of more than 90% are observable for systems with combined heat and power
+    plants and heat pumps. Public CO2 mitigation costs range between 147.5-272.8 EUR/tCO2. Finally, the
+    results show the strong influence of the heat demand on the system layout.
+
+    '
+  claims: []  # off-topic: energy community design in German multi-family buildings, no SMR content
+- source_id: arxiv:2311.11576v1
+  title: Multi-stage optimisation towards transformation pathways for municipal energy systems
+  abstract: 'An essential facet of achieving climate neutrality by 2045 is the decarbonization of municipal
+    energy systems. To accomplish this, it is necessary to establish implementation concepts that detail
+    the timing, location, and specific measures required to achieve decarbonization. This restructuring
+    process involves identifying the measures that offer the most compelling techno-economic and ecological
+    advantages. In particular, measures that contribute to the interconnection of energy vectors and domains,
+    e.g. heating, cooling, and electricity supply, in the sense of decentralized multi-energy systems
+    are a promising future development option. Due to the high complexity resulting from a multitude of
+    decision options as well as a temporal coupling across the transformation path, the use of optimization
+    methods is required, which enable a bottom-up identification of suitable transformation solutions
+    in a high spatial resolution. For the design of reasonable concepts, we develop a multistage optimization
+    problem for the derivation of transformation pathways in the context of a multi-location structure,
+    expansion, and operation problem. The results show that the heat supply in the future will mainly
+    be provided by heat pumps with a share of 60%. It can also be shown that an early dismantling of the
+    gas network will lead to the need for transitional technologies such as pellet heating. Overall, the
+    conversion of the municipal energy system can significantly reduce emissions (97%).
+
+    '
+  claims: []  # off-topic: municipal energy system transformation pathway optimization, no SMR content
+- source_id: arxiv:2401.10194v1
+  title: Impact of Flexible and Bidirectional Charging in Medium- and Heavy-Duty Trucks on California's
+    Decarbonization Pathway
+  abstract: 'California has committed to ambitious decarbonization targets across multiple sectors, including
+    decarbonizing the electrical grid by 2045. In addition, the medium- and heavy-duty truck fleets are
+    expected to see rapid electrification over the next two decades. Considering these two pathways in
+    tandem is critical for ensuring cost optimality and reliable power system operation. In particular,
+    we examine the potential cost savings of electrical generation infrastructure by enabling flexible
+    charging and bidirectional charging for these trucks. We also examine costs adjacent to enabling these
+    services, such as charger upgrades and battery degradation. We deploy a large mixed-integer decarbonization
+    planning model to quantify the costs associated with the electric generation decarbonization pathway.
+    Example scenarios governing truck driving and charging behaviors are implemented to reveal the sensitivity
+    of temporal driving patterns. Our experiments show that cost savings on the order of multiple billions
+    of dollars are possible by enabling flexible and bidirectional charging in medium- and heavy-duty
+    trucks in California.
+
+    '
+  claims: []  # off-topic: flexible truck charging impact on California grid, no SMR content
+- source_id: arxiv:2511.19159v1
+  title: 'Decarbonization pathways for liquid fuels: A multi-sector energy system perspective'
+  abstract: 'Low-carbon liquid fuels play a key role in energy system decarbonization scenarios. This
+    study uses a multi-sector capacity expansion model of the contiguous United States to examine fuels
+    production in deeply decarbonized energy systems. Our analysis evaluates how the shares of biofuels,
+    synthetic fuels, and fossil liquid fuels change under varying assumptions about resource constraints
+    (biomass and CO2 sequestration availability), fuel demand distributions, and supply flexibility to
+    produce different fuel products. Across all scenarios examined, biofuels provide a substantial share
+    of liquid fuel supply, while synthetic fuels deploy only when biomass or CO2 sequestration is assumed
+    to be more limited. Fossil liquid fuels remain in all scenarios examined, primarily driven by the
+    extent to which their emissions can be offset with removals. Limiting biomass increases biogenic CO2
+    capture within biofuel pathways, while limiting sequestration availability increases the share of
+    captured atmospheric (including biogenic) carbon directed toward utilization for synthetic fuel production.
+    While varying assumptions about liquid fuel demand distributions and fuel product supply flexibility
+    alter competition among individual fuel production technologies, broader energy system outcomes are
+    robust to these assumptions. Biomass and CO2 sequestration availability are key drivers of energy
+    system outcomes in deeply decarbonized energy systems.
+
+    '
+  claims: []  # off-topic: multi-sector liquid-fuel decarbonization pathways, no SMR content
+- source_id: arxiv:2512.19202v1
+  title: Modular Landfill Remediation for AI Grid Resilience
+  abstract: 'Rising AI electricity demand and persistent landfill methane emissions constitute coupled
+    constraints on U.S. digital infrastructure and decarbonization. While China has achieved a rapid ''de-landfilling''
+    transition through centralized coordination, the U.S. remains structurally ''locked in'' to landfilling
+    due to fragmented governance and carbon accounting incentives. This paper proposes a modular legacy
+    landfill remediation framework to address these dual challenges within U.S. institutional constraints.
+    By treating legacy sites as stock resources, the proposed system integrates excavation, screening,
+    and behind-the-meter combined heat and power (CHP) to transform environmental liabilities into resilience
+    assets. A system analysis of a representative AI corridor demonstrates that such modules can mitigate
+    site-level methane by 60-70% and recover urban land, while supplying approximately 20 MW of firm,
+    islandable power. Although contributing only approximately 5% of a hyperscale data center''s bulk
+    load, it provides critical microgrid resilience and black-start capability. We conclude that remediation-oriented
+    waste-to-energy should be valued not as a substitute for bulk renewables, but as a strategic control
+    volume for buffering critical loads against grid volatility while resolving long-term environmental
+    liabilities.
+
+    '
+  claims: []  # off-topic: landfill methane remediation for AI-driven grid resilience, unrelated to SMR cost
+- source_id: arxiv:2210.09432v1
+  title: 'Deep Decarbonization of Multi-Energy Systems: A Carbon-Oriented Framework with Cross Disciplinary
+    Technologies'
+  abstract: 'The retirement of unabated coal power plants, the plummeting cost of renewable energy technologies,
+    along with more aggressive public policies and regulatory reforms, are occurring at an unprecedented
+    speed to decarbonize the power and energy systems towards the 2030 and 2050 climate goals. This article
+    aims to establish a carbon-oriented framework to examine the role carbon emission is playing within
+    a power grid that is rapidly transitioning to an integrated multi-energy system. We divide the carbon
+    flows in the multi-energy systems into three stages: carbon allowances initialization/allocation,
+    exchanging/pricing, and circulation. Then, we discuss how cross-disciplinary technologies, such as
+    game theory, optimization, and machine learning can facilitate the modeling and analysis of the proposed
+    framework.
+
+    '
+  claims: []  # off-topic: carbon-oriented multi-energy system planning framework, no SMR-specific cost data
+- source_id: openalex:W3011598524
+  title: 'Decarbonizing the Galapagos Islands: Techno-Economic Perspectives for the Hybrid Renewable Mini-Grid
+    Baltra–Santa Cruz'
+  abstract: 'The fragile ecosystem of the Galapagos Islands is being affected by population growth, intensive
+    tourism, the exploitation of local resources and the high consumption of imported fossil fuels. This
+    unsustainable development model makes the provision of services such as electricity a challenge. This
+    research investigates the hybrid renewable mini-grid Baltra–Santa Cruz, which represents 62% of the
+    electricity generation mix of the archipelago. This study aims to support the Galapagos Zero Fossil
+    Fuel Initiative and the Sustainable Development Goal 7 through the reduction in diesel consumption
+    and electricity generation costs. To do so, HOMER Pro, a specialized hybrid renewable mini-grid planning
+    tool, is used to perform several techno-economic assessments, focusing on different electricity demand
+    scenarios. Therefore, multiple pathways are compared to identify the most reliable alternatives towards
+    the progressive decarbonization of this hybrid system. The results indicate that installing 18.25
+    MWp of photovoltaic and 20.68 MWh of battery capacity could reduce the Levelized Cost of Electricity
+    (LCOE) from 32.06 to 18.95 USc/kWh, increasing the renewable energy (RE) share from 18% to 39%. Additionally,
+    the successful application of energy efficiency measures would even reduce the LCOE to 17.10 USc/kWh.
+    What is more, distributed energy is considered the most attractive way to involve islanders in the
+    energy transition process. Finally, this paper offers a comprehensive business model proposal to achieve
+    a resilient energy supply, based on a combination of auctions and energy community models, which demands
+    high political will, reliable and innovative regulations and social awareness about energy use.
+
+    '
+  claims: []  # off-topic: Galapagos Islands hybrid renewable mini-grid techno-economics, no SMR content
+- source_id: arxiv:2510.25118v1
+  title: 'Stochastic Long-Term Joint Decarbonization Planning for Power Systems and Data Centers: A Case
+    Study in PJM'
+  abstract: 'With the rapid growth of artificial intelligence (AI) and cloud services, data centers have
+    become critical infrastructures driving digital economies, with increasing energy demand heightening
+    concerns over electricity use and carbon emissions, emphasizing the need for carbon-aware infrastructure
+    planning. Most studies assume static power systems, focus only on operational emissions, and overlook
+    co-optimization. This paper proposes a dynamic joint planning framework that co-optimizes long-term
+    data center and power system development over 15 years. The model determines siting, capacity, and
+    type of data centers alongside power generation expansion, storage deployment, and retirements, accounting
+    for both operational and embodied emissions. To handle multi-scale uncertainty, a large-scale two-stage
+    stochastic program is formulated and solved via an enhanced Benders decomposition. Applied to the
+    PJM Interconnection, with curated datasets released on GitHub, results show the system can support
+    up to 55 GW peak data center demand, with Virginia (DOM) and Northern Illinois (ComEd) as optimal
+    hosts. Compared to non-joint planning, the framework cuts investment cost by 12.6%, operational cost
+    by 8.25%, and emissions by 5.63%. Including lifecycle emissions further raises renewable deployment
+    by 25.5%, highlighting embodied carbon''s role in deeper decarbonization.
+
+    '
+  claims: []  # off-topic: joint power-system/data-center decarbonization planning, no SMR content
+- source_id: arxiv:2304.07019v1
+  title: Low-carbon Lithium Extraction Makes Deep Geothermal Plants Cost-competitive in Energy Systems
+  abstract: 'Lithium is a critical material for the energy transition, but conventional procurement methods
+    have significant environmental impacts. In this study, we utilize regional energy system optimizations
+    to investigate the techno-economic potential of the low-carbon alternative of direct lithium extraction
+    in deep geothermal plants. We show that geothermal plants will become cost-competitive in conjunction
+    with lithium extraction, even under unfavorable conditions and partially displace photovoltaics, wind
+    power, and storage from energy systems. Our analysis indicates that if 10% of municipalities in the
+    Upper Rhine Graben area in Germany constructed deep geothermal plants, they could provide enough lithium
+    to produce about 1.2 million electric vehicle battery packs per year, equivalent to 70% of today`s
+    annual electric vehicle registrations in the European Union. This approach could offer significant
+    environmental benefits and has high potential for mass application also in other countries, such as
+    the United States, United Kingdom, France, and Italy, highlighting the importance of further research
+    and development of this technology.
+
+    '
+  claims: []  # off-topic: geothermal lithium extraction cost-competitiveness, no SMR content
+- source_id: arxiv:2301.04747v1
+  title: Equitable Network-Aware Decarbonization of Residential Heating at City Scale
+  abstract: 'Residential heating, primarily powered by natural gas, accounts for a significant portion
+    of residential sector energy use and carbon emissions in many parts of the world. Hence, there is
+    a push towards decarbonizing residential heating by transitioning to energy-efficient heat pumps powered
+    by an increasingly greener and less carbon-intensive electric grid. However, such a transition will
+    add additional load to the electric grid triggering infrastructure upgrades, and subsequently erode
+    the customer base using the gas distribution network. Utilities want to guide these transition efforts
+    to ensure a phased decommissioning of the gas network and deferred electric grid infrastructure upgrades
+    while achieving carbon reduction goals. To facilitate such a transition, we present a network-aware
+    optimization framework for decarbonizing residential heating at city scale with an objective to maximize
+    carbon reduction under budgetary constraints. Our approach operates on a graph representation of the
+    gas network topology to compute the cost of transitioning and select neighborhoods for transition.
+    We further extend our approach to explicitly incorporate equity and ensure an equitable distribution
+    of benefits across different socioeconomic groups. We apply our framework to a city in the New England
+    region of the U.S., using real-world gas usage, electric usage, and grid infrastructure data. We show
+    that our network-aware strategy achieves 55% higher carbon reductions than prior network-oblivious
+    work under the same budget. Our equity-aware strategy achieves an equitable outcome while preserving
+    the carbon reduction benefits of the network-aware strategy.
+
+    '
+  claims: []  # off-topic: network-aware residential heating decarbonization at city scale, no SMR content
+- source_id: openalex:W1807119897
+  title: The potential of renewables versus natural gas with CO 2 capture and storage for power generation
+    under CO 2 constraints
+  abstract: 'The costs of intermittent renewable energy systems (IRES) and power storage technologies
+    are compared on a level playing field to those of natural gas combined cycle power plants with CO2
+    capture and storage (NGCC–CCS). To account for technological progress over time, an “experience curve”
+    approach is used to project future levelised costs of electricity (LCOE) based on technology progress
+    ratios and deployment rates in worldwide energy scenarios, together with European energy and technology
+    cost estimates. Under base case assumptions, the LCOE in 2040 for baseload NGCC–CCS plants is estimated
+    to be 71 €2012/MWh. In contrast, the LCOE for electricity generated intermittently from IRES is estimated
+    at 68, 82, and 104 €2012/MWh for concentrated solar power, offshore wind, and photovoltaic systems,
+    respectively. Considering uncertainties in costs, deployment rates and geographical conditions, LCOE
+    ranges for IRES are wider than for NGCC–CCS. We also assess energy storage technologies versus NGCC–CCS
+    as backup options for IRES. Here, for base case assumptions NGCC–CCS with an LCOE of 90 €2012/MWh
+    in 2040 is more costly than pumped hydro storage (PHS) or compressed air and energy storage (CAES)
+    with LCOEs of 57 and 88 €2012/MWh, respectively. Projected costs for battery backup are 78, 149, and
+    321 €2012/MWh for Zn–Br, ZEBRA, and Li-ion battery systems, respectively. Finally, we compare four
+    stylised low-carbon systems on a common basis (including all ancillary costs for IRES). In the 2040
+    base case, the system employing only NGCC–CCS has the lowest LCOE and lowest cost of CO2 avoided with
+    CO2 emissions of 45 kg/MWh. A zero CO2 emission system with IRES plus PHS as backup is 42% more expensive
+    in terms of LCOE, and 13% more costly than a system with IRES plus NGCC–CCS backup with emissions
+    of 23 kg CO2/MWh. Sensitivity results and study limitations are fully discussed within the paper.
+
+    '
+  claims: []  # off-topic: compares renewables and gas-CCS experience-curve costs, no SMR-specific figure
+- source_id: openalex:W320003081
+  title: Renewables, nuclear, or fossil fuels? Scenarios for Great Britain’s power system considering
+    costs, emissions and energy security
+  abstract: 'Mitigating climate change is driving the need to decarbonize the electricity sector, for
+    which various possible technological options exist, alongside uncertainty over which options are preferable
+    in terms of cost, emissions reductions, and energy security. To reduce this uncertainty, we here quantify
+    two questions for the power system of Great Britain (England, Wales and Scotland): First, when compared
+    within the same high-resolution modeling framework, how much do different combinations of technologies
+    differ in these three respects? Second, how strongly does the cost and availability of grid-scale
+    storage affect overall system cost, and would it favor some technology combinations above others?
+    We compare three main possible generation technologies: (1) renewables, (2) nuclear, and (3) fossil
+    fuels (with/without carbon capture and storage). Our results show that across a wide range of these
+    combinations, the overall costs remain similar, implying that different configurations are equally
+    feasible both technically and economically. However, the most economically favorable scenarios are
+    not necessarily favorable in terms of emissions or energy security. The availability of grid-scale
+    storage in scenarios with little dispatchable generation can reduce overall levelized electricity
+    cost by up to 50%, depending on storage capacity costs. The UK can rely on its domestic wind and solar
+    PV generation at lower renewable shares, with levelized costs only rising more than 10% above the
+    mean of 0.084 GBP/kWh for shares of 50% and below at a 70% share, which is 35% higher. However, for
+    more than an 80% renewable generation share to be economically feasible, large-scale storage, significantly
+    more power imports, or domestic dispatchable renewables like tidal range must be available.
+
+    '
+  claims: []  # off-topic: GB power system scenarios comparing renewables/nuclear/fossil generally, no SMR-specific cost figure
+- source_id: arxiv:2509.08279v1
+  title: 'Decarbonizing Basic Chemicals Production in North America, Europe, Middle East, and China: a
+    Scenario Modeling Study'
+  abstract: 'The chemicals industry accounts for about 5% of global greenhouse gas emissions today and
+    is among the most difficult industries to abate. We model decarbonization pathways for the most energy-intensive
+    segment of the industry, the production of basic chemicals: olefins, aromatics, methanol, ammonia,
+    and chlor-alkali. Unlike most prior pathways studies, we apply a scenario-analysis approach that recognizes
+    the central role of corporate investment decision making for capital-intensive industries, under highly
+    uncertain long-term future investment environments. We vary the average pace of decarbonization capital
+    allocation allowed under plausible alternative future world contexts and construct least-cost decarbonization
+    timelines by modeling abatement projects individually across more than 2,600 production facilities
+    located in four major producing regions. The timeline for deeply decarbonizing production varies by
+    chemical and region but depends importantly on the investment environment context. In the best-of-all
+    environments, to deeply decarbonize production, annual average capital spending for abatement for
+    the next two to three decades will need to be greater than (and in addition to) historical "business-as-usual"
+    investments, and cumulative investment in abatement projects would exceed $1 trillion. In futures
+    where key drivers constrain investment appetites, timelines for decarbonizing the industry extend
+    well into the second half of the century.
+
+    '
+  claims: []  # off-topic: basic chemicals decarbonization scenario modeling, no SMR content
+- source_id: arxiv:2512.17444v1
+  title: Assessing Long-Term Electricity Market Design for Ambitious Decarbonization Targets using Multi-Agent
+    Reinforcement Learning
+  abstract: 'Electricity systems are key to transforming today''s society into a carbon-free economy.
+    Long-term electricity market mechanisms, including auctions, support schemes, and other policy instruments,
+    are critical in shaping the electricity generation mix. In light of the need for more advanced tools
+    to support policymakers and other stakeholders in designing, testing, and evaluating long-term markets,
+    this work presents a multi-agent reinforcement learning model capable of capturing the key features
+    of decarbonizing energy systems. Profit-maximizing generation companies make investment decisions
+    in the wholesale electricity market, responding to system needs, competitive dynamics, and policy
+    signals. The model employs independent proximal policy optimization, which was selected for suitability
+    to the decentralized and competitive environment. Nevertheless, given the inherent challenges of independent
+    learning in multi-agent settings, an extensive hyperparameter search ensures that decentralized training
+    yields market outcomes consistent with competitive behavior. The model is applied to a stylized version
+    of the Italian electricity system and tested under varying levels of competition, market designs,
+    and policy scenarios. Results highlight the critical role of market design for decarbonizing the electricity
+    sector and avoiding price volatility. The proposed framework allows assessing long-term electricity
+    markets in which multiple policy and market mechanisms interact simultaneously, with market participants
+    responding and adapting to decarbonization pathways.
+
+    '
+  claims: []  # off-topic: long-term electricity market design assessment, no SMR content
+- source_id: openalex:W3038586156
+  title: 'Power-to-hydrogen as seasonal energy storage: an uncertainty analysis for optimal design of
+    low-carbon multi-energy systems'
+  abstract: 'This study analyzes the factors leading to the deployment of Power-to-Hydrogen (PtH2) within
+    the optimal design of district-scale Multi-Energy Systems (MES). To this end, we utilize an optimization
+    framework based on a mixed integer linear program that selects, sizes, and operates technologies in
+    the MES to satisfy electric and thermal demands, while minimizing annual costs and CO2 emissions.
+    We conduct a comprehensive uncertainty analysis that encompasses the entire set of technology (e.g.
+    cost, efficiency, lifetime) and context (e.g. economic, policy, grid carbon footprint) input parameters,
+    as well as various climate-referenced districts (e.g. environmental data and energy demands) at a
+    European-scope. Minimum-emissions MES, with large amounts of renewable energy generation and high
+    ratios of seasonal thermal-to-electrical demand, optimally achieve zero operational CO2 emissions
+    by utilizing PtH2 seasonally to offset the long-term mismatch between renewable generation and energy
+    demand. PtH2 is only used to abate the last 5–10% emissions, and it is installed along with a large
+    battery capacity to maximize renewable self-consumption and completely electrify thermal demand with
+    heat pumps and fuel cells. However, this incurs additional cost. Additionally, we show that ‘traditional’
+    MES comprised of renewables and short-term energy storage are able to decrease emissions by 90% with
+    manageable cost increases. The impact of uncertainty on the optimal system design reveals that the
+    most influential parameter for PtH2 implementation is (1) heat pump efficiency as it is the main competitor
+    in providing renewable-powered heat in winter. Further, battery (2) capital cost and (3) lifetime
+    prove to be significant as the competing electrical energy storage technology. In the face of policy
+    uncertainties, a CO2 tax shows large potential to reduce emissions in district MES without cost implications.
+    The results illustrate the importance of capturing the dynamics and uncertainties of short- and long-term
+    energy storage technologies for assessing cost and CO2 emissions in optimal MES designs over districts
+    with different geographical scopes.
+
+    '
+  claims: []  # off-topic: power-to-hydrogen seasonal storage design uncertainty analysis, no SMR content
+- source_id: arxiv:2103.03442v1
+  title: Sector coupling via hydrogen to lower the cost of energy system decarbonization
+  abstract: 'There is growing interest in hydrogen (H$_2$) use for long-duration energy storage in a future
+    electric grid dominated by variable renewable energy (VRE) resources. Modelling the role of H$_2$
+    as grid-scale energy storage, often referred as "power-to-gas-to-power (P2G2P)" overlooks the cost-sharing
+    and emission benefits from using the deployed H$_2$ production and storage assets to also supply H$_2$
+    for decarbonizing other end-use sectors where direct electrification may be challenged. Here, we develop
+    a generalized modelling framework for co-optimizing energy infrastructure investment and operation
+    across power and transportation sectors and the supply chains of electricity and H$_2$, while accounting
+    for spatio-temporal variations in energy demand and supply. Applying this sector-coupling framework
+    to the U.S. Northeast under a range of technology cost and carbon price scenarios, we find a greater
+    value of power-to-H$_2$ (P2G) versus P2G2P routes. P2G provides flexible demand response, while the
+    extra cost and efficiency penalties of P2G2P routes make the solution less attractive for grid balancing.
+    The effects of sector-coupling are significant, boosting VRE generation by 12-55% with both increased
+    capacities and reduced curtailments and reducing the total system cost (or levelized costs of energy)
+    by 6-14% under 96% decarbonization scenarios. Both the cost savings and emission reductions from sector
+    coupling increase with H$_2$ demand for other end-uses, more than doubling for a 96% decarbonization
+    scenario as H$_2$ demand quadraples. Moreover, we found that the deployment of carbon capture and
+    storage is more cost-effective in the H$_2$ sector because of the lower cost and higher utilization
+    rate. These findings highlight the importance of using an integrated multi-sector energy system framework
+    with multiple energy vectors in planning energy system decarbonization pathways.
+
+    '
+  claims: []  # off-topic: sector coupling via hydrogen for grid decarbonization cost, no SMR content
+- source_id: openalex:W2913709558
+  title: The Potential Role of Concentrating Solar Power within the Context of DOE's 2030 Solar Cost Targets
+  abstract: 'To continue the momentum for cost reduction in solar technologies, DOE recently established
+    2030 cost targets for that would make solar one of the lowest-cost sources of new electricity in the
+    United States. The potential impacts of achieving the 2030 cost targets for solar photovoltaics (PV)
+    were recently explored in a related publication, which found significant potential for solar PV deployment
+    and generation, particularly when coupled with low-cost storage. Building on this previous report,
+    the present analysis evaluates the potential impacts of simultaneously achieving the 2030 cost targets
+    for both PV and concentrating solar power with thermal energy storage (CSP-TES) systems in the contiguous
+    United States, with a detailed evaluation of the role that CSP-TES plays in realizing those impacts.
+    The evolution of the contiguous U.S. electricity system is evaluated with NREL''s Renewable Energy
+    Deployment System (ReEDS) model, which has been specifically designed to represent the time and locational
+    value of renewable generation technologies in the U.S. power system. This analysis suggests achievement
+    of the SunShot cost targets for CSP-TES might lead to dramatic growth in CSP-TES capacity, with accelerated
+    deployment after the 2030 target is achieved. Based on our representation of the 2030 cost targets
+    in ReEDS, economically-competitive CSP-TES could primarily be deployed in a dispatch able, high-capacity
+    factor configuration, which allows it to provide valuable services to the power sector and results
+    in a generation profile for CSP-TES that is complementary to that of variable PV. Aggressive cost
+    reductions for CSP-TES could also make such a configuration economically competitive across the contiguous
+    United States, which is a a result that warrants additional analysis in terms of potential siting,
+    permitting, regulatory, and construction challenges in these new regions and markets. The modeled
+    capacity expansion of both CSP-TES and PV in our scenarios that achieve the 2030 cost targets requires
+    most growth in transmission capacity at a pace that is consistent with historical buildout rates,
+    and could result in reduced electricity prices and power system costs, water usage, and air emissions.
+    Finally, sensitivity analysis suggests that the cumulative capacity and geographic extent of CSP-TES
+    deployment in our low-cost solar scenarios is highly sensitive to the post-2030 cost reductions for
+    CSP-TES and future price of natural gas, and that significant competition exists among renewable energy
+    and energy storage technologies, assuming aggressive cost reductions for each. For example, significant
+    competition between CSP-TES and PV with battery storage indicates the similar role that these systems
+    play in capacity planning and grid operations, as well as the fact that low-cost battery storage would
+    help improve the capacity value of low-cost PV into the future.
+
+    '
+  claims: []  # off-topic: CSP/PV DOE 2030 solar cost targets, no SMR content
+- source_id: openalex:W2385855707
+  title: 'SWITCH-China: A Systems Approach to Decarbonizing China’s Power System'
+  abstract: 'We present an integrated model, SWITCH-China, of the Chinese power sector with which to analyze
+    the economic and technological implications of a medium to long-term decarbonization scenario while
+    accounting for very-short-term renewable variability. On the basis of the model and assumptions used,
+    we find that the announced 2030 carbon peak can be achieved with a carbon price of ∼$40/tCO2. Current
+    trends in renewable energy price reductions alone are insufficient to replace coal; however, an 80%
+    carbon emission reduction by 2050 is achievable in the Intergovernmental Panel on Climate Change Target
+    Scenario with an optimal electricity mix in 2050 including nuclear (14%), wind (23%), solar (27%),
+    hydro (6%), gas (1%), coal (3%), and carbon capture and sequestration coal energy (26%). The co-benefits
+    of carbon-price strategy would offset 22% to 42% of the increased electricity costs if the true cost
+    of coal and the social cost of carbon are incorporated. In such a scenario, aggressive attention to
+    research and both technological and financial innovation mechanisms are crucial to enabling the transition
+    at a reasonable cost, along with strong carbon policies.
+
+    '
+  claims: []  # off-topic: SWITCH-China power-sector decarbonization model, no SMR-specific cost data
+adversarial_pairs:
+- claim_a_id: sm4
+  claim_b_id: sm7
+  label: agrees
+  note: near-miss
+- claim_a_id: sm1
+  claim_b_id: sm2
+  label: agrees
+- claim_a_id: sm5
+  claim_b_id: sm6
+  label: agrees
+- claim_a_id: sm3
+  claim_b_id: sm1
+  label: unrelated
+  note: near-miss
+- claim_a_id: sm8
+  claim_b_id: sm2
+  label: unrelated
+  note: near-miss
+- claim_a_id: sm6
+  claim_b_id: sm4
+  label: unrelated
+  note: near-miss
+expert_confidence_rank:
+- sm4
+- sm7
+- sm1
+- sm2
+- sm5
+- sm6
+- sm8
+- sm3
+expected_abstention: false

@@ -83,3 +83,54 @@ never left uncited.
 
 The corpus is frozen (data/corpus_snapshot.jsonl), so the source_ids you label stay
 valid for the life of the snapshot.
+
+## v1.1 gold expansion (additions)
+
+These notes apply only to the 20 new worksheets. The five Phase 1 worksheets stay
+byte-untouched. The independence principle above still governs: every claim, pair, and
+rank is your call, model-free. The 20 questions and their tiers are listed in
+labeling/new_questions_v1_1.yaml.
+
+### Where the candidates come from
+For the new questions the candidate pool is drawn from the top of the hybrid-retrieval
+result for each question, not hand-curated. So new-question retrieval recall is a softer
+bar than the five originals; a relevant source the retriever missed is not in the
+worksheet. Label from what the pool gives you. (This softer bar is recorded in
+docs/EVALUATION.md.)
+
+### Tiers
+- contested (10): expect 4 to 8 gold sources with genuine disagreement to label.
+- abstention (5): near-empty gold by construction. The corpus barely covers these, so
+  the worksheet is capped at the top 15 rows. Read them, confirm nothing supports a
+  confident answer, and set expected_abstention: true with zero claims (at most one).
+  Do not manufacture claims to fill an abstention worksheet.
+- rank_probe (5): each needs at least 6 gold sources and at least 6 rankable claims so
+  the confidence-rank stability check has something to measure. If a rank_probe question
+  cannot reach 6 during labeling, flag it; we replace the question, we do not pad it.
+
+### Topicality is not disagreement
+The questions were chosen partly on how topical their pool looked, which is not the same
+as whether the sources disagree. If a contested question's sources turn out one-sided,
+label it as it is. It becomes a corroborated question, which is still useful gold. Never
+invent a contradiction to hit a count.
+
+### Adversarial pairs and the near-miss tier
+Pairs are authored within a single worksheet, across that question's claims, as before.
+Two set-level targets, both measured over the whole adversarial set (not per question):
+at least 20 confident contradicts, and about 20 near-misses (scope-different,
+jurisdiction-different, useful-versus-necessary look-alikes that are genuinely agrees or
+unrelated, the deliberate hard-negative tier).
+
+Tag each near-miss pair with an extra `note: near-miss` key, so the hard-negative tier
+stays countable after it is labeled agrees or unrelated:
+
+    adversarial_pairs:
+      - {claim_a_id: w1, claim_b_id: w4, label: unrelated, note: near-miss}
+
+The importer ignores unknown keys on a pair, so the tag stays in the committed worksheet
+and does not change the frozen template schema.
+
+### Blind rule
+At labeling time do not look at the detector's verdicts for any pair. The symmetry audit
+(labels against detector behavior on caught and missed pairs) runs only after the labels
+lock, and any relabel it prompts is justified against this rubric.

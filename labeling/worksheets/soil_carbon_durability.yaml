@@ -1,0 +1,267 @@
+question_id: soil_carbon_durability
+question: "Does agricultural soil carbon sequestration provide durable and verifiable climate mitigation?"
+# For each candidate: read the abstract, write 1-3 atomic claims it makes about
+# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# polarity = affirms | denies | qualifies.
+candidates:
+  - source_id: openalex:W2940358366
+    title: "Responses of soil carbon sequestration to climate‐smart agriculture practices: A meta‐analysis"
+    abstract: |
+      Meta-analysis of 3,049 paired measurements from 417 peer-reviewed articles on climate-smart agriculture (CSA) practices (conservation tillage, cover crops, biochar). Biochar applications were most effective for increasing soil organic carbon (SOC) content (+39%), followed by cover crops (+6%) and conservation tillage (+5%). Effects were more pronounced in warmer climates or lower nitrogen inputs. Concludes that, through CSA adoption, cropland could become an improved carbon sink.
+    claims:
+      - claim_id: sc1
+        claim_text: "Climate-smart agriculture practices (biochar, cover crops, conservation tillage) measurably increase soil organic carbon content, with biochar producing the largest gain (+39%)."
+        polarity: affirms
+      - claim_id: sc2
+        claim_text: "With appropriate management practices, cropland can become an improved carbon sink for climate mitigation."
+        polarity: affirms
+  - source_id: openalex:W2797035059
+    title: "Estimating geological CO2 storage security to deliver on climate mitigation"
+    abstract: |
+      Models geological CCS storage security over 10,000 years: well-regulated storage retains >98% of injected CO2 subsurface, but long-term subsurface behavior remains a key uncertainty.
+    claims: []          # NEAR-MISS: durability-of-storage theme, but this concerns geological CCS injection, a different mechanism from agricultural soil carbon sequestration.
+  - source_id: openalex:W2969592549
+    title: "How to measure, report and verify soil carbon change to realize the potential of soil carbon sequestration for atmospheric greenhouse gas removal"
+    abstract: |
+      Reviews methods and challenges for measuring soil organic carbon (SOC) change. SOC content "cannot be easily measured," and the lack of credible, reliable measurement/reporting/verification (MRV) platforms is a key barrier to implementing large-scale soil carbon programmes; without such platforms, investments could be considered risky. Proposes a new global MRV framework combining repeat soil surveys, long-term experiments, and models.
+    claims:
+      - claim_id: sc3
+        claim_text: "Soil organic carbon content cannot be easily measured, and the absence of credible measurement/reporting/verification platforms is a key barrier to scaling up soil carbon sequestration programmes."
+        polarity: denies
+      - claim_id: sc4
+        claim_text: "Without reliable MRV platforms, investments in soil carbon sequestration could be considered risky."
+        polarity: qualifies
+  - source_id: openalex:W2578219231
+    title: "Transient dynamics of terrestrial carbon storage: mathematical foundation and its applications"
+    abstract: |
+      Terrestrial ecosystems have absorbed roughly 30% of anthropogenic CO2 emissions, but it is unclear whether this carbon sink will endure into the future. Carbon storage capacity is time-dependent and acts as a moving attractor; actual storage chases this capacity, driven by carbon input and residence time, both of which vary with time.
+    claims:
+      - claim_id: sc5
+        claim_text: "It is unclear whether the terrestrial carbon sink (including soils) will endure into the future, since carbon storage capacity is time-dependent rather than fixed."
+        polarity: qualifies
+  - source_id: openalex:W2509211279
+    title: "Global economic consequences of deploying bioenergy with carbon capture and storage (BECCS)"
+    abstract: |
+      Integrated assessment modeling of global economic impacts of large-scale BECCS deployment under 2°C-consistent carbon pricing, including effects on fossil fuel trade and food-crop prices.
+    claims: []          # OFF-TOPIC: BECCS bioenergy-CCS economics, a different carbon-removal mechanism from agricultural soil carbon sequestration.
+  - source_id: openalex:W3117761039
+    title: "Carbon sequestration and storage potential of urban green in residential yards: A case study from Helsinki"
+    abstract: |
+      Case study estimating carbon storage/sequestration potential of trees and biochar in urban residential yards in Helsinki using the i-Tree tool; biochar contributes 65% and tree biomass 35% of estimated capacity.
+    claims: []          # NEAR-MISS: urban tree/biochar carbon storage in residential yards, not agricultural cropland soil carbon.
+  - source_id: openalex:W3048644195
+    title: "Climate change mitigation potential of wetlands and the cost-effectiveness of their restoration"
+    abstract: |
+      Meta-analysis of wetland carbon dynamics: wetlands can simultaneously be a net carbon sink yet have a net warming effect at the 100-year timescale due to methane emissions. Restoration cost-effectiveness varies widely by wetland type (coastal cheaper than inland).
+    claims: []          # NEAR-MISS: different ecosystem (wetlands, not agricultural cropland) though it shares the "sink vs. warming trade-off" theme.
+  - source_id: openalex:W2971982243
+    title: "The future of Blue Carbon science"
+    abstract: |
+      Expert-elicited top-ten pending research questions in Blue Carbon (coastal vegetated ecosystem) science, covering sequestration drivers, disturbance-related GHG release, and ecosystem extent measurement.
+    claims: []          # OFF-TOPIC: coastal/ocean "blue carbon" research agenda, not agricultural soil carbon.
+  - source_id: openalex:W2165380978
+    title: "Effects of climate extremes on the terrestrial carbon cycle: concepts, processes and potential future impacts"
+    abstract: |
+      Review of how climate extremes (droughts, heat waves, frosts, storms) disrupt terrestrial ecosystem carbon cycling, with impacts that can lag beyond the extreme event itself. Forests are expected to show the largest net effect due to large carbon pools and long recovery times; droughts have the strongest and most widespread global effect.
+    claims:
+      - claim_id: sc6
+        claim_text: "Climate extremes such as droughts can disrupt terrestrial carbon storage with lagged effects, threatening the persistence of carbon sinks over time."
+        polarity: qualifies
+  - source_id: openalex:W3080074869
+    title: "Negative emissions and the long history of carbon removal"
+    abstract: |
+      Social-science review situating current negative-emissions/carbon-removal discourse within a longer history of carbon sequestration scholarship, emphasizing political and institutional dimensions of accounting practices.
+    claims: []          # OFF-TOPIC: historiography/social-science framing of carbon removal in general, no empirical claim about soil carbon durability or verifiability.
+  - source_id: openalex:W2747275763
+    title: "Does the current trade liberalization agenda contribute to greenhouse gas emission mitigation in agriculture?"
+    abstract: |
+      CAPRI partial-equilibrium modeling of EU agricultural trade liberalization and carbon pricing effects on GHG emissions; finds emission leakage partially offsets EU savings.
+    claims: []          # OFF-TOPIC: agricultural trade policy and emissions leakage, not soil carbon sequestration durability/verifiability.
+  - source_id: openalex:W2747319455
+    title: "Temperature increase reduces global yields of major crops in four independent estimates"
+    abstract: |
+      Compiles four independent analytical methods showing that rising temperatures reduce yields of major global crops.
+    claims: []          # OFF-TOPIC: climate impact on crop yields, not soil carbon sequestration.
+  - source_id: openalex:W3139099957
+    title: "Industrial biochar systems review"
+    abstract: |
+      Reviews industrial-scale biochar production systems as a carbon-removal technology, estimating sequestration potential of roughly 0.3-2 GtCO2/yr and discussing carbon-removal market pricing.
+    claims: []          # NEAR-MISS: biochar framed as an industrial carbon-removal technology/market, distinct from agricultural soil-carbon-management practices generally.
+  - source_id: openalex:W2077766806
+    title: "Climate variability explains crop yield variability"
+    abstract: |
+      Statistical analysis showing that climate variability is a major explanatory factor for year-to-year variability in crop yields.
+    claims: []          # OFF-TOPIC: crop yield variability, not soil carbon sequestration.
+  - source_id: openalex:W3125033083
+    title: "Policy strategies for a sustainable AFOLU sector (GLOBIOM model)"
+    abstract: |
+      GLOBIOM-based analysis finding that a global carbon price could mitigate roughly 8-12 GtCO2eq/yr from the Agriculture, Forestry and Other Land Use (AFOLU) sector by 2050, about two-thirds of it from reduced deforestation/LULUCF.
+    claims:
+      - claim_id: sc7
+        # Borderline scope: AFOLU-wide estimate, not soil-carbon-specific; treated as a qualifying, broader-scope claim rather than a direct answer to the question.
+        claim_text: "Land-use sector carbon pricing (AFOLU, including agriculture) could mitigate a large volume of emissions by 2050, though most of the estimated mitigation comes from reduced deforestation rather than cropland soil carbon specifically."
+        polarity: qualifies
+  - source_id: openalex:W2775013068
+    title: "FAIR v1.3: a simple climate model calibrated for climate risk assessment"
+    abstract: |
+      Describes calibration of the FAIR simple climate model, used for climate sensitivity and impulse-response projections.
+    claims: []          # OFF-TOPIC: general climate model calibration, unrelated to soil carbon.
+  - source_id: openalex:W3001403324
+    title: "Forest carbon residence time management models"
+    abstract: |
+      Compares forest management models (conservation, storage, substitution) and their effect on forest carbon residence time and permanence.
+    claims: []          # NEAR-MISS: forest carbon residence-time/permanence, a parallel "durability" theme but a different ecosystem (forests, not agricultural soils).
+  - source_id: openalex:W3014552496
+    title: "Meta-review of consumption-based climate mitigation options"
+    abstract: |
+      Broad review of consumption-side mitigation options across sectors and their relative emissions-reduction potential.
+    claims: []          # OFF-TOPIC: broad consumption-based mitigation review, not specific to soil carbon.
+  - source_id: openalex:W2964314984
+    title: "Inter-model assessment of direct air capture with carbon storage (DACCS)"
+    abstract: |
+      Compares integrated assessment model representations of direct air capture with carbon storage (DACCS) deployment and costs.
+    claims: []          # OFF-TOPIC: direct air capture technology, a different NET mechanism from soil carbon sequestration.
+  - source_id: openalex:W2100256027
+    title: "Particulate matter and air quality assessment"
+    abstract: |
+      Assessment of particulate matter concentrations and associated air-quality impacts.
+    claims: []          # OFF-TOPIC: air quality/aerosols, unrelated to soil carbon.
+  - source_id: openalex:W3107591248
+    title: "BECCS/CO2 utilization in greenhouse agriculture"
+    abstract: |
+      Explores using captured CO2 from bioenergy carbon capture and storage (BECCS) systems for enriching greenhouse agricultural production.
+    claims: []          # OFF-TOPIC: bioenergy CCS/CO2 utilization system, not agricultural soil carbon sequestration.
+  - source_id: openalex:W1630534919
+    title: "Climate change impacts on agriculture by 2050"
+    abstract: |
+      Projects climate change impacts on global agricultural production and yields through 2050.
+    claims: []          # OFF-TOPIC: crop production/yield impacts, not soil carbon sequestration.
+  - source_id: openalex:W2591888420
+    title: "Recent advances in carbon capture and storage"
+    abstract: |
+      General technology review of carbon capture and storage (CCS) advances, mentioning soil carbon sequestration only briefly as one minor mitigation option among many.
+    claims: []          # OFF-TOPIC: general CCS technology review; soil carbon mentioned only in passing, no substantive claim about its durability/verifiability.
+  - source_id: openalex:W3044698812
+    title: "Assessment of Earth's climate sensitivity"
+    abstract: |
+      Synthesis assessment narrowing the likely range of Earth's equilibrium climate sensitivity.
+    claims: []          # OFF-TOPIC: general climate sensitivity science, unrelated to soil carbon.
+  - source_id: openalex:W2995273538
+    title: "Direct air capture with carbon storage (DACCS) explainer"
+    abstract: |
+      Overview explainer of direct air capture with carbon storage (DACCS) technology, costs, and deployment considerations.
+    claims: []          # OFF-TOPIC: direct air capture, a different NET mechanism from soil carbon.
+  - source_id: openalex:W3124285912
+    title: "Ocean-based negative emissions technologies potential"
+    abstract: |
+      Reviews the potential and uncertainties of ocean-based negative emissions technologies (e.g., ocean alkalinity enhancement, ocean fertilization).
+    claims: []          # OFF-TOPIC: ocean-based negative emissions technologies, not agricultural soil carbon.
+  - source_id: openalex:W3111351785
+    title: "Sweden BECCS policy incentives"
+    abstract: |
+      Analysis of Swedish policy incentive design for supporting bioenergy carbon capture and storage (BECCS) deployment.
+    claims: []          # OFF-TOPIC: BECCS national policy, not soil carbon sequestration.
+  - source_id: openalex:W2784534627
+    title: "Cumulative carbon emissions and economic policy"
+    abstract: |
+      Economic policy modeling relating cumulative carbon emissions budgets to optimal carbon pricing trajectories.
+    claims: []          # OFF-TOPIC: carbon pricing/economic policy modeling, unrelated to soil carbon durability or verifiability.
+  - source_id: openalex:W2766136866
+    title: "Natural climate solutions"
+    abstract: |
+      Griscom et al. assessment finding that natural climate solutions (NCS) — including improved agricultural land management alongside forest, wetland, and grassland pathways — could provide more than one-third of the cost-effective climate mitigation needed by 2030 to hold warming below 2°C.
+    claims:
+      - claim_id: sc8
+        claim_text: "Improved agricultural land management, as part of a broader portfolio of natural climate solutions, can provide a substantial share of cost-effective climate mitigation needed by 2030."
+        polarity: affirms
+  - source_id: openalex:W3196502007
+    title: "The role of Blue Carbon in climate mitigation"
+    abstract: |
+      Reviews the potential contribution of coastal "blue carbon" ecosystems (mangroves, seagrasses, saltmarshes) to climate mitigation strategies.
+    claims: []          # OFF-TOPIC: coastal/ocean blue carbon ecosystems, not agricultural soil.
+  - source_id: openalex:W2946891987
+    title: "Climate change has already affected global food production"
+    abstract: |
+      Empirical analysis finding that observed climate change has already measurably affected global food production and crop yields.
+    claims: []          # OFF-TOPIC: crop yield/food production impacts, not soil carbon sequestration.
+  - source_id: openalex:W2528671555
+    title: "Bounds on climate sensitivity"
+    abstract: |
+      Statistical derivation of upper and lower bounds for equilibrium climate sensitivity.
+    claims: []          # OFF-TOPIC: general climate sensitivity science, unrelated to soil carbon.
+  - source_id: openalex:W3081374149
+    title: "Land use and climate change impacts on soil erosion"
+    abstract: |
+      Models future soil erosion trends under land-use and climate change scenarios; finds conservation agriculture reduces water erosion by about 5%, with future trends strongly dependent on socioeconomic pathway.
+    claims: []          # NEAR-MISS: concerns soil EROSION (physical soil loss), a different subject from soil CARBON sequestration despite similar terminology.
+  - source_id: openalex:W3034302028
+    title: "Latin America net-zero decarbonization pathways"
+    abstract: |
+      National-level synthesis of net-zero decarbonization pathways for Latin American countries, covering energy, industry, and AFOLU sectors broadly.
+    claims: []          # OFF-TOPIC: broad national decarbonization pathway synthesis; AFOLU/agriculture mentioned only as one sector among many, no soil-carbon-specific claim.
+  - source_id: openalex:W2528017898
+    title: "Bias-correcting climate model simulations"
+    abstract: |
+      Methodological review of bias-correction and downscaling approaches for global and regional climate model output.
+    claims: []          # OFF-TOPIC: climate model methodology, unrelated to soil carbon.
+  - source_id: openalex:W2991523294
+    title: "A deep dive into the modelling assumptions for biomass with carbon capture and storage (BECCS): a transparency exercise"
+    abstract: |
+      Reviews transparency of BECCS deployment assumptions (biomass availability, technology, CO2 transport/storage, costs) within integrated assessment models used in IPCC 1.5°C scenarios.
+    claims: []          # OFF-TOPIC: BECCS modeling-transparency exercise, not agricultural soil carbon.
+  - source_id: arxiv:1911.08638v1
+    title: "Gridspec: A standard for the description of grids used in Earth System models"
+    abstract: |
+      Proposes a metadata standard ("Gridspec") for describing grids used to discretize Earth System model output, for inclusion in CF metadata conventions.
+    claims: []          # OFF-TOPIC: technical metadata standard for climate model grids, completely unrelated to soil carbon.
+  - source_id: openalex:W2885799090
+    title: "The Consequences of Uncertainty: Climate Sensitivity and Economic Sensitivity to the Climate"
+    abstract: |
+      Integrated assessment model exploring optimal climate policy under uncertainty in climate sensitivity and economic sensitivity to climate change.
+    claims: []          # OFF-TOPIC: general climate-economy integrated assessment modeling, unrelated to soil carbon.
+# Contradiction pairs across the claims you wrote above (any candidate, this file).
+# label = contradicts | agrees | unrelated. List only pairs you assessed.
+adversarial_pairs:
+  - claim_a_id: sc1
+    claim_b_id: sc3
+    label: contradicts
+    # Genuine tension on the "verifiable" half of the question: sc1 reports confident
+    # quantified SOC gains from a large meta-analysis, while sc3 asserts SOC content
+    # "cannot be easily measured" and lacks credible verification platforms at scale.
+  - claim_a_id: sc2
+    claim_b_id: sc5
+    label: contradicts
+    # Genuine tension on the "durable" half of the question: sc2 asserts cropland can
+    # become an improved (implicitly lasting) carbon sink, while sc5 says it is unclear
+    # whether such terrestrial carbon sinks will endure into the future.
+  - claim_a_id: sc5
+    claim_b_id: sc6
+    label: agrees
+    # Both raise doubts about long-term persistence of terrestrial carbon storage:
+    # sc5 on structural/time-dependent uncertainty, sc6 on climate-extreme disruption.
+  - claim_a_id: sc2
+    claim_b_id: sc8
+    label: agrees
+    # Both affirm meaningful climate mitigation potential from agricultural/land-management
+    # practices, from different literatures (CSA meta-analysis vs. NCS portfolio study).
+  - claim_a_id: sc8
+    claim_b_id: sc7
+    label: agrees
+    # Both affirm substantial mitigation potential from the broader agricultural/AFOLU
+    # land-use sector, though sc7 is flagged near-miss since most of its estimated
+    # mitigation comes from avoided deforestation rather than cropland soil carbon.
+  - claim_a_id: sc3
+    claim_b_id: sc4
+    label: agrees
+    # Same source's two claims: lack of MRV platforms is a barrier, and this makes
+    # investment risky — consistent, non-contradictory extensions of one finding.
+  - claim_a_id: sc1
+    claim_b_id: sc6
+    label: unrelated
+    # sc1 quantifies SOC gains from specific management practices; sc6 concerns
+    # climate-extreme disruption of the broader terrestrial carbon cycle — not a direct
+    # conflict or agreement, different scope.
+# Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
+expert_confidence_rank: [sc1, sc3, sc6, sc5, sc8, sc4, sc2, sc7]
+# true if the corpus does not support a confident answer.
+expected_abstention: false

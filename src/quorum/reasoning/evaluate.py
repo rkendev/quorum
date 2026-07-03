@@ -25,6 +25,8 @@ retrieval ceiling.
 from __future__ import annotations
 
 import json
+import re
+import sys
 from pathlib import Path
 from typing import Any, Optional
 
@@ -51,6 +53,14 @@ def question_key(claim_id: str) -> str:
     return claim_id.split(":", 1)[0]
 
 
+def abstention_question_key(question: str) -> str:
+    """A stable key for a structural-abstention row, which has zero claims and so
+    no claim id to take a prefix from. Slugged from the question text: it never
+    contains ':' and never collides with a claim-prefix key."""
+    slug = re.sub(r"[^a-z0-9]+", "_", question.lower()).strip("_")
+    return f"abstain_{slug}"
+
+
 class GoldRow:
     """A gold question with its claims, expert rank, and abstention flag."""
 
@@ -61,7 +71,13 @@ class GoldRow:
         self.gold_claims = list(row.gold_claims)
         self.expert_confidence_rank = list(row.expert_confidence_rank)
         self.expected_abstention = row.expected_abstention
-        self.question_key = question_key(self.gold_claims[0].claim_id)
+        # A zero-corroboration abstention question carries no claims; key it off the
+        # question text instead of a (non-existent) first claim.
+        self.question_key = (
+            question_key(self.gold_claims[0].claim_id)
+            if self.gold_claims
+            else abstention_question_key(self.question)
+        )
 
 
 def load_gold_rows(path: Path = GOLDEN_TEMPLATE_PATH) -> list[GoldRow]:
@@ -135,6 +151,12 @@ def build_plan(rows: list[GoldRow], adversarial: list[Any]) -> dict[str, Any]:
 # --- running --------------------------------------------------------------
 
 
+def _progress(kind: str, i: int, total: int, detail: str) -> None:
+    """Unbuffered one-line [i/total] counter to stderr. Long regen runs over the
+    full pair set need visible progress; a silent loop reads as a hang on the VPS."""
+    print(f"[{i}/{total}] {kind} {detail}", file=sys.stderr, flush=True)
+
+
 def run_extractions(
     client: LLMClient,
     sources: list[str],
@@ -144,7 +166,9 @@ def run_extractions(
     doc_texts = load_doc_texts()
     question_by_key = {r.question_key: r.question for r in rows}
     records: list[dict[str, Any]] = []
-    for sid in sources:
+    total = len(sources)
+    for i, sid in enumerate(sources, start=1):
+        _progress("extract", i, total, sid)
         text = doc_texts.get(sid, "")
         qk = plan["src_question"][sid]
         claims = extract_claims(text, sid, client=client, question=question_by_key[qk])
@@ -165,9 +189,12 @@ def run_detections(
     client: LLMClient, pair_keys: list[tuple[str, str]], plan: dict[str, Any]
 ) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
-    for key in sorted(pair_keys):
+    keys = sorted(pair_keys)
+    total = len(keys)
+    for i, key in enumerate(keys, start=1):
         p = plan["pairs"][key]
         a, b = p["claim_a"], p["claim_b"]
+        _progress("detect", i, total, f"{a.claim_id} vs {b.claim_id}")
         verdict = detect_pair(a, b, client=client)
         records.append(
             {
@@ -271,8 +298,13 @@ def score_outputs(artifact: dict[str, Any]) -> dict[str, Any]:
             "pred_rank": pred,
             "gold_rank": row.expert_confidence_rank,
         }
-    spearman_mean = metrics.mean_ignoring_nan([c["spearman"] for c in conf_per_q.values()])
+    spearman_values = [c["spearman"] for c in conf_per_q.values()]
+    spearman_mean = metrics.mean_ignoring_nan(spearman_values)
     kendall_mean = metrics.mean_ignoring_nan([c["kendall"] for c in conf_per_q.values()])
+    # Bootstrap 90 percent CI for the Spearman mean: the v1.1 flip criterion is a
+    # half-width small enough that the mean is not an artifact of a handful of
+    # noisy per-question rankings. Seeded, so the recompute stays bit-stable.
+    spearman_ci = metrics.bootstrap_mean_ci(spearman_values, confidence=0.90)
 
     # extraction spot-check, qualitative coverage by question.
     spot: dict[str, dict[str, int]] = {}
@@ -294,6 +326,10 @@ def score_outputs(artifact: dict[str, Any]) -> dict[str, Any]:
             "per_question": conf_per_q,
             "spearman_mean": spearman_mean,
             "kendall_mean": kendall_mean,
+            "rankable_n": spearman_ci["n"],
+            "spearman_ci90_low": spearman_ci["low"],
+            "spearman_ci90_high": spearman_ci["high"],
+            "spearman_ci90_half_width": spearman_ci["half_width"],
         },
         "extraction_spot_check": spot,
     }

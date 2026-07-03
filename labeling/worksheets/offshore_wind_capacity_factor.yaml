@@ -1,0 +1,833 @@
+question_id: offshore_wind_capacity_factor
+question: What capacity factor can modern offshore wind farms achieve?
+candidates:
+- source_id: arxiv:2410.13898v3
+  title: 'Wave energy converters as offshore wind farm guardians: a pathway to resilient ocean systems'
+  abstract: 'Maximizing the durability and reliability of offshore wind farms is essential for the clean
+    energy transition. In this work, we demonstrate how wave energy converter (WEC) farms can shelter
+    offshore wind farms from cyclic wave loading, resulting in significant reductions in turbine fatigue
+    damage. Using experimentally validated hydrodynamic models, we show that WEC arrays can reduce wave-induced
+    fatigue damage on the turbines by up to 25%, potentially lowering required monopile diameters and
+    extending turbine lifetimes. This damage reduction propagates to the levelized cost of energy (LCOE)
+    of the wind farm, targeting cost reductions in nearly 50% of the total system costs. Additionally,
+    WEC farms can benefit from this co-location by sharing siting costs, operation and maintenance teams,
+    and mooring and transmission cables with the offshore wind farm. This work supports resilient, cost-effective
+    offshore renewables for global deployment.
+
+    '
+  claims: []  # off-topic: wave-energy-converter fatigue reduction/LCOE, no capacity factor figure
+- source_id: arxiv:2208.01883v2
+  title: Integrating Black Start Capabilities into Offshore Wind Farms by Grid-Forming Batteries
+  abstract: 'Power systems are currently experiencing a transition towards decarbonisation of electrical
+    generation through large-scale deployment of renewable energy sources. These are gradually replacing
+    conventional thermal power plants which today are the main providers of black start (BS) services.
+    Consequently, in case of a total/partial blackout, conventional black-start resources are not ready
+    for operation. Offshore wind farms (OWFs), with their large capacity and fast controllers, have potential
+    as novel BS units. This new service introduces a need for a new design for wind power systems to be
+    able to fulfil the black start requirements for non-traditional generation units. In this paper, challenges,
+    and possible solutions in integrating BS services into OWFs will be presented. A first challenge is
+    represented by the implementation of a BS unit. The BS unit should be capable of firstly forming the
+    wind farm power island and withstanding transient phenomena due to energisation. There could be several
+    different solutions, e.g., the integration of grid-forming converters in the wind farm design which
+    could be battery energy storage systems (BESSs). In this paper, specific challenges are analysed using
+    simulations on a wind farm equipped with a grid-forming BESS, and the proposed solutions discussed.
+    It can be concluded that a hybrid system comprised of a BESS and an OWF, in combination with novel
+    technologies such as grid-forming control, soft-charging, etc. represents a feasible proposal for
+    being able to provide BS services with OWFs.
+
+    '
+  claims: []  # off-topic: black-start capability via grid-forming batteries, no capacity factor
+- source_id: arxiv:2208.07593v1
+  title: The Low Emission Oil&Gas Open (LEOGO) Reference Platform of an Off-Grid Energy System for Renewable
+    Integration Studies
+  abstract: 'This article introduces and describes the integrated energy system of a the Low Emission
+    Oil&Gas Open (LEOGO) reference platform. It is a hypothetical case meant to represent a typical oil&gas
+    installation in the North Sea. The aim of this detailed specification is to serve as an open reference
+    case where all information about it can be publicly shared, facilitating benchmarking and collaboration.
+    The relevance of this reference case of an off-grid energy system is not limited to the oil&gas industry,
+    since it can also been seen as a special kind of electrical micro grid. The remote offshore location
+    makes it especially relevant for studying offshore wind power and ocean energy sources like wave power.
+    The specification has an emphasis on the energy system and electrical configuration, but includes
+    also a basic description of oil field and processing system. The intention is that it will serve as
+    a basis for energy system studies and relating power system stability analyses regarding the integration
+    of renewable energy sources. This allows for comparisons of a base case with different design modifications,
+    new operational planning methods, power management strategies and control concepts. Examples of possible
+    modifications are the replacement of gas turbines by wind turbines, addition of energy storage systems,
+    a more variable operation of loads, etc. The last part of the article demonstrates the behaviour of
+    the reference platform implemented in two software tools. One for operational planning and one for
+    dynamic power system analyses.
+
+    '
+  claims: []  # off-topic: reference platform specification, no capacity factor figure
+- source_id: arxiv:2401.08251v1
+  title: A techno-economic model for avoiding conflicts of interest between owners of offshore wind farms
+    and maintenance suppliers
+  abstract: 'Currently, wind energy is one of the most important sources of renewable energy. Offshore
+    locations for wind turbines are increasingly exploited because of their numerous advantages. However,
+    offshore wind farms require high investment in maintenance service. Due to its complexity and special
+    requirements, maintenance service is usually outsourced by wind farm owners. In this paper, we propose
+    a novel approach to determine, quantify, and reduce the possible conflicts of interest between owners
+    and maintenance suppliers. We created a complete techno-economic model to address this problem from
+    an impartial point of view. An iterative process was developed to obtain statistical results that
+    can help stakeholders negotiate the terms of the contract, in which the availability of the wind farm
+    is the reference parameter by which to determine penalisations and incentives. Moreover, a multi-objective
+    programming problem was addressed that maximises the profits of both parties without losing the alignment
+    of their interests. The main scientific contribution of this paper is the maintenance analysis of
+    offshore wind farms from two perspectives: that of the owner and the maintenance supplier. This analysis
+    evaluates the conflicts of interest of both parties. In addition, we demonstrate that proper adjustment
+    of some parameters, such as penalisation, incentives, and resources, and adequate control of availability
+    can help reduce this conflict of interests.
+
+    '
+  claims: []  # off-topic: O&M contract conflict-of-interest model, no capacity factor figure
+- source_id: arxiv:1909.11697v1
+  title: Deployment characterization of a floatable tidal energy converter on a tidal channel, Ria Formosa,
+    Portugal
+  abstract: 'This paper presents the results of a pilot experiment with an existing tidal energy converter
+    (TEC), Evopod 1 kW floatable prototype, in a real test case scenario (Faro Channel, Ria Formosa, Portugal).
+    A baseline marine geophysical, hydrodynamic and ecological study based on the experience collected
+    on the test site is presented. The collected data was used to validate a hydro-morphodynamic model,
+    allowing the selection of the installation area based on both operational and environmental constraints.
+    Operational results related to the description of power generation capacity, energy capture area and
+    proportion of energy flux are presented and discussed, including the failures occurring during the
+    experimental setup. The data is now available to the scientific community and to TEC industry developers,
+    enhancing the operational knowledge of TEC technology concerning efficiency, environmental effects,
+    and interactions (i.e. device/environment). The results can be used by developers on the licensing
+    process, on overcoming the commercial deployment barriers, on offering extra assurance and confidence
+    to investors, who traditionally have seen environmental concerns as a barrier, and on providing the
+    foundations whereupon similar deployment areas can be considered around the world for marine tidal
+    energy extraction.
+
+    '
+  claims: []  # off-topic: tidal energy converter pilot, not offshore wind
+- source_id: openalex:W2803238726
+  title: 'IEA Wind TCP Task 26: Impacts of Wind Turbine Technology on the System Value of Wind in Europe'
+  abstract: 'This report analyzes the impact of different land-based wind turbine designs on grid integration
+    and related system value and cost. This topic has been studied in a number of previous publications,
+    showing the potential benefits of wind turbine technologies that feature higher capacity factors.
+    Building on the existing literature, this study aims to quantify the effects of different land-based
+    wind turbine designs in the context of a projection of the European power system to 2030. This study
+    contributes with insights on the quantitative effects in a likely European market setup, taking into
+    account the effect of existing infrastructure on both existing conventional and renewable generation
+    capacities. Furthermore, the market effects are put into perspective by comparing cost estimates for
+    deploying different types of turbine design. Although the study focuses on Europe, similar considerations
+    and results can be applied to other power systems with high wind penetration.
+
+    '
+  claims:
+  - claim_id: ow1
+    claim_text: Land-based wind turbine designs with higher capacity factors provide greater system value
+      in the European power system, motivating turbine technology choices distinct from offshore-specific
+      figures.
+    polarity: qualifies
+- source_id: openalex:W4200537915
+  title: 'Powering an island energy system by offshore floating technologies towards 100% renewables:
+    A case for the Maldives'
+  abstract: 'Low-lying coastal areas and archipelago countries are particularly threatened by the impacts
+    of climate change. Concurrently, many island states still rely on extensive use of imported fossil
+    fuels, above all diesel for electricity generation, in addition to hydrocarbon-based fuels to supply
+    aviation and marine transportation. Land area is usually scarce and conventional renewable energy
+    solutions cannot be deployed in a sufficient way. This research highlights the possibility of floating
+    offshore technologies being able to fulfil the task of replacing fossil fuels with renewable energy
+    solutions in challenging topographical areas. On the case of the Maldives, floating offshore solar
+    photovoltaics, wave power and offshore wind are modelled on a full hourly resolution in two different
+    scenarios to deal with the need of transportation fuels: By importing the necessary, carbon neutral
+    synthetic e-fuels from the world market, or by setting up local production capacities for e-fuels.
+    Presented results show that a fully renewable energy system is technically feasible in 2030 with a
+    relative cost per final energy of 120.3 €/MWh and 132.1 €/MWh, respectively, for the two scenarios
+    in comparison to 105.7 €/MWh of the reference scenario in 2017. By 2050, cost per final energy can
+    be reduced to 77.6 €/MWh and 92.6 €/MWh, respectively. It is concluded that floating solar photovoltaics
+    and wave energy converters will play an important role in defossilisation of islands and countries
+    with restricted land area.
+
+    '
+  claims: []  # off-topic: reports cost per final energy (EUR/MWh) for floating tech, not a capacity factor figure
+- source_id: arxiv:2001.03449v1
+  title: Transmission System Planning for Integration of Renewable Electricity Generation Units
+  abstract: 'This paper summarizes the operational challenges imposed by integration of renewable electricity
+    generation units in transmission level where the most common renewable generation units are solar
+    and wind farms at the scale of 100s to 1000s MW. Such units, because of their stochastic nature, introduce
+    new complexity and uncertainty to the grid. Throughout this paper, some results from the recent planning
+    study of integration of 1,000 MW offshore wind farm into the U.S. Eastern Interconnection transmission
+    system are shown.
+
+    '
+  claims: []  # off-topic: transmission planning study, no capacity factor figure
+- source_id: arxiv:1409.3353v2
+  title: Validation of Danish wind time series from a new global renewable energy atlas for energy system
+    analysis
+  abstract: 'We present a new high-resolution global renewable energy atlas ({REatlas}) that can be used
+    to calculate customised hourly time series of wind and solar PV power generation. In this paper, the
+    atlas is applied to produce 32-year-long hourly model wind power time series for Denmark for each
+    historical and future year between 1980 and 2035. These are calibrated and validated against real
+    production data from the period 2000 to 2010. The high number of years allows us to discuss how the
+    characteristics of Danish wind power generation varies between individual weather years. As an example,
+    the annual energy production is found to vary by $\pm10\%$ from the average. Furthermore, we show
+    how the production pattern change as small onshore turbines are gradually replaced by large onshore
+    and offshore turbines. Finally, we compare our wind power time series for 2020 to corresponding data
+    from a handful of Danish energy system models. The aim is to illustrate how current differences in
+    model wind may result in significant differences in technical and economical model predictions. These
+    include up to $15\%$ differences in installed capacity and $40\%$ differences in system reserve requirements.
+
+    '
+  claims:
+  - claim_id: ow2
+    claim_text: Modeled Danish wind power time series show annual energy production varying by plus/minus
+      10% from the average, reflecting year-to-year capacity factor variability rather than a single achievable
+      capacity factor.
+    polarity: qualifies
+- source_id: arxiv:2103.00872v1
+  title: 'Satellite data for the offshore renewable energy sector: synergies and innovation opportunities'
+  abstract: 'Can satellite data be used to address challenges currently faced by the Offshore Renewable
+    Energy (ORE) sector? What benefit can satellite observations bring to resource assessment and maintenance
+    of ORE farms? Can satellite observations be used to assess the environmental impact of offshore renewables
+    leading towards a more sustainable ORE sector? This review paper faces these questions presenting
+    a holistic view of the current interactions between satellite and ORE sectors, and future needs to
+    make this partnerships grow. The aim of the work is to start the conversation between these sectors
+    by establishing a common ground. We present offshore needs and satellite technology limitations, as
+    well as potential opportunities and areas of growth. To better understand this, the reader is guided
+    through the history, current developments, challenges and future of offshore wind, tidal and wave
+    energy technologies. Then, an overview on satellite observations for ocean applications is given,
+    covering types of instruments and how they are used to provide different metocean variables, satellite
+    performance, and data processing and integration. Past, present and future satellite missions are
+    also discussed. Finally, the paper focuses on innovation opportunities and the potential of synergies
+    between the ORE and satellite sectors. Specifically, we pay attention to improvements that satellite
+    observations could bring to standard measurement techniques: assessing uncertainty, wind, tidal and
+    wave conditions forecast, as well as environmental monitoring from space. Satellite-enabled measurement
+    of ocean physical processes and applications for fisheries, mammals and birds, and habitat change,
+    are also discussed in depth.
+
+    '
+  claims: []  # off-topic: satellite data applications for offshore renewables, no capacity factor figure
+- source_id: arxiv:2211.16419v2
+  title: Geographical balancing of wind power decreases storage needs in a 100% renewable European power
+    sector
+  abstract: 'To reduce greenhouse gas emissions, many countries plan to massively expand wind power and
+    solar photovoltaic capacities. These variable renewable energy sources require additional flexibility
+    in the power sector. Both geographical balancing enabled by interconnection and electricity storage
+    can provide such flexibility. In a 100% renewable energy scenario of twelve central European countries,
+    we investigate how geographical balancing between countries reduces the need for electricity storage.
+    Our principal contribution is to separate and quantify the different factors at play. Applying a capacity
+    expansion model and a factorization method, we disentangle the effect of interconnection on optimal
+    storage capacities through distinct factors: differences in countries'' solar PV and wind power availability
+    patterns, load profiles, as well as hydropower and bioenergy capacity portfolios. Results show that
+    interconnection reduces storage needs by around 30% in contrast to a scenario without interconnection.
+    Differences in wind power profiles between countries explain around 80% of that effect.
+
+    '
+  claims: []  # off-topic: geographical balancing reduces storage needs, no capacity factor figure
+- source_id: arxiv:2301.01043v1
+  title: Wind energy potential of the German Bight
+  abstract: 'The wind blows stronger and more reliably over the sea than over land. Thus, offshore wind
+    energy is expected to make a major contribution to the energy transition in Germany, especially in
+    the German Bight. But what happens when a growing number of wind farms extract more and more wind
+    energy from the atmosphere?
+
+    '
+  claims: []  # off-topic: German Bight wind energy potential discussion, no specific capacity factor figure
+- source_id: arxiv:1808.07718v2
+  title: Airborne Wind Energy Resource Analysis
+  abstract: 'We compare the available wind resources for conventional wind turbines and for airborne wind
+    energy systems. Accessing higher altitudes and dynamically adjusting the harvesting operation to the
+    wind resource substantially increases the potential energy yield. The study is based on the ERA5 reanalysis
+    data which covers a period of 7 years with hourly estimates at a surface resolution of 31 x 31 km
+    and a vertical resolution of 137 barometric altitude levels. We present detailed wind statistics for
+    a location in the English Channel and then expand the analysis to a surface grid of Western and Central
+    Europe with a resolution of 110 x 110 km. Over the land mass and coastal areas of Europe we find that
+    compared to a fixed harvesting altitude at the approximate hub height of wind turbines, the energy
+    yield which is available for 95% of the time increases by a factor of two.
+
+    '
+  claims: []  # off-topic: airborne wind energy resource comparison, not offshore wind farms
+- source_id: openalex:W2884617662
+  title: 'Electrical Power Supply of Remote Maritime Areas: A Review of Hybrid Systems Based on Marine
+    Renewable Energies'
+  abstract: 'Ocean energy holds out great potential for supplying remote maritime areas with their energy
+    requirements, where the grid size is often small and unconnected to a continental grid. Thanks to
+    their high maturity and competitive price, solar and wind energies are currently the most used to
+    provide electrical energy. However, their intermittency and variability limit the power supply reliability.
+    To solve this drawback, storage systems and Diesel generators are often used. Otherwise, among all
+    marine renewable energies, tidal and wave energies are reaching an interesting technical level of
+    maturity. The better predictability of these sources makes them more reliable than other alternatives.
+    Thus, combining different renewable energy sources would reduce the intermittency and variability
+    of the total production and so diminish the storage and genset requirements. To foster marine energy
+    integration and new multisource system development, an up-to-date review of projects already carried
+    out in this field is proposed. This article first presents the main characteristics of the different
+    sources which can provide electrical energy in remote maritime areas: solar, wind, tidal, and wave
+    energies. Then, a review of multi-source systems based on marine energies is presented, concerning
+    not only industrial projects but also concepts and research work. Finally, the main advantages and
+    limits are discussed.
+
+    '
+  claims: []  # off-topic: review of hybrid marine renewable systems, no capacity factor figure
+- source_id: arxiv:2209.10389v1
+  title: 'Powering Europe with North Sea Offshore Wind: The Impact of Hydrogen Investments on Grid Infrastructure
+    and Power Prices'
+  abstract: 'Hydrogen will be a central cross-sectoral energy carrier in the decarbonization of the European
+    energy system. This paper investigates how a large-scale deployment of green hydrogen production affects
+    the investments in transmission and generation towards 2060, analyzes the North Sea area with the
+    main offshore wind projects, and assesses the development of an offshore energy hub. Results indicate
+    that the hydrogen deployment has a tremendous impact on the grid development in Europe and in the
+    North Sea. Findings indicate that total power generation capacity increases around 50%. The offshore
+    energy hub acts mainly as a power transmission asset, leads to a reduction in total generation capacity,
+    and is central to unlock the offshore wind potential in the North Sea. The effect of hydrogen deployment
+    on power prices is multifaceted. In regions where power prices have typically been lower than elsewhere
+    in Europe, it is observed that hydrogen increases the power price considerably. However, as hydrogen
+    flexibility relieves stress in high-demand periods for the grid, power prices decrease in average
+    for some countries. This suggests that while the deployment of green hydrogen will lead to a significant
+    increase in power demand, power prices will not necessarily experience a large increase.
+
+    '
+  claims: []  # off-topic: hydrogen investment impact on North Sea grid/power prices, no capacity factor figure
+- source_id: arxiv:2101.02319v1
+  title: Integration of Renewable Generators in Synthetic Electric Grids for Dynamic Analysis
+  abstract: 'This paper presents a method to better integrate dynamic models for renewable resources into
+    synthetic electric grids. An automated dynamic models assignment process is proposed for wind and
+    solar generators. A realistic composition ratio for different types of wind turbine generators (WTG)
+    is assigned to each wind generator. Statistics summarized from real electric grid data form the bases
+    in assigning proper models with reasonable parameters to each WTG. A similar process is used to assign
+    appropriate models and parameters to each photovoltaic (PV) generator. Multiple control strategies
+    of the renewable resources are considered and tested in case studies. Two large-scale synthetic network
+    test cases are used as examples of modeling the dynamics of renewable generators. Several transient
+    stability metrics are adopted to assess the stability level after being subject to N-1 contingency
+    event. Representative contingency events are given to demonstrate the performance of the synthetic
+    renewable generator models.
+
+    '
+  claims: []  # off-topic: dynamic model assignment for synthetic grids, no capacity factor figure
+- source_id: arxiv:physics/0701114v1
+  title: Utilization of Wind Energy at High Altitude
+  abstract: 'Ground based, wind energy extraction systems have reached their maximum capability. The limitations
+    of current designs are: wind instability, high cost of installations, and small power output of a
+    single unit. The wind energy industry needs of revolutionary ideas to increase the capabilities of
+    wind installations. This article suggests a revolutionary innovation which produces a dramatic increase
+    in power per unit and is independent of prevailing weather and at a lower cost per unit of energy
+    extracted. The main innovation consists of large free-flying air rotors positioned at high altitude
+    for power and air stream stability, and an energy cable transmission system between the air rotor
+    and a ground based electric generator. The air rotor system flies at high altitude up to 14 km. A
+    stability and control is provided and systems enable the changing of altitude. This article includes
+    six examples having a high unit power output (up to 100 MW). The proposed examples provide the following
+    main advantages: 1. Large power production capacity per unit - up to 5,000-10,000 times more than
+    conventional ground-based rotor designs; 2. The rotor operates at high altitude of 1-14 km, where
+    the wind flow is strong and steady; 3. Installation cost per unit energy is low. 4. The installation
+    is environmentally friendly (no propeller noise). -- * Presented in International Energy Conversion
+    Engineering Conference at Providence., RI, Aug. 16-19. 2004. AIAA-2004-5705. USA. Keyword: wind energy,
+    cable energy transmission, utilization of wind energy at high altitude, air rotor, windmills, Bolonkin.
+
+    '
+  claims: []  # off-topic: high-altitude airborne wind concept, not offshore wind farms
+- source_id: arxiv:2101.01065v1
+  title: Predicting the Performance of a Future United Kingdom Grid and Wind Fleet When Providing Power
+    to a Fleet of Battery Electric Vehicles
+  abstract: 'Sales of new petrol and diesel passenger vehicles may not be permitted in the United Kingdom
+    (UK) post-2030. Should this happen, it is likely that vehicles presently powered by hydrocarbons will
+    be progressively replaced by Battery Electric Vehicles (BEVs). This paper describes the use of mathematical
+    modelling, drawing on real time records of the UK electricity grid, to investigate the likely performance
+    of the grid when supplying power to a fleet of up to 35 million BEVs. The model highlights the importance
+    of understanding how the grid will cope when powering a BEV fleet under conditions similar to those
+    experienced during an extended wind lull during the 3rd week of January 2017. Allowing a two-way flow
+    of electricity between the BEVs and the grid, known as the vehicle-to-grid (V2G) configuration, turns
+    out to be of key importance in minimising the need for additional gas turbine generation or energy
+    storage during wind lulls. This study has shown that with the use of V2G, it should be possible to
+    provide power to about 15 million BEVs with the gas turbine capacity currently available. Without
+    V2G, it is likely that the current capacity of the gas turbines and associated gas infrastructure
+    might be overwhelmed by even a relatively small BEV fleet. Since it is anticipated that 80% of BEV
+    owners will be able to park the vehicles at their residences, widespread V2G will enable both the
+    powering of residences when supply from the grid is constrained and the charging of BEVs when supply
+    is in excess. The model shows that this configuration will maintain a constant load on the grid and
+    avoid the use of either expensive alternative storage or hydrogen obtained by reforming methane. There
+    should be no insuperable problem in providing power to the 20% of BEV owners who do not have parking
+    at their residences; their power could come directly from the grid.
+
+    '
+  claims: []  # off-topic: UK grid/BEV performance modeling, no capacity factor figure
+- source_id: arxiv:2411.00540v1
+  title: Unleashing the full potential of the North Sea -- Identifying key energy infrastructure synergies
+    for 2030 and 2040
+  abstract: 'Policy efforts have primarily focused on expanding variable renewable energy sources (vRES)
+    to meet carbon emission reduction targets. The integration of high shares of renewables into the energy
+    system is central to both policy making and research, focusing on the need for balancing options between
+    vRES and demand. In this work we analyze and compare three key integration measures: grid expansions,
+    electricity storage, and the role of production, storage and transport of low-carbon hydrogen. We
+    focus on their potential to reduce emissions and energy system costs, individually and in combination.
+    We take the North Sea as an exemplary region with ambitious 2030-2040 targets for offshore wind developments.
+    The projections on installed generation and grid capacities, along with demand estimates from the
+    Ten Year Network Development Plan (TYNDP) 2022, serve as a starting point for our energy system model.
+    This starting model can then be further expanded with the three integration measures. Our findings
+    show that grid expansions across the North Sea are a no-regret measure lowering costs, emissions and
+    required renewable. The production of hydrogen and its direct use in industry has a lower cost reduction
+    potential and emission reduction potential, while hydrogen storage and transport have little to no
+    additional value. In the short term (2030), electricity storage can help to reduce emissions, but
+    it is not cost competitive. In the longer term (2040), storage can help to balance investments in
+    vRES assets by providing additional flexibility to the system. Combining the three integration measures
+    provides additional benefits. The highest emission reductions can be achieved by combining electricity
+    storage with an expansion of the grid. The highest economic benefits can be achieved with a combination
+    of grid expansions and hydrogen production for direct use in industry.
+
+    '
+  claims: []  # off-topic: North Sea integration measures (grid, storage, hydrogen), no capacity factor figure
+- source_id: openalex:W2339665324
+  title: Marine Renewable Energy Seascape
+  abstract: 'ABSTRACT Energy production based on fossil fuel reserves is largely responsible for carbon
+    emissions, and hence global warming. The planet needs concerted action to reduce fossil fuel usage
+    and to implement carbon mitigation measures. Ocean energy has huge potential, but there are major
+    interdisciplinary problems to be overcome regarding technology, cost reduction, investment, environmental
+    impact, governance, and so forth. This article briefly reviews ocean energy production from offshore
+    wind, tidal stream, ocean current, tidal range, wave, thermal, salinity gradients, and biomass sources.
+    Future areas of research and development are outlined that could make exploitation of the marine renewable
+    energy (MRE) seascape a viable proposition; these areas include energy storage, advanced materials,
+    robotics, and informatics. The article concludes with a sustainability perspective on the MRE seascape
+    encompassing ethics, legislation, the regulatory environment, governance and consenting, economic,
+    social, and environmental constraints. A new generation of engineers is needed with the ingenuity
+    and spirit of adventure to meet the global challenge posed by MRE.
+
+    '
+  claims: []  # off-topic: broad marine renewable energy review, no specific capacity factor figure
+- source_id: arxiv:1812.02827v2
+  title: Complementarity Assessment of South Greenland Katabatic Flows and West Europe Wind Regimes
+  abstract: 'Current global environmental challenges require vigorous and diverse actions in the energy
+    sector. One solution that has recently attracted interest consists in harnessing high-quality variable
+    renewable energy resources in remote locations, while using transmission links to transport the power
+    to end users. In this context, a comparison of western European and Greenland wind regimes is proposed.
+    By leveraging a regional atmospheric model specifically designed to accurately capture polar phenomena,
+    local climatic features of southern Greenland are identified to be particularly conducive to extensive
+    renewable electricity generation from wind. A methodology to assess how connecting remote locations
+    to major demand centres would benefit the latter from a resource availability standpoint is introduced
+    and applied to the aforementioned Europe-Greenland case study, showing superior and complementary
+    wind generation potential in the considered region of Greenland with respect to selected European
+    sites.
+
+    '
+  claims: []  # off-topic: Greenland vs Europe wind regime comparison, no capacity factor figure
+- source_id: openalex:W2743742106
+  title: General Design Procedures for Airport-Based Solar Photovoltaic Systems
+  abstract: 'A source of large surface areas for solar photovoltaic (PV) farms that has been largely overlooked
+    in the 13,000 United States of America (U.S.) airports. This paper hopes to enable PV deployments
+    in most airports by providing an approach to overcome the three primary challenges identified by the
+    Federal Aviation Administration (FAA): (1) reflectivity and glare; (2) radar interference; and (3)
+    physical penetration of airspace. First, these challenges and precautions that must be adhered to
+    for safe PV projects deployment at airports are reviewed and summarized. Since one of the core concerns
+    for PV and airport symbiosis is solar panel reflectivity, and because this data is largely estimated,
+    a controlled experiment is conducted to determine worst-case values of front panel surface reflectivity
+    and compare them to theoretical calculations. Then a general approach to implement solar PV systems
+    in an airport is outlined and this approach is applied to a case study airport. The available land
+    was found to be over 570 acres, which would generate more than 39,000% of the actual annual power
+    demand of the existing airport. The results are discussed while considering the scaling potential
+    of airport-based PV systems throughout the U.S.
+
+    '
+  claims: []  # off-topic: airport-based solar PV siting, unrelated to offshore wind
+- source_id: openalex:W2443374460
+  title: Variability Characteristics of European Wind and Solar Power Resources—A Review
+  abstract: 'This paper reviews the most recent and relevant research into the variability characteristics
+    of wind and solar power resources in Europe. The background for this study is that wind and solar
+    resources will probably constitute major components of the future European power system. Such resources
+    are variable, and EU plans to balance the variability with more grids and demand response. Thus, planning
+    for the future power system requires an in-depth understanding of the variability. Resource variability
+    is a multi-faceted concept best described using a range of distinct characteristics, and this review
+    is structured on the basis of seven of these: Distribution Long-Term (hours to years), Distribution
+    Short-Term (less than one hour), Step Changes, Autocorrelation, Spatial Correlation, Cross Correlation
+    and Predictable Patterns. The review presents simulations and empirical results related to resource
+    variability for each of these characteristics. Results to date reveal that the variability characteristics
+    of the future power system is limited understood. This study recommends the development of a scheme
+    for greater systematic assessment of variability. Such a scheme will contribute to the understanding
+    of the impacts of variability and will make it possible to compare alternative power production portfolios
+    and impacts of grid expansions, demand response and storage technologies.
+
+    '
+  claims: []  # off-topic: review of wind/solar variability characteristics, no capacity factor figure
+- source_id: arxiv:1604.08486v1
+  title: Numerical assessments of ocean energy extraction from western boundary currents using a quasi-geostrophic
+    ocean circulation model
+  abstract: 'A single-layer, quasi-geostrophic (QG), large-scale ocean circulation model is developed
+    in this paper to study available ocean current energy potentials harnessed by using the ocean current
+    turbines. Power extraction is modeled by adding a parameterized Rayleigh friction term in the barotropic
+    vorticity equation. Numerical assessments are performed by simulating a set of mid-latitude ocean
+    basins in the beta plane, which are standard prototypes of more realistic ocean dynamics considering
+    inter-decadal variability in turbulent equilibrium. A sensitivity analysis with respect to the turbine
+    parameters is performed for various physical conditions. Results show that the proposed model captures
+    the quasi-stationary ocean dynamics and provides the four-gyre circulation patterns in time mean.
+    After an initial spin-up process, the proposed model reaches a statistically steady state at an average
+    maximum speed between 1.5 m/s and 2.5 m/s, which is close to the observed maximum zonal velocities
+    in the western boundary currents. The probability density function of the available power over a long
+    time period is computed for a wide range of parameters. Numerical results shows that 10 GW mean power
+    can be extracted from the turbines distributed over a length scale of 100 km along the western boundaries.
+    However, it is demonstrated that bigger turbine areas would alter the flow patterns and energetics
+    due to excessive dissipation. An increase in the turbine area results in an increase in the available
+    power ranging from 8 to 22 GW depending on the values of turbine modeling parameters. This first step
+    in the numerical assessment of the proposed QG model shows that the present framework could represent
+    a viable tool for evaluating energy potentials in a highly turbulent flow regime.
+
+    '
+  claims: []  # off-topic: ocean-current turbine energy extraction modeling, not offshore wind
+- source_id: arxiv:2101.06221v2
+  title: Adequacy of time-series reduction for renewable energy systems
+  abstract: 'To reduce computational complexity, macro-energy system models commonly implement reduced
+    time-series data. For renewable energy systems dependent on seasonal storage and characterized by
+    intermittent renewables, like wind and solar, adequacy of time-series reduction is in question. Using
+    a capacity expansion model, we evaluate different methods for creating and implementing reduced time-series
+    regarding loss of load and system costs. Results show that adequacy greatly depends on the length
+    of the reduced time-series and how it is implemented into the model. Implementation as a chronological
+    sequence with re-scaled time-steps prevents loss of load best but imposes a positive bias on seasonal
+    storage resulting in an overestimation of system costs. Compared to chronological sequences, grouped
+    periods require more time so solve for the same number of time-steps, because the approach requires
+    additional variables and constraints. Overall, results suggest further efforts to improve time-series
+    reduction and other methods for reducing computational complexity.
+
+    '
+  claims: []  # off-topic: time-series reduction adequacy for renewable models, no capacity factor figure
+- source_id: openalex:W2945171089
+  title: Enabling Large-Scale Carbon Capture, Utilisation, and Storage (CCUS) Using Offshore Carbon Dioxide
+    (CO2) Infrastructure Developments—A Review
+  abstract: 'Presently, the only offshore project for enhanced oil recovery using carbon dioxide, known
+    as CO2-EOR, is in Brazil. Several desk studies have been undertaken, without any projects being implemented.
+    The objective of this review is to investigate barriers to the implementation of large-scale offshore
+    CO2-EOR projects, to identify recent technology developments, and to suggest non-technological incentives
+    that may enable implementation. We examine differences between onshore and offshore CO2-EOR, emerging
+    technologies that could enable projects, as well as approaches and regulatory requirements that may
+    help overcome barriers. Our review shows that there are few, if any, technical barriers to offshore
+    CO2-EOR. However, there are many other barriers to the implementation of offshore CO2-EOR, including:
+    High investment and operation costs, uncertainties about reservoir performance, limited access of
+    CO2 supply, lack of business models, and uncertainties about regulations. This review describes recent
+    technology developments that may remove such barriers and concludes with recommendations for overcoming
+    non-technical barriers. The review is based on a report by the Carbon Sequestration Leadership Forum
+    (CSLF).
+
+    '
+  claims: []  # off-topic: offshore CO2-EOR/CCUS infrastructure review, unrelated to wind capacity factor
+- source_id: arxiv:2105.09736v1
+  title: 'Exploring trade-offs between landscape impact, land use and resource quality for onshore variable
+    renewable energy: an application to Great Britain'
+  abstract: 'The ambitious Net Zero aspirations of Great Britain (GB) require massive and rapid developments
+    of Variable Renewable Energy (VRE) technologies. GB possesses substantial resources for these technologies,
+    but questions remain about which VRE should be exploited where. This study explores the trade-offs
+    between landscape impact, land use competition and resource quality for onshore wind as well as ground-
+    and roof-mounted photovoltaic (PV) systems for GB. These trade-offs constrain the technical and economic
+    potentials for these technologies at the Local Authority level. Our approach combines techno-economic
+    and geospatial analyses with crowd-sourced scenicness data to quantify landscape aesthetics. Despite
+    strong correlations between scenicness and planning application outcomes for onshore wind, no such
+    relationship exists for ground-mounted PV. The innovative method for rooftop-PV assessment combines
+    bottom-up analysis of four cities with a top-down approach at the national level. The results show
+    large technical potentials that are strongly constrained by both landscape and land use aspects. This
+    equates to about 1324 TWh of onshore wind, 153 TWh of rooftop PV and 1200-7093 TWh ground-mounted
+    PV, depending on scenario. We conclude with five recommendations that focus around aligning energy
+    and planning policies for VRE technologies across multiple scales and governance arenas.
+
+    '
+  claims:
+  - claim_id: ow3
+    claim_text: A Great Britain onshore/rooftop-PV land-use study finds large technical potential for
+      onshore wind (about 1324 TWh) but does not report offshore wind capacity factors.
+    polarity: qualifies
+- source_id: arxiv:2509.25268v1
+  title: A Weather Foundation Model for the Power Grid
+  abstract: 'Weather foundation models (WFMs) have recently set new benchmarks in global forecast skill,
+    yet their concrete value for the weather-sensitive infrastructure that powers modern society remains
+    largely unexplored. In this study, we fine-tune Silurian AI''s 1.5B-parameter WFM, Generative Forecasting
+    Transformer (GFT), on a rich archive of Hydro-Québec asset observations--including transmission-line
+    weather stations, wind-farm met-mast streams, and icing sensors--to deliver hyper-local, asset-level
+    forecasts for five grid-critical variables: surface temperature, precipitation, hub-height wind speed,
+    wind-turbine icing risk, and rime-ice accretion on overhead conductors. Across 6-72 h lead times,
+    the tailored model surpasses state-of-the-art NWP benchmarks, trimming temperature mean absolute error
+    (MAE) by 15%, total-precipitation MAE by 35%, and lowering wind speed MAE by 15%. Most importantly,
+    it attains an average precision score of 0.72 for day-ahead rime-ice detection, a capability absent
+    from existing operational systems, which affords several hours of actionable warning for potentially
+    catastrophic outage events. These results show that WFMs, when post-trained with small amounts of
+    high-fidelity, can serve as a practical foundation for next-generation grid-resilience intelligence.
+
+    '
+  claims: []  # off-topic: weather foundation model for grid forecasting, no capacity factor figure
+- source_id: arxiv:2011.01749v1
+  title: 'Extensive frequency response and inertia analysis under high renewable energy source integration
+    scenarios: application to the European interconnected power system'
+  abstract: 'Traditionally, power system''s inertia has been estimated according to the rotating masses
+    directly connected to the grid. However, a new generation mix scenario is currently identified, where
+    conventional supply-side is gradually replaced by renewable sources decoupled from the grid by electronic
+    converters (i.e., wind and photovoltaic power plants). Due to the significant penetration of such
+    renewable generation units, the conventional grid inertia is decreasing, subsequently affecting both
+    reliability analysis and grid stability. As a result, concepts such as ''synthetic inertia'', ''hidden
+    inertia'' or ''virtual inertia'', together with alternative spinning reserves, are currently under
+    discussion to ensure power system stability and reliability. Under this new framework, an algorithm
+    to estimate the minimum inertia needed to fulfil the ENTSO-E requirements for ROCOF values is proposed
+    and assessed under a relevant variety of imbalanced conditions. The additional active power needed
+    to be within the frequency dynamic range is also estimated and determined. Both inertia and additional
+    active power can come from different sources, such as storage solutions, renewable sources decoupled
+    from the grid including some frequency control strategies, interconnections with other grids, or a
+    combination of them. The power system under consideration includes thermal, hydro-power plants, and
+    renewable generation units, in line with most current and future European supply-side power systems.
+    More than 700 generation mix scenarios are identified and simulated, varying the renewable integration,
+    the power imbalance, and the inertia constant of conventional power plants. In fact, the solutions
+    studied here provide important information to ease the massive integration of renewable resources,
+    without reducing the capacity of the grid in terms of stability and response to contingencies.
+
+    '
+  claims: []  # off-topic: frequency response/inertia analysis under renewable integration, no capacity factor figure
+- source_id: openalex:W3158182055
+  title: Global patterns of offshore wind variability
+  abstract: 'Abstract Using the 40‐year hourly gridded ERA5 reanalysis, we study the offshore patterns
+    of wind variability using the probability density function (PDF) and the power spectral density (PSD).
+    To summarize wind variability, we compute the Weibull parameters from the PDF and the PSD for six
+    spectral bands: interannual, annual, multimonth, storm, diurnal, and semidiurnal. We characterize
+    the storm spectral peak using a Gaussian function in frequency space. These parameters are plotted
+    along two pole‐to‐pole transects through the Atlantic Ocean at 25°W and the Pacific Ocean at 170°W
+    longitude and at 16 current and proposed offshore wind sites. We test the idea that coastal and open‐ocean
+    wind statistics may be described by a single set of meridional profiles. In mid‐latitudes, the storm
+    band variance exceeding 20 m 2 s −2 dominates. The Weibull shape parameter is close to . The storm
+    interval varies from 4 to 7 days depending on location. In the Northern Hemisphere only, the annual
+    variance is significant, exceeding 3 m 2 s −2 . In the equatorial region, we find steadier winds with
+    small storm variance less than 3 m 2 s −2 . The Weibull shape parameter is or greater, suggesting
+    the possibility of a high capacity factor there. The storm interval can exceed 15 days. The equatorial
+    zone has an annual wind variance reaching 2 m 2 s −2 , comparable to the storm variance. In the tropical
+    Pacific, we find interannual variance associated with El Niño‐Southern Oscillation (ENSO). Semidiurnal
+    variance is detected in the tropics from the atmospheric tide.
+
+    '
+  claims:
+  - claim_id: ow4
+    claim_text: Global analysis of 40 years of offshore wind reanalysis data finds the Weibull shape parameter
+      in the equatorial zone suggests the possibility of a high capacity factor there, with steadier,
+      lower-variance winds than mid-latitudes.
+    polarity: affirms
+- source_id: arxiv:2302.10562v5
+  title: 'Renewable Energy Expansion under Taxes and Subsidies: A Transmission Operator''s Perspective'
+  abstract: 'This paper investigates the role of a transmission system operator within a carbon footprint
+    reduction strategy incorporating carbon taxes and renewable energy generation subsidies in the decentralised
+    energy market. This is achieved via an optimisation bi-level model in which a welfare-maximizing transmission
+    system operator makes investments in transmission lines at the upper level while considering power
+    market dynamics at the lower level. To account for the deregulated energy market structure, this paper
+    assumes that the generation companies at the lower level make capacity investments as price-takers
+    in perfect competition. Considering alternative transmission infrastructure expansion budgets, carbon
+    emission taxes and monetary incentives for renewable energy generation capacity expansion, the impact
+    of alternative compositions of these factors is analysed against three output factors: the share of
+    renewable energy in the generation mix, total generation amount, and social welfare. The proposed
+    modelling assessment is applied to an illustrative three-node instance and a case study considering
+    a simplified representation of the energy system of the Nordic and Baltic countries. The results highlight
+    that, under certain circumstances, renewable energy generation subsidies may lead to an increase of
+    renewable energy in the generation mix followed by a simultaneous fall in the total generation amount.
+    Nevertheless, when applied together, these three measures demonstrated a positive impact on all output
+    factors within Nordics'' and Baltics'' energy systems. The experiments additionally suggest that considering
+    the high value of the carbon tax does not have an impact on the output factors while the composition
+    of high values of renewable energy generation subsidies and budget for transmission infrastructure
+    expansion has the strongest effect.
+
+    '
+  claims: []  # off-topic: transmission operator taxes/subsidies model, no capacity factor figure
+- source_id: arxiv:1104.0183v2
+  title: Exact and Efficient Algorithm to Discover Extreme Stochastic Events in Wind Generation over Transmission
+    Power Grids
+  abstract: 'In this manuscript we continue the thread of [M. Chertkov, F. Pan, M. Stepanov, Predicting
+    Failures in Power Grids: The Case of Static Overloads, IEEE Smart Grid 2011] and suggest a new algorithm
+    discovering most probable extreme stochastic events in static power grids associated with intermittent
+    generation of wind turbines. The algorithm becomes EXACT and EFFICIENT (polynomial) in the case of
+    the proportional (or other low parametric) control of standard generation, and log-concave probability
+    distribution of the renewable generation, assumed known from the wind forecast. We illustrate the
+    algorithm''s ability to discover problematic extreme events on the example of the IEEE RTS-96 model
+    of transmission with additions of 10%, 20% and 30% of renewable generation. We observe that the probability
+    of failure may grow but it may also decrease with increase in renewable penetration, if the latter
+    is sufficiently diversified and distributed.
+
+    '
+  claims: []  # off-topic: algorithm for extreme stochastic wind events in grids, no capacity factor figure
+- source_id: openalex:W3009884353
+  title: Interaction of Electrical Energy Storage, Flexible Bioenergy Plants and System-friendly Renewables
+    in Wind- or Solar PV-dominated Regions
+  abstract: 'Wind and solar PV have become the lowest-cost alternatives for power generation in many countries
+    and are expected to dominate the renewable power supply in many regions of the world. The temporal
+    volatility in power production from these sources leads to new challenges for a stable and secure
+    power supply system. Possible technologies to improve the integration of wind and solar PV are electrical
+    energy storage and the flexible power provision by bioenergy. A third option is the system-friendly
+    layout of wind and solar PV systems and the optimized mix of wind and solar PV capacities. To assess
+    these different options at hand, a case study was conducted covering various scenarios for a regional
+    power supply based on a high share of wind and solar PV. State-of-the-art concepts for all the stated
+    technologies are modelled and a numerical optimization approach is applied on temporally-resolved
+    time series data to identify the potential role of each option and their respective interactions.
+    Power storage was found to be most relevant in solar dominated systems, due to the diurnal generation
+    pattern, whereas bioenergy is more suitably combined with high wind power shares due to the less regular
+    generation pattern. System-friendly wind and solar power can reduce the need for generation capacity
+    and flexible options by fitting generation and demand patterns better.
+
+    '
+  claims: []  # off-topic: storage/bioenergy interaction with wind/solar, no capacity factor figure
+- source_id: openalex:W2801011838
+  title: Tidal range energy resource and optimization – Past perspectives and future challenges
+  abstract: 'Tidal energy is one of the most predictable forms of renewable energy. Although there has
+    been much commercial and R&D progress in tidal stream energy, tidal range is a more mature technology,
+    with tidal range power plants having a history that extends back over 50 years. With the 2017 publication
+    of the “Hendry Review” that examined the feasibility of tidal lagoon power plants in the UK, it is
+    timely to review tidal range power plants. Here, we explain the main principles of tidal range power
+    plants, and review two main research areas: the present and future tidal range resource, and the optimization
+    of tidal range power plants. We also discuss how variability in the electricity generated from tidal
+    range power plants could be partially offset by the development of multiple power plants (e.g. lagoons)
+    that are complementary in phase, and by the provision of energy storage. Finally, we discuss the implications
+    of the Hendry Review, and what this means for the future of tidal range power plants in the UK and
+    internationally.
+
+    '
+  claims: []  # off-topic: tidal range energy resource review, not offshore wind
+- source_id: arxiv:2408.05254v1
+  title: 'Optimal Power Flow in Renewable-Integrated Power Systems: A Comprehensive Review'
+  abstract: 'This paper explores the integration of renewable energy sources into power systems, highlighting
+    the resulting complexities such as variability and intermittency that challenge traditional power
+    flow dynamics. We delve into innovative Optimal Power Flow (OPF) strategies designed to manage the
+    unpredictability of renewable sources while ensuring economically viable and stable grid operations.
+    A thorough review of state-of-the-art OPF algorithms, particularly those that enhance systems with
+    substantial renewable integration, is presented. The discussion spans fundamental OPF principles,
+    adaptations to renewable energies, and categorization of the latest advancements in areas such as
+    energy uncertainty management, energy storage integration, linearization techniques application, and
+    data-driven strategy utilization. Each sector''s application benefits and limitations are critically
+    analyzed. The paper concludes by pinpointing ongoing challenges and suggesting future research trajectories
+    to foster adaptable and robust power system operations in the renewable-dominant energy era.
+
+    '
+  claims: []  # off-topic: optimal power flow review for renewables, no capacity factor figure
+- source_id: arxiv:2605.23400v1
+  title: 'De-risking renewable energy investments: Assessing contract design and project finance using
+    operational wind park data'
+  abstract: 'Investment in renewable electricity generation is highly capital intensive and therefore
+    strongly dependent on financing conditions. In Europe, much of this investment has occurred under
+    public support schemes that resemble long-term public contracts such as feed-in tariffs (FiTs) and
+    contracts-for-differences (CfDs). These contracts not only subsidize renewable generation but also
+    stabilize project cash flows by reducing exposure to electricity price volatility, thereby improving
+    debt capacity and lowering financing costs. At the same time, they may distort operational and investment
+    incentives by weakening exposure to wholesale market price signals. This paper studies how alternative
+    public contract designs reduce revenue risk and how this translates into financing outcomes. Using
+    a novel dataset of hourly turbine-level generation covering 63 German onshore wind parks over the
+    period 2013-2024, we simulate project cash flows under two-sided CfDs, one-sided CfDs, and financial
+    CfDs. We then evaluate their implications for cash-flow volatility, debt capacity, and the levelized
+    cost of electricity using a project finance model based on a conservative debt-service coverage ratio
+    (DSCR) constraint. We find that financial CfDs provide hedging performance comparable to conventional
+    two-sided CfDs. The results suggest that the commonly assumed trade-off between revenue stabilization
+    and efficient market integration is not inherent but depends on contract design. More broadly, public
+    contracts can substitute missing long-term hedging markets. These results have direct policy implications
+    for the design of renewable energy support schemes.
+
+    '
+  claims:
+  - claim_id: ow5
+    claim_text: Using operational data from 63 German onshore wind parks (2013-2024), a study evaluates
+      contract designs' effect on levelized cost of electricity, not offshore capacity factors.
+    polarity: qualifies
+- source_id: arxiv:2010.00982v2
+  title: 'Physical limits of wind energy within the atmosphere and its use as renewable energy: From the
+    theoretical basis to practical implications'
+  abstract: 'How much wind energy does the atmosphere generate, and how much of it can at best be used
+    as renewable energy? This review aims to give first-order estimates and sensitivities to answer these
+    questions that are consistent with those obtained from numerical simulation models. The first part
+    describes how thermodynamics determines how much wind energy the atmosphere is physically capable
+    of generating at large scales from the solar radiative forcing. The work done to generate and maintain
+    large-scale atmospheric motion can be seen as the consequence of an atmospheric heat engine, which
+    is driven by the difference in solar radiative heating between the tropics and the poles. The resulting
+    motion transports heat, which depletes this differential solar heating and the associated, large-scale
+    temperature difference. This interaction between the thermodynamic driver and the resulting dynamics
+    leads to a maximum in the global mean kinetic energy generation rate of about 1.7 W m$^{-2}$, which
+    matches rates inferred from observations of about 2.1 - 2.5 W m$^{-2}$ very well. The second part
+    focuses on the limits of converting the kinetic energy of the atmosphere into renewable energy. The
+    momentum balance of the lower atmosphere shows that at large-scales, only a fraction of about 26%
+    of the kinetic energy can at most be converted to renewable energy, yielding a typical resource potential
+    of about 0.5 W m$^{-2}$ per surface area. The apparent discrepancy with much higher yields of small
+    wind farms can be explained by the spatial scale of about 100 km at which kinetic energy near the
+    surface is being dissipated and replenished. I close with a discussion of how these insights are compatible
+    to established meteorological concepts, inform practical applications, and can set the basis for doing
+    climate science in a simple, analytical, and transparent way.
+
+    '
+  claims:
+  - claim_id: ow6
+    claim_text: Physical limits analysis finds only about 26% of atmospheric kinetic energy can at most
+      be converted to renewable energy, yielding a typical resource potential of about 0.5 W/m^2, a theoretical
+      bound rather than a measured offshore capacity factor.
+    polarity: qualifies
+- source_id: arxiv:2106.15518v1
+  title: An expert survey to assess the current status and future challenges of energy system analysis
+  abstract: 'Decision support systems like computer-aided energy system analysis (ESA) are considered
+    one of the main pillars for developing sustainable and reliable energy transformation strategies.
+    Although today''s diverse tools can already support decision-makers in a variety of research questions,
+    further developments are still necessary. Intending to identify opportunities and challenges in the
+    field, we classify modelling capabilities (32), methodologies (15) implementation issues (15) and
+    management issues (7) from an extensive literature review. Based on a quantitative expert survey of
+    energy system modellers (N=61) mainly working with simulation and optimisation models, the status
+    of development and the complexity of realisation of those modelling topics are assessed. While the
+    rated items are considered to be more complex than actually represented, no significant outliers are
+    determinable, showing that there is no consensus about particular aspects of ESA that are lacking
+    development. Nevertheless, a classification of the items in terms of a specially defined modelling
+    strategy matrix identifies capabilities like land-use planning patterns, equity and distributional
+    effects and endogenous technological learning as "low hanging fruits" for enhancement, as well as
+    a large number of complex topics that are already well implemented. The remaining "tough nuts" regarding
+    modelling capabilities include non-energy sector and social behaviour interaction effects. In general,
+    the optimisation and simulation models differ in their respective strengths, justifying the existence
+    of both. While methods were generally rated as quite well developed, combinatorial optimisation approaches,
+    as well as machine learning, are identified as important research methods to be developed further
+    for ESA.
+
+    '
+  claims: []  # off-topic: expert survey on energy system analysis methods, no capacity factor figure
+- source_id: arxiv:2105.13534v1
+  title: Essential System Services in Grids Dominated by Renewable Energy
+  abstract: 'As the proportion of variable inverter-based renewable energy generation in electricity systems
+    increases from a minority to the majority of total supply, the complexity and cost of providing ancillary
+    system services increases in parallel. Australia is experiencing this shift now - from having the
+    third most carbon-intensive electricity sector in the world in 2010, to now having penetrations of
+    variable renewable energy (VRE) regularly reaching 100 percent in some regions, with world-leading
+    uptake of distributed energy resources (DER). This paper presents pioneering work exploring new technical,
+    economic and regulatory frameworks for the provision of Essential System Services (ESS), also known
+    as ancillary services, in power systems dominated by variable inverter-based renewable energy resources.
+    We explore the recent application of the concept of demand curves and nomograms to the procurement
+    of ESS, and emerging design principles for frameworks in facilitating the evolution from default provision
+    of system services by synchronous generation, to co-optimisation of services through unit commitment,
+    to independent provision of services through inverter based resources. The paper also analyses the
+    recent technical and financial success of the world''s largest battery, the Hornsdale Power Reserve
+    in South Australia, and its ability to inform how future electricity market frameworks may incentivize
+    and accommodate new technological capability, both first and Nth of a kind systems. Finally, the paper
+    reviews emerging energy system technological capability, including the provision of synthetic inertia
+    and RoCoF control, grid-forming inverters, and advanced DER aggregation in providing ESS and system
+    restart capability for secure, resilient and island-able grids.
+
+    '
+  claims: []  # off-topic: essential system services in renewable-dominated grids, no capacity factor figure
+- source_id: arxiv:2004.02951v1
+  title: 'Power systems with high renewable energy sources: A review of inertia and frequency control
+    strategies over time'
+  abstract: 'Traditionally, inertia in power systems has been determined by considering all the rotating
+    masses directly connected to the grid. During the last decade, the integration of renewable energy
+    sources, mainly photovoltaic installations and wind power plants, has led to a significant dynamic
+    characteristic change in power systems. This change is mainly due to the fact that most renewables
+    have power electronics at the grid interface. The overall impact on stability and reliability analysis
+    of power systems is very significant. The power systems become more dynamic and require a new set
+    of strategies modifying traditional generation control algorithms. Indeed, renewable generation units
+    are decoupled from the grid by electronic converters, decreasing the overall inertia of the grid.
+    ''Hidden inertia'', ''synthetic inertia'' or ''virtual inertia'' are terms currently used to represent
+    artificial inertia created by converter control of the renewable sources. Alternative spinning reserves
+    are then needed in the new power system with high penetration renewables, where the lack of rotating
+    masses directly connected to the grid must be emulated to maintain an acceptable power system reliability.
+    This paper reviews the inertia concept in terms of values and their evolution in the last decades,
+    as well as the damping factor values. A comparison of the rotational grid inertia for traditional
+    and current averaged generation mix scenarios is also carried out. In addition, an extensive discussion
+    on wind and photovoltaic power plants and their contributions to inertia in terms of frequency control
+    strategies is included in the paper.
+
+    '
+  claims: []  # off-topic: review of inertia/frequency control strategies, no capacity factor figure
+adversarial_pairs:
+- claim_a_id: ow4
+  claim_b_id: ow1
+  label: unrelated
+  note: near-miss
+- claim_a_id: ow2
+  claim_b_id: ow4
+  label: unrelated
+  note: near-miss
+- claim_a_id: ow5
+  claim_b_id: ow3
+  label: unrelated
+  note: near-miss
+- claim_a_id: ow6
+  claim_b_id: ow4
+  label: agrees
+expert_confidence_rank:
+- ow4
+- ow2
+- ow6
+- ow1
+- ow3
+- ow5
+expected_abstention: false

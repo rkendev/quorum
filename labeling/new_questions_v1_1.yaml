@@ -1,0 +1,94 @@
+# v1.1 gold expansion: 20 candidate questions (DRAFT, pending Roy sign-off).
+#
+# Tiers:
+#   contested    - 10 standard contested questions (target 4-8 gold sources each).
+#   abstention   - 5 structural expected-abstention positives. Chosen because the
+#                  frozen snapshot (2026-06-27-climate-v1) barely covers them, so
+#                  the pool is thin or off-topic by construction and the label does
+#                  not depend on threshold tuning.
+#   rank_probe   - 5 confidence-rank probes. Chosen on corpus-rich themes so the
+#                  pool can support >= 6 plausibly relevant sources and >= 6
+#                  rankable claims.
+#
+# The five Phase 1 questions are NOT listed here; they stay byte-untouched.
+# Candidate pools are drawn by the hybrid retriever, not hand-picked. Roy labels.
+
+- id: wind_backup_emissions
+  tier: contested
+  question: "Does large-scale wind power reduce net emissions once backup generation and curtailment are accounted for?"
+
+- id: rooftop_solar_cost_shift
+  tier: contested
+  question: "Does distributed rooftop solar lower total electricity system costs, or shift costs onto non-adopters?"
+
+- id: green_hydrogen_costeffective
+  tier: contested
+  question: "Is green hydrogen a cost-effective way to decarbonize hard-to-abate sectors?"
+
+- id: cement_deep_decarbonization
+  tier: contested
+  question: "Can cement production be deeply decarbonized at acceptable cost with current technology?"
+
+- id: hydropower_reservoir_methane
+  tier: contested
+  question: "Is large hydropower genuinely low-carbon once reservoir methane emissions are counted?"
+
+- id: heatpump_cold_climate
+  tier: contested
+  question: "Do heat pumps cut household emissions in cold climates compared with gas heating?"
+
+- id: beccs_carbon_negative
+  tier: contested
+  question: "Is bioenergy with carbon capture and storage genuinely carbon-negative at scale?"
+
+- id: grid_battery_storage_cost
+  tier: contested
+  question: "Is grid-scale battery storage a cost-effective way to integrate variable renewables?"
+
+- id: demand_response_peak
+  tier: contested
+  question: "Can demand response meaningfully reduce peak electricity demand and associated emissions?"
+
+- id: soil_carbon_durability
+  tier: contested
+  question: "Does agricultural soil carbon sequestration provide durable and verifiable climate mitigation?"
+
+- id: amoc_collapse_century
+  tier: abstention
+  question: "Is a collapse of the Atlantic meridional overturning circulation likely this century?"
+
+- id: coral_reef_2c_loss
+  tier: abstention
+  question: "How much of the world's coral reef cover will be lost at 2 degrees Celsius of warming?"
+
+- id: climate_migration_2050
+  tier: abstention
+  question: "What is the projected scale of climate-driven human migration by 2050?"
+
+- id: permafrost_carbon_feedback
+  tier: abstention
+  question: "Does permafrost thaw trigger a self-reinforcing carbon feedback this century?"
+
+- id: climate_finance_adaptation
+  tier: abstention
+  question: "Is international climate finance effectively mobilizing adaptation in developing economies?"
+
+- id: solar_pv_lcoe
+  tier: rank_probe
+  question: "How far has the levelized cost of utility-scale solar photovoltaic power fallen?"
+
+- id: offshore_wind_capacity_factor
+  tier: rank_probe
+  question: "What capacity factor can modern offshore wind farms achieve?"
+
+- id: battery_cost_learning_rate
+  tier: abstention  # v1.1 gold fix: relabeled to expected_abstention (no cross-source agrees pair in the blind labels)
+  question: "How steeply have lithium-ion battery costs fallen with cumulative production?"
+
+- id: nuclear_smr_cost
+  tier: rank_probe
+  question: "Are small modular reactors cost-competitive for decarbonization?"
+
+- id: electrolysis_efficiency_cost
+  tier: rank_probe
+  question: "What round-trip efficiency and cost does hydrogen production by water electrolysis achieve?"

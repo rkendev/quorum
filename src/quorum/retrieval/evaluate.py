@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 from pathlib import Path
 
 from sqlalchemy.orm import Session
@@ -48,9 +49,15 @@ def load_gold(path: Path = GOLD_PATH) -> list[dict]:
 
 
 def recall_at_k(ranked_source_ids: list[str], gold_sources: list[str], k: int) -> float:
-    """Fraction of gold sources present in the first k ranked source_ids."""
+    """Fraction of gold sources present in the first k ranked source_ids.
+
+    Returns NaN when there are no gold sources: an expected-abstention question
+    carries no gold sources, so retrieval recall is undefined for it rather than a
+    zero. The mean ignores these NaNs (the same convention as the Spearman mean),
+    so abstention rows do not drag context-recall down as if retrieval had failed.
+    """
     if not gold_sources:
-        return 0.0
+        return math.nan
     top = set(ranked_source_ids[:k])
     hit = sum(1 for g in gold_sources if g in top)
     return hit / len(gold_sources)
@@ -109,9 +116,14 @@ def score_artifact(artifact: dict, ks: tuple[int, ...] = RECALL_K) -> dict:
     for q in artifact["questions"]:
         recalls = {k: recall_at_k(q["ranked_source_ids"], q["gold_sources"], k) for k in ks}
         per_question.append({"question": q["question"], "recall": recalls})
-    n = len(per_question) or 1
-    mean = {k: sum(pq["recall"][k] for pq in per_question) / n for k in ks}
+    mean = {k: _nanmean([pq["recall"][k] for pq in per_question]) for k in ks}
     return {"per_question": per_question, "mean": mean}
+
+
+def _nanmean(values: list[float]) -> float:
+    """Mean of the non-NaN values (NaN if there are none)."""
+    real = [v for v in values if not math.isnan(v)]
+    return sum(real) / len(real) if real else math.nan
 
 
 def format_table(scored: dict, ks: tuple[int, ...] = RECALL_K) -> str:

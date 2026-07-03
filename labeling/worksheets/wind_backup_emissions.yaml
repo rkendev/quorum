@@ -1,0 +1,209 @@
+question_id: wind_backup_emissions
+question: "Does large-scale wind power reduce net emissions once backup generation and curtailment are accounted for?"
+candidates:
+  - source_id: openalex:W2965298075
+    title: "The role of energy storage in deep decarbonization of electricity production"
+    abstract: |
+      Investigates energy storage's potential to reduce renewable curtailment and CO2 emissions in
+      California and Texas. Without storage, 60 GW of renewables in California achieves 72% CO2
+      reductions with ~1/3 curtailment; with storage, 90% CO2 reductions with only 9% curtailment.
+      In Texas, storage raises reductions from 54% to 57% while cutting curtailment from ~3% to 0.3%.
+    claims:
+      - claim_id: wb1
+        claim_text: "Adding wind/solar without energy storage still achieves large net CO2 reductions (e.g. 72% in California, 54% in Texas) despite curtailment losses."
+        polarity: affirms
+      - claim_id: wb2
+        claim_text: "Energy storage substantially increases the net emissions reductions achievable from the same renewable buildout by cutting curtailment."
+        polarity: qualifies
+  - source_id: arxiv:2308.03268v2
+    title: "Towards Carbon-Free Electricity: A Flow-Based Framework for Power Grid Carbon Accounting and Decarbonization"
+    abstract: |
+      Introduces a flow-based (vs. pool-based) carbon accounting framework and carbon-aware optimal
+      power flow technique for grid decarbonization, plus discussion of carbon-electricity market design.
+    claims: []          # Off-topic: proposes a carbon-accounting methodology, makes no claim about whether wind reduces net emissions once backup/curtailment are counted.
+  - source_id: arxiv:2502.15958v3
+    title: "Impact Analysis of Utility-Scale Energy Storage on the ERCOT Grid in Reducing Renewable Generation Curtailments and Emissions"
+    abstract: |
+      Examines how expanding wind/solar plus utility-scale storage in ERCOT (Texas) from 2023-2033
+      reduces curtailment and substantially cuts CO2 emissions as fossil plants are phased out.
+    claims:
+      - claim_id: wb3
+        claim_text: "Expanding wind and solar generation combined with strategic storage substantially reduces CO2 emissions in the ERCOT (Texas) grid."
+        polarity: affirms
+  - source_id: openalex:W2619397538
+    title: "More homogeneous wind conditions under strong climate change decrease the potential for inter-state balancing of electricity in Europe"
+    abstract: |
+      Simulates a fully renewable European electricity system under RCP8.5; finds a robust but modest
+      increase (up to 7%) in required backup energy by end of century, driven by more homogeneous wind
+      conditions across Europe reducing the value of interconnection-based balancing.
+    claims:
+      - claim_id: wb4
+        claim_text: "Climate change is projected to modestly increase (up to 7%) the backup energy needed to complement a wind-heavy European grid by the end of the century."
+        polarity: qualifies
+  - source_id: arxiv:2302.10562v5
+    title: "Renewable Energy Expansion under Taxes and Subsidies: A Transmission Operator's Perspective"
+    abstract: |
+      Bi-level optimisation of transmission investment, carbon taxes, and renewable subsidies for
+      Nordic/Baltic power systems; studies effects on renewable share, generation, and welfare.
+    claims: []          # Off-topic: studies policy/subsidy design and transmission investment, not wind's net-emissions impact once backup/curtailment are counted.
+  - source_id: arxiv:2507.06736v1
+    title: "Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic optimization"
+    abstract: |
+      Evaluates 27 clean backup power technologies (batteries, ammonia generators, hydrogen fuel cells)
+      to replace diesel generators, comparing cost vs. emissions trade-offs across decarbonization levels.
+    claims: []          # Off-topic: about facility-level emergency backup power technology choice, not grid-scale wind backup/curtailment emissions accounting.
+  - source_id: openalex:W3168518811
+    title: "Impact of carbon dioxide removal technologies on deep decarbonization of the electric power sector"
+    abstract: |
+      Shows adding carbon removal technologies (BECCS, DAC) to a low-carbon generation mix lowers the
+      cost of deep decarbonization and reduces dependence on nuclear/long-duration storage.
+    claims: []          # Off-topic: about carbon removal technology cost impacts on decarbonization, not wind backup/curtailment emissions.
+  - source_id: arxiv:2211.16419v2
+    title: "Geographical balancing of wind power decreases storage needs in a 100% renewable European power sector"
+    abstract: |
+      In a 100% renewable scenario for 12 European countries, interconnection-enabled geographical
+      balancing reduces electricity storage needs by ~30%, with differences in wind profiles between
+      countries explaining ~80% of that effect.
+    claims:
+      - claim_id: wb5
+        claim_text: "Geographic balancing of wind resources across interconnected countries substantially reduces the storage/backup capacity needed to reach a 100% renewable power sector."
+        polarity: qualifies
+  - source_id: openalex:W2783719745
+    title: "Natural wind variability triggered drop in German redispatch volume and costs from 2015 to 2016"
+    abstract: |
+      Shows that natural year-to-year wind variability, not renewable capacity additions, was the main
+      driver of a large swing in German grid redispatch (backup/balancing) costs between 2015 and 2016.
+    claims:
+      - claim_id: wb6
+        claim_text: "Natural wind variability (not the addition of renewable capacity) is a major driver of backup/redispatch cost swings, showing backup needs fluctuate independently of wind capacity growth."
+        polarity: qualifies
+  - source_id: openalex:W2892279431
+    title: "Negative Emission Potential of Direct Air Capture Powered by Renewable Excess Electricity in Europe"
+    abstract: |
+      Shows Direct Air Capture can use cheap excess wind/solar generation to deliver up to 500 Mt
+      CO2/year of negative emissions in Europe, acting as a flexible demand sink for renewable excess.
+    claims: []          # Off-topic: about DAC using renewable excess energy, not about wind's net emissions once backup/curtailment are counted.
+  - source_id: arxiv:2009.09325v2
+    title: "Planning low-carbon distributed power systems: Evaluating the role of energy storage"
+    abstract: |
+      Models battery storage in a distributed generation capacity expansion framework; finds storage
+      economics depend heavily on degradation modeling and become attractive under deep decarbonization by 2050.
+    claims: []          # Off-topic: about battery degradation modeling and distributed system planning economics, not wind backup emissions specifically.
+  - source_id: openalex:W4210245872
+    title: "Moving beyond the NDCs: ASEAN pathways to a net-zero emissions power sector in 2050"
+    abstract: |
+      LEAP-based scenario modeling shows ASEAN nations could reach net-zero power emissions by 2050
+      via renewables and storage, which the model finds more cost-competitive than CCS.
+    claims: []          # Off-topic: regional net-zero scenario modeling, doesn't address wind backup/curtailment emissions accounting.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      Finds equivalent emissions reductions can be achieved at lower cost by prioritizing electrification
+      with partial (40-70%) low-carbon electricity rather than pursuing full grid decarbonization.
+    claims: []          # Off-topic: about electrification vs. grid decarbonization cost trade-offs in New York, not wind backup emissions.
+  - source_id: arxiv:2411.07069v1
+    title: "Two-Stage Stochastic Optimization for Low-Carbon Dispatch in a Combined Energy System"
+    abstract: |
+      Develops a stochastic dispatch model combining wind/solar with coal, hydropower, and battery
+      backup, incorporating a carbon trading mechanism to study system operation costs.
+    claims: []          # Off-topic: dispatch optimization methodology and cost modeling, not an assessment of wind's net emissions impact.
+  - source_id: arxiv:1409.3353v2
+    title: "Validation of Danish wind time series from a new global renewable energy atlas for energy system analysis"
+    abstract: |
+      Presents and validates 32 years of hourly Danish wind generation time series data, showing
+      annual production varies ±10% and highlighting how differing wind models affect system predictions.
+    claims: []          # Off-topic: wind data/methodology validation paper, makes no claim about net emissions from wind with backup/curtailment.
+  - source_id: openalex:W2723344177
+    title: "Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar"
+    abstract: |
+      Critiques the Jacobson et al. 100% wind-water-solar feasibility study, finding invalid modeling
+      tools, errors, and implausible assumptions; urges caution about low-cost 100% WWS transitions.
+    claims:
+      - claim_id: wb7
+        claim_text: "A prominent claim that the US grid can reach 100% wind-water-solar reliably and cheaply rests on invalid modeling and implausible assumptions."
+        polarity: denies
+  - source_id: openalex:W2517073011
+    title: "The Economics of Wind Power"
+    abstract: |
+      Reviews costs and benefits of integrating intermittent wind power; finds that at high penetration,
+      the need for fast-responding backup capacity, storage limitations, and network instability mean
+      the costs of wind power likely exceed the benefits, limiting how much wind can usefully be added.
+    claims:
+      - claim_id: wb8
+        claim_text: "At high penetration rates, the costs of wind power (including backup-generation and grid-stability needs) likely exceed its benefits."
+        polarity: denies
+  - source_id: arxiv:2503.23604v4
+    title: "Modelling reliability under deep decarbonisation of the European electricity grid"
+    abstract: |
+      Using 43 years of hourly weather data, shows infrequent extreme weather events drive a large
+      share of system cost for wind/solar/storage-only mixes (reliably meeting the last 1% of demand
+      is ~36% of total cost); a small amount of dispatchable backup (gas/hydro) sharply cuts these costs.
+    claims:
+      - claim_id: wb9
+        claim_text: "Reliably serving demand with a wind/solar/storage-only mix requires costly backup capacity to cover rare extreme-weather shortfalls, and even small dispatchable backup additions cut costs drastically."
+        polarity: qualifies
+  - source_id: openalex:W3213381297
+    title: "Assessing Hybrid Solar-Wind Potential for Industrial Decarbonization Strategies: Global Shift to Green Development"
+    abstract: |
+      Panel-data analysis finds increasing wind/solar electricity share reduces carbon intensity in
+      the short and long run, while coal/lignite consumption increases it.
+    claims:
+      - claim_id: wb10
+        claim_text: "An increasing wind and solar electricity generation share is associated with lower carbon intensity in both the short and long run."
+        polarity: affirms
+  - source_id: openalex:W2969341862
+    title: "The role of the discount rate for emission pathways and negative emissions"
+    abstract: |
+      Shows how the discount rate chosen in integrated assessment models affects the timing of
+      net-zero emissions, carbon budget overshoot, and carbon price under climate targets.
+    claims: []          # Off-topic: about discount-rate methodology in IAMs, unrelated to wind backup/curtailment emissions.
+  - source_id: arxiv:2112.07247v3
+    title: "30.000 ways to reach 55% decarbonization of the European electricity sector"
+    abstract: |
+      Explores 30,000 effort-sharing scenarios for a 55% EU electricity decarbonization target,
+      finding large inequalities in abatement costs across member states.
+    claims: []          # Off-topic: about cross-country effort-sharing and abatement cost distribution, not wind backup emissions specifically.
+  - source_id: openalex:W3105300167
+    title: "Assessing the need for flexibility technologies in decarbonized power systems: A new model applied to Central Europe"
+    abstract: |
+      Central European case study finds onshore wind is prioritized over solar due to lower storage
+      needs, and interconnection reduces total generation, system costs (up to 16.3%), and CO2-equivalent
+      emissions (up to 9.0%) relative to isolated national systems.
+    claims:
+      - claim_id: wb11
+        claim_text: "Interconnecting national power systems reduces both system costs and carbon-equivalent emissions relative to countries balancing wind in isolation."
+        polarity: affirms
+  - source_id: openalex:W2801445318
+    title: "The Fall of Coal: Joint Impacts of Fuel Prices and Renewables on Generation and Emissions"
+    abstract: |
+      Empirical unit-level analysis shows natural gas prices and wind generation jointly explain most
+      of the 25% decline in US coal-fired generation and emissions since 2007, with a significant
+      gas-price/wind interaction effect.
+    claims:
+      - claim_id: wb12
+        claim_text: "Increased wind generation, interacting with low natural gas prices, has substantially displaced coal generation and reduced emissions in the US since 2007."
+        polarity: affirms
+  - source_id: openalex:W2990509501
+    title: "Environmental co-benefits and adverse side-effects of alternative power sector decarbonization strategies"
+    abstract: |
+      Life-cycle assessment of decarbonization pathways finds wind/solar-focused mitigation is more
+      effective at reducing human-health impacts than low-renewable pathways, but shifts environmental
+      burden toward mineral resource depletion.
+    claims: []          # Off-topic: about non-climate environmental co-benefits/side-effects (health, resource depletion), not net-emissions accounting for wind backup/curtailment.
+  - source_id: openalex:W3204304457
+    title: "The role of new nuclear power in the UK's net-zero emissions energy system"
+    abstract: |
+      Finds a nearly 100% variable-renewable UK system with long-term storage and minimal fossil fuels
+      is the most cost-effective design; new nuclear is only cost-effective under narrow assumptions.
+    claims: []          # Off-topic: focused on nuclear's cost-effectiveness vs. renewables in the UK, not wind backup/curtailment emissions accounting.
+adversarial_pairs:
+  - {claim_a_id: wb1, claim_b_id: wb8, label: contradicts}
+  - {claim_a_id: wb7, claim_b_id: wb9, label: agrees}
+  - {claim_a_id: wb10, claim_b_id: wb8, label: contradicts}
+  - {claim_a_id: wb12, claim_b_id: wb8, label: contradicts}
+  - {claim_a_id: wb4, claim_b_id: wb6, label: unrelated, note: near-miss}
+  - {claim_a_id: wb5, claim_b_id: wb11, label: agrees, note: near-miss}
+  - {claim_a_id: wb2, claim_b_id: wb9, label: agrees, note: near-miss}
+  - {claim_a_id: wb3, claim_b_id: wb1, label: agrees}
+expert_confidence_rank: [wb1, wb3, wb12, wb10, wb11, wb2, wb5, wb9, wb4, wb6, wb7, wb8]
+expected_abstention: false

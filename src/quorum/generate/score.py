@@ -9,8 +9,8 @@ scorers do.
 - citation-coverage: over the cited (non-abstaining component) questions, the
   fraction of answer assertions whose every source_id resolves to a real corpus
   source. Gated.
-- abstention-correctness: the system abstains on the gold abstention question
-  (carbon_tax) and answers the rest. Report-only this phase (one positive).
+- abstention-correctness: the system abstains exactly on the gold abstention
+  questions and answers the rest. Gated as of v1.1 (7 abstention positives).
 """
 
 from __future__ import annotations

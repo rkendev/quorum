@@ -21,6 +21,7 @@ call's worst case, and QUORUM_SPEND_CAP_USD aborts before a breaching call.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 from typing import Any, Optional
 
@@ -228,7 +229,11 @@ def run_full(client: LLMClient, *, outputs_path: Path = GENERATION_ARTIFACT) -> 
     """
     contexts = load_contexts()
     component: list[Answer] = []
-    for ctx in contexts:
+    total = len(contexts)
+    for i, ctx in enumerate(contexts, start=1):
+        # Unbuffered [i/total] counter: a long generation run over the gold set must
+        # show progress rather than look like a hang on the VPS.
+        print(f"[{i}/{total}] answer {ctx.question_key}", file=sys.stderr, flush=True)
         component.append(
             synthesize_answer(
                 ctx.question,

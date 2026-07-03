@@ -1,0 +1,269 @@
+question_id: demand_response_peak
+question: "Can demand response meaningfully reduce peak electricity demand and associated emissions?"
+# For each candidate: read the abstract, write 1-3 atomic claims it makes about
+# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# polarity = affirms | denies | qualifies.
+candidates:
+  - source_id: openalex:W3033600961
+    title: "Demand-Side Management of Solar Microgrid Operation: Effect of Time-of-Use Pricing and Incentives"
+    abstract: |
+      Using data from an isolated Tanzanian solar microgrid, this study simulates time-of-use pricing and incentive-based demand response. Load shifting achieved about 4.87% energy-saving, 19.23% cost-saving, and about 31% peak reduction and 19% power factor improvement; scheduled load reduction achieved about 19% energy-saving, 49% cost-saving, and 24% power factor improvement.
+    claims:
+      - claim_id: dr1
+        claim_text: "In a rural solar microgrid, demand-response strategies (load shifting, scheduled load reduction) achieved substantial peak demand reductions of roughly 19-31%."
+        polarity: affirms
+  - source_id: openalex:W2950028967
+    title: "Carbon Footprint Management: A Pathway Toward Smart Emission Abatement"
+    abstract: |
+      This paper proposes a demand-side management framework that allocates carbon footprint among consumers and adjusts demand accordingly, showing demand management can achieve both carbon-footprint and demand reductions, outperforming existing generation-side-only policies like carbon cap, cap-and-trade, and carbon tax.
+    claims:
+      - claim_id: dr2
+        claim_text: "A demand-side carbon-footprint-allocation and demand-adjustment framework achieves measurable demand and carbon-emission reductions, outperforming generation-side-only carbon policies."
+        polarity: affirms
+  - source_id: arxiv:2303.03875v1
+    title: "Optimal scheduling of park-level integrated energy system considering ladder-type carbon trading mechanism and flexible load"
+    abstract: |
+      This paper builds a low-carbon economic operation model for a park-level integrated energy system combining flexible load types (shiftable, transferable, reducible, replaceable) with a ladder-type carbon trading mechanism. Simulation shows flexible load participation significantly reduces the load peak-to-valley difference and relieves peak power consumption pressure while lowering system operating cost.
+    claims:
+      - claim_id: dr3
+        claim_text: "Incorporating flexible/demand-response loads into a park-level energy system significantly reduces the peak-to-valley load difference and relieves peak power pressure."
+        polarity: affirms
+  - source_id: arxiv:2111.06253v1
+    title: "Grid Tariffs Based on Capacity Subscription: Multi Year Analysis on Metered Consumer Data"
+    abstract: |
+      Analyzing six years of load data for 84 consumers, this study finds capacity subscription tariffs keep annual costs stable and similar for most consumers, with a few exceptions among high-peak-demand consumers; a stochastic approach for optimal subscription level is needed to avoid excessive demand limitations under physical constraints.
+    claims:
+      - claim_id: dr4
+        claim_text: "Capacity-subscription tariffs (a demand-response-adjacent pricing tool) have limited impact on most consumers' costs, with meaningful effect concentrated only among a minority of high-peak-demand consumers, rather than delivering broad peak reduction."
+        polarity: qualifies
+  - source_id: openalex:W2606057431
+    title: "Demand side flexibility for solar and wind power integration"
+    abstract: |
+      This dissertation investigates technical/economic potential of demand-side flexibility (heat pumps with thermal storage, batteries, shiftable appliances, power-to-heat) for managing solar/wind variability. A Finnish case study showed 13-25% cost decrease and 8-88% grid feed-in decrease with cost-optimal control versus inflexible reference control; in Helsinki, power-to-heat with thermal storage could absorb all surplus variable renewable production, and shiftable loads significantly reduced net load magnitude.
+    claims:
+      - claim_id: dr5
+        claim_text: "Demand-side flexibility measures (heat pumps with storage, shiftable loads, power-to-heat) can substantially reduce net load magnitude and grid feed-in variability, supporting meaningful peak/variability management, though this is framed around renewables integration rather than direct emissions reduction."
+        polarity: qualifies
+  - source_id: arxiv:1604.07576v2
+    title: "Robust Worst-Case Analysis of Demand-Side Management in Smart Grids"
+    abstract: |
+      This paper proposes a robust pricing model accounting for uncertainty in demand-side management, showing via simulation that the model can effectively reduce monetary expenses for smart-grid users while providing a reliable production cost estimate for suppliers.
+    claims: []          # OFF-TOPIC: focuses on robust pricing/cost-reduction methodology, not on peak demand or emissions reduction outcomes.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      This paper models trade-offs between end-use electrification and grid decarbonization in New York State, finding equivalent emissions reductions can be achieved at lower cost by prioritizing electrification with 40-70% low-carbon electricity rather than aiming for complete grid decarbonization with low electrification.
+    claims: []          # OFF-TOPIC: about electrification vs. grid-decarbonization cost trade-offs, not a demand-response/peak-reduction finding.
+  - source_id: arxiv:2411.11868v1
+    title: "Strategic Optimization and Demand Response for Thermal Load Management in Multi-Regional Integrated Energy Systems: A Stackelberg Game Approach"
+    abstract: |
+      This study develops a Stackelberg game-based bi-level optimization for thermal-load demand response in China's integrated energy systems, exploring how building-type mix affects potential heat-load reductions and highlighting economic benefits and reduced dependency on traditional energy sources.
+    claims:
+      - claim_id: dr6
+        claim_text: "A Stackelberg-game demand-response optimization for thermal loads shows meaningful potential for reducing heat-load peaks and dependency on traditional (fossil) energy sources, though the magnitude depends on building-type composition."
+        polarity: qualifies
+  - source_id: arxiv:2210.03514v3
+    title: "Grid tariff designs coping with the challenges of electrification and their socio-economic impacts"
+    abstract: |
+      Studying 1.56 million Danish households, this paper compares grid tariff designs including a time-dependent individual-peak-consumption penalty combined with a system peak tariff, finding this design distributes grid-cost burden across technologies and reduces expenses for lower-income groups and smaller households.
+    claims: []          # OFF-TOPIC: focuses on socio-economic/distributional impact of tariff design, not on quantifying peak demand or emissions reduction from demand response.
+  - source_id: arxiv:2212.06744v1
+    title: "Demand-side policies for power generation in response to the energy crisis: a model analysis for Italy"
+    abstract: |
+      Modeling EU-mandated demand-shift policy (5% of demand shifted in 10% of peak hours, plus voluntary 10% overall reduction) for the Italian power sector, the study finds policymakers should incentivize midday consumption while discouraging early-morning/late-afternoon use; at gas prices >=50 EUR/MWh, gas-fired generation is reduced by more than a third, and demand-side management is shown to curb fossil resource consumption and reduce curtailed electricity under high-renewable scenarios.
+    claims:
+      - claim_id: dr7
+        claim_text: "EU-mandated demand-side shifting and reduction policies in Italy's power sector meaningfully reduce gas-fired (fossil) generation, especially at higher gas prices, and curb fossil resource consumption under high-renewable scenarios."
+        polarity: affirms
+  - source_id: arxiv:2107.07772v1
+    title: "Coordinating Flexible Demand Response and Renewable Uncertainties for Scheduling of Community Integrated Energy Systems with an Electric Vehicle Charging Station: A Bi-level Approach"
+    abstract: |
+      This paper proposes a bi-level dispatch model coordinating demand response and EV charging with renewable uncertainty for a community integrated energy system, demonstrating via simulation that it balances interests between the community system and the EV charging station.
+    claims: []          # OFF-TOPIC: focuses on multi-stakeholder dispatch optimization mechanics, no quantified peak-demand or emissions-reduction outcome reported.
+  - source_id: arxiv:2510.08357v1
+    title: "Learning to Mitigate Post-Outage Load Surges: A Data-Driven Framework for Electrifying and Decarbonizing Grids"
+    abstract: |
+      Analyzing 30,046 Indianapolis feeder-level outages, this study finds rising EV/heat-pump/DER penetration significantly increases post-outage restoration load surges. A component-aware Transformer model projects 2035 adoption pathways, finding mitigation measures (probabilistic EV restarts, thermostat offsets, accelerated DER reconnection) substantially reduce surge risk, in some cases eliminating exceedance entirely.
+    claims:
+      - claim_id: dr8
+        claim_text: "Demand-response-style mitigation measures (staggered EV restarts, thermostat offsets, coordinated DER reconnection) can substantially reduce or eliminate dangerous post-outage load surges caused by electrification, showing demand response can meaningfully shape peak/surge loads in a specific restoration context."
+        polarity: qualifies
+  - source_id: arxiv:2107.13380v2
+    title: "Renewable Energy Targets and Unintended Storage Cycling: Implications for Energy Modeling"
+    abstract: |
+      This paper identifies an 'unintended storage cycling' modeling artifact from minimum renewable-share constraints, providing recommendations to avoid distorting effects in energy models, without addressing demand response or peak reduction directly.
+    claims: []          # OFF-TOPIC: energy-modeling artifact related to storage constraints, not a demand-response peak/emissions finding.
+  - source_id: arxiv:2507.06736v1
+    title: "Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic optimization"
+    abstract: |
+      Evaluating 27 clean backup power technologies, this study outlines the impact of emergency fuel purchases, varying demand patterns, and demand response options on the optimal backup power system design, finding significant emission reductions achievable at moderate cost increases.
+    claims: []          # OFF-TOPIC: primarily a backup-power technology comparison; demand response is mentioned only as one input factor, without a specific peak/emissions-reduction quantification for DR itself.
+  - source_id: arxiv:2308.03268v2
+    title: "Towards Carbon-Free Electricity: A Flow-Based Framework for Power Grid Carbon Accounting and Decarbonization"
+    abstract: |
+      This paper introduces a flow-based (rather than pool-based) carbon accounting framework for power grids, enabling carbon-aware optimal power flow decision-making and exploring carbon-electricity market design, without directly evaluating demand response's impact on peak demand.
+    claims: []          # OFF-TOPIC: carbon-accounting methodology framework, not a demand-response-specific peak/emissions finding.
+  - source_id: arxiv:2505.14186v1
+    title: "Effects of system-blind prosumers in energy models"
+    abstract: |
+      Embedding a calibrated self-generation constraint for German prosumers with rooftop PV and EVs into a capacity expansion model, this study finds optimal battery storage capacity increases by up to 200% when accounting for system-blind prosumer behavior, mainly due to imperfect substitutability between home and utility-scale batteries.
+    claims: []          # OFF-TOPIC: about prosumer behavior modeling and storage-capacity distortion, not a peak-demand/emissions demand-response finding.
+  - source_id: arxiv:2110.02337v3
+    title: "A Reactive Power Market for the Future Grid"
+    abstract: |
+      This paper proposes a distribution-level reactive power market compensating distributed generation via locational marginal pricing, validated on a US New England grid case study, showing DGs can meet over 40% of reactive power load and earn revenue from the market.
+    claims: []          # OFF-TOPIC: reactive power market design, not about active peak demand reduction or emissions from demand response.
+  - source_id: arxiv:2507.04343v1
+    title: "Optimal Sizing and Control of a Grid-Connected Battery in a Stacked Revenue Model Including an Energy Community"
+    abstract: |
+      Studying battery-as-a-service rental for a Dutch renewable energy community, this paper finds a community of 200 houses with a 330 kW wind turbine can save up to 12,874 euros/year by renting 280 kWh of battery capacity, using a stacked revenue model across multiple market services.
+    claims: []          # OFF-TOPIC: battery rental sizing/revenue-stacking economics, not a demand-response peak-reduction or emissions finding.
+  - source_id: arxiv:2412.16105v2
+    title: "Quantifying the benefit of load uncertainty reduction for the design of district energy systems under grid constraints using the Value of Information"
+    abstract: |
+      Using Value-of-Information analysis for a district energy system design case study, this paper finds that using building monitoring data to reduce load uncertainty lowers overall system costs by less than 1.5% on average, less than the cost of the monitoring itself, so is not economically worthwhile in this case.
+    claims: []          # OFF-TOPIC: about the value of load-monitoring data for system design, not about demand response's effect on peak demand or emissions.
+  - source_id: arxiv:2503.23604v4
+    title: "Modelling reliability under deep decarbonisation of the European electricity grid"
+    abstract: |
+      Using 43 years of hourly weather data (RESCORE model), this study finds infrequent extreme weather events play an outsized role in cost for generation mixes lacking dispatchable backup, and that including small amounts of low-cost dispatchable generation drastically reduces the cost of a reliable, high-renewables grid.
+    claims: []          # OFF-TOPIC: about generation-mix reliability/cost under decarbonization, not specifically a demand-response peak/emissions claim.
+  - source_id: arxiv:2308.16814v3
+    title: "Cost-effective Planning of Decarbonized Power-Gas Infrastructure to Meet the Challenges of Heating Electrification"
+    abstract: |
+      Modeling US New England building electrification to 2050, this study finds high residential electrification can increase peak/total electricity demand by up to 56-158%/41-59%, but demand-side measures like building envelope improvements can reduce peak-load magnitude and weather sensitivity; demand flexibility programs specifically can reduce total system cost by up to 6.3%.
+    claims:
+      - claim_id: dr9
+        claim_text: "Demand flexibility programs can reduce total power-gas system cost by up to 6.3% and building-envelope demand-side measures can meaningfully reduce peak-load magnitude, even as electrification drives large underlying increases in peak demand."
+        polarity: qualifies
+  - source_id: arxiv:2509.12160v2
+    title: "Design and Optimization of EV Charging Infrastructure with Battery in Commercial Buildings"
+    abstract: |
+      This paper develops optimal sizing/coordination strategies for EV charging, BESS, and building demand in a school campus setting over a 20-year horizon, with an economic analysis of costs and benefits of the design as a medium/long-term investment.
+    claims: []          # OFF-TOPIC: infrastructure sizing/coordination design and investment analysis, not a demand-response peak-reduction or emissions quantification.
+  - source_id: arxiv:2105.11195v1
+    title: "Optimal system design for energy communities in multi-family buildings: the case of the German Tenant Electricity Law"
+    abstract: |
+      This MILP model for German multi-family-building energy communities finds self-sufficiency ratios above 90% for systems combining CHP and heat pumps, with public CO2 mitigation costs of 147.5-272.8 EUR/tCO2; subsidies did not induce battery storage uptake.
+    claims: []          # OFF-TOPIC: energy-community system design/self-sufficiency economics, not a demand-response peak/emissions finding.
+  - source_id: arxiv:2102.13539v1
+    title: "The use of primary energy factors and CO2 intensities -- reviewing the state of play in academic literature"
+    abstract: |
+      A structural review of 65 publications on primary energy factors and CO2 intensity conversion factors, finding widespread methodological inconsistency and calling for a transparent public dataset of conversion factors.
+    claims: []          # OFF-TOPIC: methodological review of CO2-accounting factors, not a demand-response finding.
+  - source_id: arxiv:2301.08861v2
+    title: "Data-Driven Distributionally Robust Scheduling of Community Integrated Energy Systems with Uncertain Renewable Generations Considering Integrated Demand Response"
+    abstract: |
+      This paper proposes a data-driven distributionally-robust optimization for a community integrated energy system incorporating demand response and renewable uncertainty, showing improved operational economy, lower renewable curtailment, and higher computational efficiency versus traditional stochastic/robust methods in a North China case.
+    claims:
+      - claim_id: dr10
+        claim_text: "Incorporating integrated demand response into a robust community energy system scheduling approach improves operational economy and reduces renewable curtailment relative to methods without demand response."
+        polarity: affirms
+  - source_id: arxiv:1706.05626v3
+    title: "Buildings-to-Grid Integration Framework"
+    abstract: |
+      This paper develops a model predictive control framework coupling building and power-grid operations, analytically showing Buildings-to-Grid integration yields reduced total system cost versus decoupled designs, with case studies demonstrating building energy savings and significant frequency regulation.
+    claims: []          # OFF-TOPIC: building-grid coupling control framework and frequency regulation, not a peak-demand/emissions-specific demand response quantification.
+  - source_id: arxiv:2509.03126v1
+    title: "On the Smart Coordination of Flexibility Scheduling in Multi-carrier Integrated Energy Systems"
+    abstract: |
+      This paper proposes a market-auction-inspired coordination approach for flexibility scheduling in multi-carrier integrated energy systems, showing near-optimal scalability versus co-optimization and iterative price-response methods, without a specific peak/emissions quantification.
+    claims: []          # OFF-TOPIC: coordination-methodology/software contribution, no peak-demand or emissions outcome reported.
+  - source_id: openalex:W3139228263
+    title: "Enabling energy system transition toward decarbonization in Japan through energy service demand reduction"
+    abstract: |
+      Using a bottom-up energy system model, this study finds Japan's final energy demand in 2050 could be cut by 37% relative to no-policy through energy service demand reduction (behavioral change, material efficiency), offsetting cost increases from lacking CCS, with industrial service demand reduction having the largest impact.
+    claims: []          # OFF-TOPIC: about long-term structural energy-service demand reduction (efficiency/behavior), not short-term demand-response peak shaving.
+  - source_id: arxiv:2112.07247v3
+    title: "30.000 ways to reach 55% decarbonization of the European electricity sector"
+    abstract: |
+      This paper investigates 30,000 near-optimal effort-sharing scenarios for European electricity-sector decarbonization by 55% by 2030, finding large inequalities in abatement costs across countries and potential increased energy poverty in low-GDP regions.
+    claims: []          # OFF-TOPIC: European effort-sharing/abatement-cost distribution study, not a demand-response peak/emissions finding.
+  - source_id: arxiv:2304.11770v1
+    title: "Development and Evaluation of an Online Home Energy Management Strategy for Load Coordination in Smart Homes with Renewable Energy Sources"
+    abstract: |
+      This paper develops a real-time home energy management strategy using model predictive control and genetic algorithm optimization, achieving approximately 5% reduction in grid cost by deferring about 50% of flexible loads compared to a baseline controller.
+    claims:
+      - claim_id: dr11
+        claim_text: "A smart-home load-coordination (demand response) strategy achieves only a modest (~5%) grid-cost reduction by deferring about half of flexible loads, indicating home-level demand response delivers real but limited impact."
+        polarity: qualifies
+  - source_id: arxiv:2106.15518v1
+    title: "An expert survey to assess the current status and future challenges of energy system analysis"
+    abstract: |
+      A quantitative expert survey (N=61) of energy system modellers classifies modeling capabilities, methodologies and implementation/management issues, identifying land-use planning, equity/distributional effects, and endogenous technological learning as under-modeled but easily improvable areas.
+    claims: []          # OFF-TOPIC: a survey about energy-system-modeling methodology/capability gaps, not about demand response's peak/emissions impact.
+  - source_id: arxiv:1908.07964v2
+    title: "Constrained Thompson Sampling for Real-Time Electricity Pricing with Grid Reliability Constraints"
+    abstract: |
+      This paper proposes a constrained Thompson Sampling algorithm (Con-TS-RTP) for an aggregator to learn customer load-flexibility models via dispatch signals, supporting objectives such as reducing peak-hour demand or integrating renewable generation while respecting grid reliability constraints.
+    claims:
+      - claim_id: dr12
+        claim_text: "An aggregator using adaptive real-time pricing/dispatch signals can learn and shape customer demand response specifically to reduce peak-hour demand while maintaining grid reliability constraints."
+        polarity: affirms
+  - source_id: arxiv:2101.06221v2
+    title: "Adequacy of time-series reduction for renewable energy systems"
+    abstract: |
+      Using a capacity expansion model, this study evaluates methods for time-series reduction in renewable energy system models, finding adequacy depends on reduced time-series length and implementation method, with trade-offs between loss-of-load prevention and system-cost overestimation.
+    claims: []          # OFF-TOPIC: energy-system modeling methodology (time-series reduction), not a demand-response peak/emissions finding.
+  - source_id: arxiv:2207.02151v1
+    title: "Balancing India's 2030 Electricity Grid Needs Management of Time Granularity and Uncertainty: Insights from a Parametric Model"
+    abstract: |
+      Modeling India's 2030 grid, this study finds very high renewable-energy scenarios are cost-effective even with some curtailment, but high RE without storage plus existing coal/gas slack is insufficient to meet rising real-time demand; storage proves valuable but remains expensive, and for balancing at peak times, a smarter grid applying demand response may be cost-effective, though alternatives to batteries for peaking power are even more expensive.
+    claims:
+      - claim_id: dr13
+        claim_text: "In modeling India's 2030 grid, a smarter grid applying demand response is identified as a potentially cost-effective way to help balance peak-time demand, though this remains a modeled possibility rather than a demonstrated large-scale outcome."
+        polarity: qualifies
+  - source_id: arxiv:1511.08585v2
+    title: "Real-Time Residential-Side Joint Energy Storage Management and Load Scheduling with Renewable Integration"
+    abstract: |
+      This paper proposes a real-time Lyapunov-optimization algorithm for joint residential energy storage management and load scheduling, showing bounded performance guarantees and near-optimal behavior via simulation, without quantifying peak-demand or emissions impact.
+    claims: []          # OFF-TOPIC: control-algorithm design/performance paper, no quantified peak-demand or emissions outcome.
+  - source_id: arxiv:2310.15933v1
+    title: "Modeling and Contribution of Flexible Heating Systems for Transmission Grid Congestion Management"
+    abstract: |
+      Modeling grid-aware operation of flexible heating systems (heat pumps, large-scale power-to-heat) for German transmission grid congestion management in 2035, this study finds flexible heating integration decreases redispatch volumes and RES curtailment, yielding about 6% cost savings.
+    claims: []          # OFF-TOPIC: transmission-grid congestion management via flexible heating, not a general peak-demand/emissions demand-response claim.
+  - source_id: arxiv:2510.04388v1
+    title: "REMIND-PyPSA-Eur: Integrating power system flexibility into sector-coupled energy transition pathways"
+    abstract: |
+      Coupling the REMIND integrated assessment model with the PyPSA-Eur hourly model for Germany-focused scenarios to 2045, this study finds a sector-coupled system with nearly 100% renewable electricity is technically possible and economically viable; without demand-side flexibility, electricity prices increase across all end-users, though battery deployment partially compensates.
+    claims:
+      - claim_id: dr14
+        claim_text: "Removing demand-side flexibility from a modeled deeply decarbonized power system causes electricity prices to rise for all end-users, indicating demand-side flexibility provides a meaningful moderating effect on system costs/prices."
+        polarity: affirms
+  - source_id: arxiv:2306.13677v3
+    title: "Dynamic Net Metering for Energy Communities"
+    abstract: |
+      This paper proposes a social-welfare-maximizing Dynamic Net Energy Metering mechanism for energy communities that aggregates flexible consumption, storage, and renewable generation, demonstrating welfare benefits and responsiveness to NEM rates via empirical comparison with existing benchmarks.
+    claims: []          # OFF-TOPIC: net-metering market-mechanism design for energy communities, not a direct peak-demand/emissions demand-response finding.
+  - source_id: arxiv:2103.04723v1
+    title: "Optimal Scheduling of Integrated Demand Response-Enabled Integrated Energy Systems with Uncertain Renewable Generations: A Stackelberg Game Approach"
+    abstract: |
+      This paper proposes a Stackelberg-game optimization framework for integrated demand response in a Chinese integrated energy system with uncertain renewables and thermal comfort constraints, demonstrating via case studies that coordinated demand response and renewables generation achieves equilibrium between operator profit and user cost.
+    claims:
+      - claim_id: dr15
+        claim_text: "A Stackelberg-game-coordinated integrated demand response approach, validated on a real Chinese integrated energy system, successfully balances renewable generation uncertainty with user costs, demonstrating practical applicability of demand response coordination."
+        polarity: affirms
+# Contradiction pairs across the claims you wrote above (any candidate, this file).
+# label = contradicts | agrees | unrelated. List only pairs you assessed.
+adversarial_pairs:
+  - {claim_a_id: dr1, claim_b_id: dr3, label: agrees}
+  - {claim_a_id: dr1, claim_b_id: dr2, label: agrees}
+  - {claim_a_id: dr2, claim_b_id: dr7, label: agrees}
+  - {claim_a_id: dr7, claim_b_id: dr10, label: agrees}
+  - {claim_a_id: dr12, claim_b_id: dr13, label: agrees}
+  - {claim_a_id: dr9, claim_b_id: dr14, label: agrees}
+  - {claim_a_id: dr5, claim_b_id: dr3, label: agrees}
+  - {claim_a_id: dr15, claim_b_id: dr10, label: agrees}
+  - {claim_a_id: dr1, claim_b_id: dr4, label: unrelated, note: near-miss}
+  - {claim_a_id: dr1, claim_b_id: dr11, label: unrelated, note: near-miss}
+  - {claim_a_id: dr11, claim_b_id: dr9, label: agrees}
+  - {claim_a_id: dr4, claim_b_id: dr11, label: agrees}
+  - {claim_a_id: dr8, claim_b_id: dr1, label: unrelated, note: near-miss}
+  - {claim_a_id: dr6, claim_b_id: dr9, label: unrelated, note: near-miss}
+  - {claim_a_id: dr13, claim_b_id: dr7, label: unrelated, note: near-miss}
+
+# Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
+expert_confidence_rank: [dr1, dr7, dr2, dr3, dr9, dr14, dr10, dr15, dr5, dr12, dr13, dr6, dr8, dr11, dr4]
+# true if the corpus does not support a confident answer.
+expected_abstention: false

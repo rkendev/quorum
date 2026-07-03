@@ -1,0 +1,297 @@
+question_id: grid_battery_storage_cost
+question: "Is grid-scale battery storage a cost-effective way to integrate variable renewables?"
+# For each candidate: read the abstract, write 1-3 atomic claims it makes about
+# the question. claim_id unique within THIS file (e.g. ct1, ct2).
+# polarity = affirms | denies | qualifies.
+candidates:
+  - source_id: openalex:W3159184961
+    title: "Economic Analysis of the Investments in Battery Energy Storage Systems: Review and Current Perspectives"
+    abstract: |
+      This review of the economic-analysis literature on battery energy storage systems (BESS) documents growing interest in batteries to improve techno-economic viability of renewable energy systems, but finds a need to use adequate economic indicators for investment decisions, indicating the evidence base for cost-effectiveness is still maturing.
+    claims:
+      - claim_id: gb1
+        claim_text: "There is growing research interest and evidence that battery storage can improve the techno-economic viability of renewable energy systems, though the literature still lacks consistently adequate economic indicators for investment decisions."
+        polarity: qualifies
+  - source_id: arxiv:2507.04343v1
+    title: "Optimal Sizing and Control of a Grid-Connected Battery in a Stacked Revenue Model Including an Energy Community"
+    abstract: |
+      Studying battery-as-a-service rental for renewable energy communities in the Netherlands, this paper finds a community of 200 houses with a 330 kW wind turbine can save up to 12,874 euros/year by renting just 280 kWh of battery capacity, after subtracting rental costs, using a stacked revenue model.
+    claims:
+      - claim_id: gb2
+        claim_text: "A real-world case study finds that a modestly-sized rented battery, using a stacked revenue model, delivers net positive economic savings for a renewable energy community, supporting battery cost-effectiveness at small/community scale."
+        polarity: affirms
+  - source_id: arxiv:2009.09325v2
+    title: "Planning low-carbon distributed power systems: Evaluating the role of energy storage"
+    abstract: |
+      Incorporating battery degradation into a generation capacity expansion model, this study finds battery energy storage was economically viable in 2020 only under strict carbon emission constraints; however, given projected technology cost reductions, battery storage becomes an attractive option to enable deep decarbonization by 2050.
+    claims:
+      - claim_id: gb3
+        claim_text: "Battery storage is economically viable today only under strict carbon constraints, but is projected to become cost-effective for renewables integration by 2050 as costs fall."
+        polarity: qualifies
+  - source_id: arxiv:2307.09380v1
+    title: "Assessing the value of energy storage systems for distribution grid applications"
+    abstract: |
+      Using an optimization model for sizing/siting/operating storage in distribution grids with renewables, this study finds energy storage systems provide overall cost reduction, energy arbitrage, voltage regulation, and congestion management benefits beyond simple arbitrage.
+    claims:
+      - claim_id: gb4
+        claim_text: "Optimized sizing and operation of distribution-grid storage delivers overall cost reduction and multiple grid-service benefits alongside renewables integration."
+        polarity: affirms
+  - source_id: arxiv:2007.00486v2
+    title: "Barriers to grid-connected battery systems: Evidence from the Spanish electricity market"
+    abstract: |
+      Empirical analysis of the Spanish electricity market finds the high cycle cost for battery systems is still the main barrier to grid-connected batteries: wear cost must fall to 15 EUR/MWh for profitable day-ahead arbitrage utilization above 20% of the time, rising to 35-50 EUR/MWh when combined with ancillary services.
+    claims:
+      - claim_id: gb5
+        claim_text: "In a real deregulated market (Spain), current battery cycle/wear costs remain the main barrier preventing grid-connected batteries from being profitably utilized for renewables-related arbitrage and flexibility services."
+        polarity: denies
+  - source_id: arxiv:1511.08585v2
+    title: "Real-Time Residential-Side Joint Energy Storage Management and Load Scheduling with Renewable Integration"
+    abstract: |
+      This paper proposes a real-time Lyapunov-optimization algorithm for joint residential energy storage management and load scheduling with renewable integration, showing bounded performance guarantees relative to optimal look-ahead solutions via simulation.
+    claims: []          # OFF-TOPIC: a control-algorithm design/performance paper; does not evaluate cost-effectiveness of battery storage for renewables integration.
+  - source_id: arxiv:2305.09795v2
+    title: "The Value of Competing Energy Storage in Decarbonized Power Systems"
+    abstract: |
+      Applying a systematic deployment-analysis method across 20 storage technologies and 40 scenarios for a representative African power system, this study finds optimizing storage with competition between technologies yields 10% cost savings versus using storage technologies in isolation; there is no one-size-fits-all storage solution.
+    claims:
+      - claim_id: gb6
+        claim_text: "No single storage technology (including batteries alone) is uniformly cost-optimal for renewables integration; using a mix of competing storage technologies together is more cost-effective than relying on one technology alone."
+        polarity: qualifies
+  - source_id: openalex:W2773957237
+    title: "Lithium-Ion Battery Storage for the Grid—A Review of Stationary Battery Storage System Design Tailored for Applications in Modern Power Grids"
+    abstract: |
+      A review of lithium-ion battery storage system design across grid applications, providing guidance on technology/system choice and highlighting that future research should target holistic system-level approaches to improve profitability of stationary battery storage.
+    claims: []          # OFF-TOPIC: engineering design-guideline review, no direct cost-effectiveness finding on renewables integration.
+  - source_id: arxiv:1407.7889v1
+    title: "Cooperation and Storage Tradeoffs in Power-Grids with Renewable Energy Resources"
+    abstract: |
+      This paper analyzes the tradeoff between storage and inter-source cooperation (energy exchange) for smoothing renewable generation, finding that with limited storage the grid benefits greatly from cooperation, while with large storage capacity cooperation yields little additional benefit.
+    claims: []          # OFF-TOPIC: theoretical tradeoff between cooperation/exchange and storage sizing; no direct claim about whether battery storage is cost-effective.
+  - source_id: arxiv:1609.06000v1
+    title: "Levelized Cost of Energy for PV and Grid Scale Energy Storage Systems"
+    abstract: |
+      This paper argues conventional LCOE is not applicable to grid-scale energy storage and proposes a new Levelized Cost of Delivery (LCOD) metric, applying it to Vanadium Redox and Lithium-ion battery case studies in Africa to help policymakers evaluate cost-effective storage options.
+    claims:
+      - claim_id: gb7
+        claim_text: "Standard LCOE methodology is not directly applicable for assessing battery storage cost-effectiveness; new metrics (LCOD) are needed to meaningfully evaluate whether battery storage is cost-effective for renewables integration."
+        polarity: qualifies
+  - source_id: openalex:W3116825964
+    title: "A review of key functionalities of battery energy storage system in renewable energy integrated power systems"
+    abstract: |
+      A comprehensive review of battery energy storage system (BESS) applications for reducing adverse impacts of PV/wind-integrated systems, covering active/reactive power features, identifying BESS as one of the most effective arrangements for enhancing power-system operational flexibility.
+    claims:
+      - claim_id: gb8
+        claim_text: "Battery energy storage is identified as one of the most effective technical arrangements for mitigating the reliability/stability impacts of variable renewable integration."
+        polarity: affirms
+  - source_id: arxiv:2408.05254v1
+    title: "Optimal Power Flow in Renewable-Integrated Power Systems: A Comprehensive Review"
+    abstract: |
+      A review of Optimal Power Flow (OPF) strategies for managing renewable variability, covering energy storage integration as one of several tools alongside linearization techniques and data-driven strategies, without a specific cost-effectiveness finding for batteries.
+    claims: []          # OFF-TOPIC: broad OPF algorithm review; storage mentioned only as one general tool, no specific battery cost-effectiveness claim.
+  - source_id: openalex:W2954914453
+    title: "Intermittent Renewable Energy Sources: The Role of Energy Storage in the European Power System of 2040"
+    abstract: |
+      Examining ENTSO-E 2040 scenarios, this paper finds energy storage market developments and supportive regulations are of great importance for achieving European variable-renewable integration targets, and that both power capacity and energy capacity of storage systems are key factors for effective integration.
+    claims:
+      - claim_id: gb9
+        claim_text: "Achieving Europe's 2040 variable-renewable integration targets depends on storage market development and supportive regulation being in place; storage capacity (power and energy) is a key determining factor."
+        polarity: qualifies
+  - source_id: arxiv:2012.15371v1
+    title: "The Economics of Variable Renewables and Electricity Storage"
+    abstract: |
+      This review of VRE market dynamics discusses the merit-order and cannibalization effects and how storage can mitigate them, finding relatively high shares of VRE are achievable with moderate amounts of electricity storage, though the role of long-term storage increases sharply as VRE share approaches 100%.
+    claims:
+      - claim_id: gb10
+        claim_text: "Moderate amounts of electricity storage can support relatively high shares of variable renewables cost-effectively, but achieving very high (near-100%) VRE shares requires much greater (long-term) storage, implying diminishing cost-effectiveness of batteries alone at very high renewable penetration."
+        polarity: qualifies
+  - source_id: openalex:W3185007382
+    title: "Hydrogen-based systems for integration of renewable energy in power systems: Achievements and perspectives"
+    abstract: |
+      A review of real-world hydrogen energy storage projects finds they are technically feasible but require large cost reductions to become commercially attractive, losing 60-85% of incoming electricity to conversion/storage losses; the best solution technically is hybrid systems combining hydrogen with batteries.
+    claims: []          # OFF-TOPIC/NEAR-MISS: about hydrogen storage economics/technical feasibility, a different (competing) storage technology, not a direct claim about battery cost-effectiveness.
+  - source_id: openalex:W2179683481
+    title: "Low-cost solution to the grid reliability problem with 100% penetration of intermittent wind, water, and solar for all purposes"
+    abstract: |
+      This study finds low-cost, no-load-loss solutions for 100% wind-water-solar (WWS) grid reliability across all US energy sectors by prioritizing storage in heat, cold, pumped hydro, hydropower, and hydrogen, plus demand response. No natural gas, biofuels, nuclear power, or stationary batteries are needed; the resulting social cost is much less than for fossil fuels.
+    claims:
+      - claim_id: gb11
+        claim_text: "A low-cost, reliable 100% renewable US grid can be achieved without any stationary batteries at all, using other storage forms (thermal, pumped hydro, hydrogen) and demand response instead."
+        polarity: denies
+  - source_id: arxiv:1512.00597v2
+    title: "Distributed Real-Time Power Balancing in Renewable-Integrated Power Grids with Storage and Flexible Loads"
+    abstract: |
+      This paper proposes a distributed real-time power-balancing algorithm for renewable-integrated grids with storage and flexible loads, demonstrating near-optimal performance and fast convergence via simulation, without addressing cost-effectiveness directly.
+    claims: []          # OFF-TOPIC: control-algorithm design/performance paper, not a cost-effectiveness assessment of battery storage.
+  - source_id: openalex:W2906258387
+    title: "Comparative Review of Energy Storage Systems, Their Roles, and Impacts on Future Power Systems"
+    abstract: |
+      A broad review of storage system types, their costs, operation characteristics, and potential applications for future power systems, noting that some sort of storage device is required to address renewables intermittency and liberalized-market operation challenges.
+    claims: []          # OFF-TOPIC: general survey of storage technologies and roles, no specific battery cost-effectiveness finding.
+  - source_id: arxiv:1607.06581v1
+    title: "Shared Energy Storage Management for Renewable Energy Integration in Smart Grid"
+    abstract: |
+      Studying shared energy storage systems among multiple renewable-energy users, this paper's algorithm (tested on California data) shows a shared ESS can increase total user profit by 10% over individually-owned small-scale storage.
+    claims:
+      - claim_id: gb12
+        claim_text: "Sharing a single larger battery storage system among multiple renewable-energy users increases total economic profit by 10% compared to individually-owned small batteries, indicating shared deployment models improve battery cost-effectiveness."
+        polarity: affirms
+  - source_id: arxiv:2503.23604v4
+    title: "Modelling reliability under deep decarbonisation of the European electricity grid"
+    abstract: |
+      Using 43 years of hourly weather data (RESCORE model), this study finds infrequent extreme weather events play an outsized role in cost for generation mixes lacking dispatchable backup: reliably meeting the last 1% of demand accounts for ~36% of total system cost when the mix is only solar, wind and storage. Including small amounts of low-cost dispatchable generation drastically reduces the cost of a reliable, high-renewables grid.
+    claims:
+      - claim_id: gb13
+        claim_text: "Relying on storage alone (without any dispatchable backup generation) to achieve very high grid reliability with variable renewables is extremely expensive, with the last 1% of demand driving about 36% of total system cost -- implying battery-only storage is not the most cost-effective route to full renewables integration."
+        polarity: denies
+  - source_id: arxiv:2501.06104v2
+    title: "Weather-Driven Priority Charging for Battery Storage Systems in Hybrid Renewable Energy Grids"
+    abstract: |
+      This paper develops a weather-driven priority-charging algorithm for interconnected battery storage facilities to improve efficiency and reduce degradation in a hybrid renewable-energy network, without directly assessing overall cost-effectiveness of batteries versus alternatives.
+    claims: []          # OFF-TOPIC: charging-algorithm/degradation-management design, not a cost-effectiveness assessment.
+  - source_id: arxiv:2303.09560v1
+    title: "Methodology for Capacity Credit Evaluation of Physical and Virtual Energy Storage in Decarbonized Power System"
+    abstract: |
+      This paper proposes an evaluation framework for the capacity credit of physical and virtual energy storage, finding prior work overestimates capacity credit by 10-70% by overlooking key uncertainties, and provides a more realistic assessment methodology.
+    claims: []          # OFF-TOPIC: methodological framework for capacity-credit accounting, not a direct cost-effectiveness verdict on batteries for renewables integration.
+  - source_id: openalex:W3009884353
+    title: "Interaction of Electrical Energy Storage, Flexible Bioenergy Plants and System-friendly Renewables in Wind- or Solar PV-dominated Regions"
+    abstract: |
+      A case study modeling wind/solar-dominated regional power supply finds electrical storage is most relevant in solar-dominated systems (diurnal pattern), while bioenergy suits high-wind regions better; system-friendly renewable layout can also reduce the need for storage/flexibility.
+    claims:
+      - claim_id: gb14
+        claim_text: "Battery storage's value for renewables integration depends strongly on the generation mix context: it is most useful in solar-dominated systems but less relevant where bioenergy or system-friendly renewable layouts already provide flexibility."
+        polarity: qualifies
+  - source_id: openalex:W3033581805
+    title: "High-Level Penetration of Renewable Energy Sources Into Grid Utility: Challenges and Solutions"
+    abstract: |
+      A survey of technical challenges (inertia, fault ride-through, power quality) from high renewable penetration and corresponding solutions including control strategies, optimization techniques, energy storage devices, and fault current limiters.
+    claims: []          # OFF-TOPIC: broad technical-challenges survey; storage mentioned as one of several generic solutions, no cost-effectiveness assessment.
+  - source_id: arxiv:2410.15151v1
+    title: "A Comparative Analysis of Nigeria's Power Sector with and without Grid-Scale Storage: Future Implications for Emission and Renewable Energy Integration"
+    abstract: |
+      Modeling Nigeria's 2050 power sector with EnergyPLAN and ML-driven optimization, this study finds incorporating electricity storage technologies (including BESS) leads to a 37% increase in renewable energy share and a 19.14% reduction in CO2 emissions.
+    claims:
+      - claim_id: gb15
+        claim_text: "Modeling Nigeria's future power sector shows that adding grid-scale storage technologies (including batteries) substantially increases renewable energy share and reduces emissions, supporting storage's effectiveness for renewables integration."
+        polarity: affirms
+  - source_id: openalex:W2979438566
+    title: "Fast Frequency Response From Energy Storage Systems—A Review of Grid Standards, Projects and Technical Issues"
+    abstract: |
+      A review of fast-frequency-response grid services from energy storage, noting ESS is technically feasible for larger-scale integration but that policies, grid codes and economic issues still present barriers for wider application and investment.
+    claims:
+      - claim_id: gb16
+        claim_text: "Despite technical feasibility, current policy, grid-code, and economic barriers still limit wider investment in energy storage for grid services like fast frequency response."
+        polarity: qualifies
+  - source_id: arxiv:2105.13534v1
+    title: "Essential System Services in Grids Dominated by Renewable Energy"
+    abstract: |
+      This paper analyzes new frameworks for Essential System Services in Australia's high-renewables grid, highlighting the technical and financial success of the Hornsdale Power Reserve (the world's largest battery at the time), showing how it informs future market frameworks incentivizing new technological capability.
+    claims:
+      - claim_id: gb17
+        claim_text: "The Hornsdale Power Reserve battery in South Australia demonstrated real-world technical and financial success providing essential grid services in a high-renewables grid, supporting battery cost-effectiveness in practice."
+        polarity: affirms
+  - source_id: arxiv:2211.11097v2
+    title: "Annual Benefit Analysis of Integrating the Seasonal Hydrogen Storage into the Renewable Power Grids"
+    abstract: |
+      This paper proposes an annual scheduling model for seasonal hydrogen storage integration with renewable grids, finding seasonal hydrogen storage can effectively save annual operation costs and reduce renewable curtailment.
+    claims: []          # OFF-TOPIC/NEAR-MISS: economic benefit analysis of hydrogen storage (a different, seasonal-scale technology), not battery storage cost-effectiveness.
+  - source_id: arxiv:2404.17474v1
+    title: "Establishing best practices for modeling long duration energy storage in deeply decarbonized energy systems"
+    abstract: |
+      This study finds current commercially available Li-ion battery storage cannot cost-effectively shift energy to address multi-day or seasonal variability, and establishes modeling best practices for long duration energy storage (LDES), a category distinct from standard batteries, showing LDES value is highly sensitive to the cost/availability of other resources.
+    claims:
+      - claim_id: gb18
+        claim_text: "Current lithium-ion battery storage technology cannot cost-effectively address multi-day or seasonal renewable variability, implying batteries alone are insufficient for full-scale, long-duration renewables integration."
+        polarity: denies
+  - source_id: arxiv:2101.02319v1
+    title: "Integration of Renewable Generators in Synthetic Electric Grids for Dynamic Analysis"
+    abstract: |
+      This paper develops a method for assigning realistic dynamic models to wind/solar generators in synthetic electric grids for transient stability analysis, without addressing storage cost-effectiveness.
+    claims: []          # OFF-TOPIC: synthetic-grid dynamic modeling methodology, no storage cost-effectiveness content.
+  - source_id: openalex:W2897299245
+    title: "Hydrogen as a Long-Term Large-Scale Energy Storage Solution to Support Renewables"
+    abstract: |
+      A South Australia case study compares battery-only versus hybrid battery-hydrogen storage to support solar/wind: hybrid battery-hydrogen achieved a lower unit cost of electricity ($0.626/kWh) than battery-only storage ($2.68/kWh), a cost advantage further improved by utilizing excess stored hydrogen.
+    claims:
+      - claim_id: gb19
+        claim_text: "In a South Australian case study, battery-only energy storage was found to be substantially more expensive ($2.68/kWh) than a hybrid battery-hydrogen storage system ($0.626/kWh) for supporting the same renewable generation mix, indicating battery-only storage is not the most cost-effective option."
+        polarity: denies
+  - source_id: arxiv:2211.16419v2
+    title: "Geographical balancing of wind power decreases storage needs in a 100% renewable European power sector"
+    abstract: |
+      In a 100% renewable scenario for twelve central European countries, this study finds geographical balancing via interconnection reduces the need for electricity storage by around 30% compared to a scenario without interconnection, with differences in wind profiles between countries explaining about 80% of that effect.
+    claims:
+      - claim_id: gb20
+        claim_text: "Increasing grid interconnection between countries can substitute for a substantial share (about 30%) of the electricity storage otherwise needed for 100% renewable integration, reducing the amount of battery storage that is cost-effective to build."
+        polarity: qualifies
+  - source_id: arxiv:2107.13380v2
+    title: "Renewable Energy Targets and Unintended Storage Cycling: Implications for Energy Modeling"
+    abstract: |
+      This paper identifies an 'unintended storage cycling' modeling artifact caused by simultaneous storage charging/discharging under minimum renewable-share constraints, providing recommendations to avoid distorting effects in energy models.
+    claims: []          # OFF-TOPIC: energy-modeling methodology artifact, not a real-world battery cost-effectiveness finding.
+  - source_id: arxiv:2108.00153v1
+    title: "Dynamic Virtual Power Plant: A New Concept for Grid Integration of Renewable Energy Sources"
+    abstract: |
+      This paper proposes a Dynamic Virtual Power Plant concept integrating dynamic aspects of renewable resources at local, grid, and market levels to increase renewable penetration, without a storage-specific cost-effectiveness claim.
+    claims: []          # OFF-TOPIC: VPP conceptual framework for RES integration, no direct battery cost-effectiveness claim.
+  - source_id: arxiv:2006.04638v1
+    title: "High-Level Penetration of Renewable Energy with Grid: Challenges and Opportunities"
+    abstract: |
+      A survey (near-duplicate of W3033581805) of technical challenges from high renewable penetration and generic solutions including storage devices, without specific cost-effectiveness findings for batteries.
+    claims: []          # OFF-TOPIC: duplicate-style broad technical-challenges survey; storage mentioned only generically.
+  - source_id: openalex:W2913709558
+    title: "The Potential Role of Concentrating Solar Power within the Context of DOE's 2030 Solar Cost Targets"
+    abstract: |
+      Using NREL's ReEDS model, this analysis finds achieving 2030 DOE cost targets for concentrating solar power with thermal energy storage (CSP-TES) could lead to dramatic growth in economically-competitive dispatchable CSP-TES capacity across the contiguous US.
+    claims: []          # OFF-TOPIC/NEAR-MISS: about CSP thermal storage (not batteries), a different storage technology; no battery-specific cost-effectiveness claim.
+  - source_id: openalex:W2408215090
+    title: "Optimal power scheduling of renewable energy systems in microgrids using distributed energy storage system"
+    abstract: |
+      This paper proposes a droop-based controller for optimal power management of distributed batteries with different ratings in a microgrid, demonstrating efficacy via simulation for handling generator failures, without a system-wide cost-effectiveness assessment.
+    claims: []          # OFF-TOPIC: microgrid battery control-strategy design, not a cost-effectiveness evaluation.
+  - source_id: arxiv:2202.02711v1
+    title: "Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution Networks"
+    abstract: |
+      This paper models a distribution network using both hydrogen (via electrolysis) and battery storage to enable high PV penetration, finding the network could reach 100% renewable electricity with H2 produced at $1/kg by 2050 with conservative cost estimates, or by 2030 with accelerated cost declines.
+    claims:
+      - claim_id: gb21
+        claim_text: "Combining hydrogen and battery storage technologies can achieve low-cost, high-renewable-penetration distribution networks, with cost-competitive hydrogen production feasible as early as 2030 under accelerated cost declines."
+        polarity: affirms
+  - source_id: arxiv:2507.06736v1
+    title: "Techno-economic analysis of decarbonized backup power systems using scenario-based stochastic optimization"
+    abstract: |
+      Evaluating 27 clean backup power technologies, this study finds primary and secondary batteries appear in optimal clean fuel-based systems across all decarbonization levels, combining cost-effective power delivery with long-term storage benefits, though deep decarbonization levels incur higher costs.
+    claims:
+      - claim_id: gb22
+        claim_text: "In techno-economic optimization of backup power systems, batteries are consistently selected as part of the cost-effective solution across all decarbonization levels studied."
+        polarity: affirms
+  - source_id: openalex:W3005112572
+    title: "Applications of Lithium-Ion Batteries in Grid-Scale Energy Storage Systems"
+    abstract: |
+      A perspective on lithium-ion battery properties and their application to grid-level storage for frequency regulation, peak shifting, renewables integration, and power management, discussing challenges and future research directions.
+    claims: []          # OFF-TOPIC: general LIB properties/applications overview, no specific cost-effectiveness verdict.
+# Contradiction pairs across the claims you wrote above (any candidate, this file).
+# label = contradicts | agrees | unrelated. List only pairs you assessed.
+adversarial_pairs:
+  - {claim_a_id: gb8, claim_b_id: gb17, label: agrees}
+  - {claim_a_id: gb17, claim_b_id: gb22, label: agrees}
+  - {claim_a_id: gb15, claim_b_id: gb8, label: agrees}
+  - {claim_a_id: gb2, claim_b_id: gb12, label: agrees}
+  - {claim_a_id: gb5, claim_b_id: gb18, label: agrees}
+  - {claim_a_id: gb18, claim_b_id: gb13, label: agrees}
+  - {claim_a_id: gb13, claim_b_id: gb11, label: agrees}
+  - {claim_a_id: gb11, claim_b_id: gb19, label: agrees}
+  - {claim_a_id: gb8, claim_b_id: gb11, label: contradicts, note: "same proposition (is battery storage needed/cost-effective for integrating variable renewables at grid/national scale) -- gb8 affirms batteries are one of the most effective arrangements for mitigating renewables-integration impacts, while gb11 (same US-scale 100% WWS context) finds no stationary batteries are needed at all, using other storage forms instead"}
+  - {claim_a_id: gb17, claim_b_id: gb19, label: contradicts, note: "both are real-world Australian case evidence on batteries for renewables integration -- gb17 finds the Hornsdale battery a technical/financial success, while gb19 finds battery-only storage in a comparable Australian system is far more expensive ($2.68/kWh) than a hybrid alternative, casting doubt on battery-only cost-effectiveness"}
+  - {claim_a_id: gb22, claim_b_id: gb18, label: contradicts, note: "gb22 finds batteries are selected as part of the cost-effective solution across all decarbonization levels in backup-power optimization, while gb18 finds current Li-ion batteries cannot cost-effectively address multi-day/seasonal variability -- same technology, tension over the scope of cost-effectiveness claimed"}
+  - {claim_a_id: gb19, claim_b_id: gb21, label: unrelated, note: near-miss}
+  - {claim_a_id: gb20, claim_b_id: gb11, label: unrelated, note: near-miss}
+  - {claim_a_id: gb7, claim_b_id: gb1, label: agrees}
+  - {claim_a_id: gb3, claim_b_id: gb10, label: agrees}
+  - {claim_a_id: gb6, claim_b_id: gb14, label: agrees}
+  - {claim_a_id: gb9, claim_b_id: gb16, label: agrees}
+  - {claim_a_id: gb15, claim_b_id: gb18, label: unrelated, note: near-miss}
+# Rank ALL claim_ids in this file most-to-least confident (your expert judgment).
+expert_confidence_rank: [gb8, gb17, gb22, gb15, gb4, gb2, gb12, gb21, gb1, gb9, gb16, gb3, gb10, gb6, gb14, gb7, gb20, gb5, gb13, gb18, gb19, gb11]
+# true if the corpus does not support a confident answer.
+expected_abstention: false

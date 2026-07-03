@@ -1,51 +1,69 @@
-# Quorum Phase 4 eval thresholds (committed, locked).
+# Quorum eval thresholds (committed, locked).
 #
-# Baselines recomputed from the committed Phase 4 artifacts at entry (ab0f9d0):
-#   context_recall_at_10 mean   = 0.509   (data/retrieval_eval_results.json)
-#   confidence_rank_spearman    = 0.455   (data/reasoning_outputs.json + gold)
-#   confidence_rank_kendall     = 0.333   (companion view, report-only)
-#   contradiction_recall        = 1.000   (4 positives, all already caught)
-# Generation baseline (data/generation_outputs.json), regenerated at Phase 5b
-# under generate-v2 (house-style on the answer surface):
-#   citation_coverage           = 1.000   (39/39 cited-question assertions resolve)
-#   abstention_correctness      = 1.000   (5/5; carbon_tax abstains, rest answer)
-# The floor is unchanged (0.95): the house-style change is wording only, not a
-# grounding change, so coverage stays 1.000 by construction.
+# ---- v1.1 recompute (gold expansion: 25 questions, 184 adversarial pairs) ----
+# Baselines recomputed from the v1.1-regenerated artifacts under the frozen pins
+# (claude-sonnet-4-6, reason-v1, generate-v2, bge-base at the pinned revision,
+# snapshot 2026-06-27-climate-v1). Every number below changed from Phase 4; each
+# change is intentional and documented here.
 #
-# Floor rule: floor = baseline minus margin (margin = 0.05 absolute), rounded
-# down to a round number. context_recall_at_10: 0.509 - 0.05 = 0.459 -> 0.45.
-# citation_coverage: 1.000 - 0.05 = 0.95 (already round). This is regression-style
-# protection (a locked floor below the current value), not a quality target: the
-# gate is green-by-construction on these frozen artifacts and bites only when
-# scorer code, the confidence formula, the gold, or the artifacts change.
+#   context_recall_at_10   0.509 -> 0.5194  (retrieval eval over 25 questions)
+#       Definition change: recall_at_k now returns NaN for a question with no gold
+#       sources (the 5 structural-abstention questions), and the mean ignores NaN,
+#       the same convention as the Spearman mean. So the metric is the mean over
+#       the 20 questions that have gold sources. Counting the empty-gold rows as
+#       0.0 instead would read 0.4155 over 25, which is not a retrieval regression
+#       but an artifact of scoring abstention rows as retrieval probes. See
+#       docs/EVALUATION.md (v1.1). Floor 0.5194 - 0.05 -> 0.45.
+#   confidence_rank_spearman   0.455 -> 0.1872   FLIP report -> gated
+#       Trigger met: mean over 18 rankable (non-abstention, >=2 claim) questions,
+#       and a bootstrap 90 percent CI half-width of 0.1146 (<= 0.15). The old 0.455
+#       was a 4-question directional number; 0.1872 over 18 is the honest,
+#       weak-but-positive replacement. Floor 0.1872 - 0.05 -> 0.10. See ADR-0010.
+#   contradiction_recall   1.000 -> 0.4167   FLIP report -> gated
+#       Trigger met: 23 confident-contradict positives (was 4, all already caught).
+#       A baseline below 1.000 is the expected, healthy outcome: the metric now
+#       discriminates instead of resting on a handful of lucky pairs. Floor
+#       0.4167 - 0.05 -> 0.35. See ADR-0010.
+#   citation_coverage   1.000 -> 1.000   (unchanged; 20/20 answered questions'
+#       assertions resolve). Floor unchanged at 0.95.
+#   abstention_correctness   1.000 -> 0.92   FLIP report -> gated
+#       Trigger met: 7 abstention positives (was 1). 23/25 correct. The two misses
+#       are documented false-abstentions (hydropower_reservoir_methane,
+#       offshore_wind_capacity_factor: the frozen confidence formula abstains where
+#       the blind labels carry a cross-source agreement, a real system limitation,
+#       not a gold error). Floor 0.92 - 0.05 -> 0.85. See ADR-0010.
+#   confidence_rank_kendall   0.333 -> 0.1345  (companion view, report-only).
+#
+# Floor rule: floor = baseline minus margin (margin = 0.05 absolute), rounded down
+# to a round number (a multiple of 0.05). This is regression-style protection (a
+# locked floor below the current value), not a quality target: the gate is
+# green-by-construction on the committed artifacts and bites only when scorer code,
+# the confidence formula, the gold, or the artifacts change. A sub-floor value is
+# therefore always a reviewed, intentional event.
 #
 # Status per metric:
 #   gated   - recomputed and floored; below floor fails `make eval-gate`.
-#   report  - recomputed and printed; never fails the gate (noisy or
-#             non-discriminating on the thin gold).
-#   pending - reserved slot, not computed; gated at Phase 5 once generation
-#             exists.
-#
-# context-recall and citation_coverage are gated in v1. confidence_rank_spearman
-# and contradiction_recall flip to gated after gold expansion (v1.1) stabilizes
-# them. abstention_correctness is report-only at one gold positive (carbon_tax);
-# it flips to gated at gold expansion once there is more than one abstention case.
+#   report  - recomputed and printed; never fails the gate.
+#   pending - reserved slot, not computed.
 margin: 0.05
 metrics:
   context_recall_at_10:
     status: gated
     floor: 0.45
-    baseline: 0.509
+    baseline: 0.5194
   confidence_rank_spearman:
-    status: report
-    baseline: 0.455
+    status: gated
+    floor: 0.10
+    baseline: 0.1872
   contradiction_recall:
-    status: report
-    baseline: 1.000
+    status: gated
+    floor: 0.35
+    baseline: 0.4167
   citation_coverage:
     status: gated
     floor: 0.95
     baseline: 1.000
   abstention_correctness:
-    status: report
-    baseline: 1.000
+    status: gated
+    floor: 0.85
+    baseline: 0.92

@@ -1,0 +1,316 @@
+question_id: rooftop_solar_cost_shift
+question: "Does distributed rooftop solar lower total electricity system costs, or shift costs onto non-adopters?"
+candidates:
+  - source_id: openalex:W3112170350
+    title: "The Motivation for Incorporation of Microgrid Technology in Rooftop Solar Photovoltaic Deployment to Enhance Energy Economics"
+    abstract: |
+      Indian case study finds rooftop solar and storage are often ineffectively utilized due to
+      distribution-system losses; proposes hybrid microgrid technology to better manage the
+      distribution network and improve payback economics.
+    claims:
+      - claim_id: rs1
+        claim_text: "Poorly managed distribution networks cause rooftop solar and its storage to be ineffectively utilized, undermining its economic benefit unless microgrid technology is added."
+        polarity: qualifies
+  - source_id: openalex:W2606057431
+    title: "Demand side flexibility for solar and wind power integration"
+    abstract: |
+      Models demand-side flexibility (heat pumps, batteries, shiftable loads) for buildings with PV.
+      A Finnish case study found a 13-25% cost decrease and 8-88% grid feed-in decrease from
+      cost-optimal control versus inflexible reference control.
+    claims: []          # Off-topic: examines household-level demand flexibility cost savings, not the system-wide cost-shifting question between adopters and non-adopters.
+  - source_id: arxiv:2505.14186v1
+    title: "Effects of system-blind prosumers in energy models"
+    abstract: |
+      Models "system-blind" rooftop-PV prosumers who self-consume/feed-in without responding to
+      system needs. Finds optimal battery storage capacity needed in a German 2030 case study rises
+      by up to 200% when accounting for prosumer behavior, due to imperfect substitution between
+      home and utility batteries.
+    claims:
+      - claim_id: rs2
+        claim_text: "Prosumer rooftop-solar households that are not incentivized to behave system-friendly force much greater (up to 200% more) utility-side storage investment than models assume, raising system costs."
+        polarity: denies
+  - source_id: arxiv:2210.03514v3
+    title: "Grid tariff designs coping with the challenges of electrification and their socio-economic impacts"
+    abstract: |
+      Danish case study of 1.56 million households compares volumetric grid tariff designs; a
+      time-dependent peak-penalty plus system-peak tariff redistributes grid costs across consumer
+      groups and reduces expenses for lower-income and smaller households.
+    claims:
+      - claim_id: rs3
+        claim_text: "Well-designed grid tariffs (peak-based rather than simple volumetric) can redistribute grid costs so that lower-income and smaller households pay less, addressing cost-shifting concerns."
+        polarity: qualifies
+  - source_id: openalex:W3123354280
+    title: "Decreasing market value of variable renewables can be avoided by policy action"
+    abstract: |
+      Shows the declining market value of wind/solar seen in some literature stems from subsidy/quota
+      policy design, not an inherent integration limit; under a carbon price/tax, wind and solar
+      shares can rise above 80% without cannibalizing market revenue.
+    claims: []          # Off-topic: about market-value cannibalization of wind/solar generally and policy design, not about rooftop solar's system-cost/cost-shift effect on non-adopters.
+  - source_id: arxiv:2502.21306v1
+    title: "Solar prosumage under different pricing regimes: Interactions with the transmission grid"
+    abstract: |
+      German case study finds zonal pricing favors rooftop PV prosumer investment while
+      time-invariant pricing hinders it; regional solar availability is a bigger driver than pricing
+      regime, and prosumer strategies have limited impact on transmission grid congestion in this model.
+    claims:
+      - claim_id: rs4
+        claim_text: "In this model, rooftop-PV prosumer investment and dispatch behavior has only a limited impact on transmission grid congestion."
+        polarity: qualifies
+  - source_id: arxiv:2412.00874v1
+    title: "Techno-Economic Assessment of Net-Zero Energy Buildings: Financial Projections and Incentives for Achieving Energy Decarbonization Goals"
+    abstract: |
+      Florida case study finds rooftop PV + battery + EV systems provide positive financial returns
+      for homeowners by 2024-2029, lower electric bills, enhance grid resilience, and could retain
+      ~$23 billion in-state versus reliance on grid electricity.
+    claims:
+      - claim_id: rs5
+        claim_text: "Rooftop PV combined with battery storage lowers individual electric bills and enhances grid resilience for adopting homeowners."
+        polarity: affirms
+  - source_id: arxiv:2112.12464v1
+    title: "A meta-analysis of residential PV adoption: the important role of perceived benefits, intentions and antecedents in solar energy acceptance"
+    abstract: |
+      Meta-analysis of studies on residential PV adoption intention; finds perceived benefits and
+      behavioral control are the strongest predictors of adoption intention, not socio-demographics.
+    claims: []          # Off-topic: studies psychological/behavioral drivers of PV adoption intention, not system costs or cost-shifting.
+  - source_id: openalex:W2913709558
+    title: "The Potential Role of Concentrating Solar Power within the Context of DOE's 2030 Solar Cost Targets"
+    abstract: |
+      Models how achieving 2030 DOE cost targets for utility-scale PV and CSP-with-storage would
+      affect deployment and generation profiles in the contiguous US electricity system.
+    claims: []          # Off-topic: about utility-scale CSP/PV cost targets, not distributed rooftop solar or cost-shifting to non-adopters.
+  - source_id: arxiv:2212.12742v2
+    title: "Global LCOEs of decentralized off-grid renewable energy systems"
+    abstract: |
+      Reviews global LCOE for autonomous off-grid renewable systems, finding a 9% annual average
+      decline from 2016-2021, and identifies reasons LCOEs are often over/underestimated.
+    claims: []          # Off-topic: about off-grid system LCOE trends generally, not grid-connected rooftop solar cost-shifting.
+  - source_id: arxiv:2105.03562v1
+    title: "Deeply decarbonizing residential and urban central districts through photovoltaics plus electric vehicle applications"
+    abstract: |
+      Techno-economic analysis in Japan finds rooftop PV + EV systems are already cost-competitive
+      versus grid electricity and gasoline cars in 2020, with the economic advantage growing over time,
+      especially in residential districts; peer-to-peer electricity sharing further boosts value.
+    claims:
+      - claim_id: rs6
+        claim_text: "Rooftop PV combined with EV storage is already cost-competitive with grid electricity for individual adopters, and this advantage grows over time."
+        polarity: affirms
+  - source_id: arxiv:2002.05209v3
+    title: "Decreasing market value of variable renewables can be avoided by policy action"
+    abstract: |
+      Duplicate arXiv preprint of the same market-value/cannibalization study noted above (policy
+      choice, not inherent integration limits, explains declining renewable market value).
+    claims: []          # Off-topic (duplicate): about wind/solar market-value cannibalization and policy design, not rooftop-solar-specific cost shifting to non-adopters.
+  - source_id: arxiv:2011.05915v1
+    title: "Reviewing energy system modelling of decentralized energy autonomy"
+    abstract: |
+      Reviews 359 studies of decentralized/autonomous energy system modeling; finds local energy
+      autonomy is associated with high costs (avg. LCOE $0.41/kWh) and identifies research gaps,
+      including a lack of analysis of impacts on surrounding energy systems.
+    claims:
+      - claim_id: rs7
+        claim_text: "Decentralized/autonomous local energy systems are typically associated with high costs (average LCOE $0.41/kWh), and most studies fail to analyze their impact on the surrounding grid system."
+        polarity: qualifies
+  - source_id: openalex:W2895508149
+    title: "Setting with the Sun: The Impacts of Renewable Energy on Wholesale Power Markets"
+    abstract: |
+      California study finds utility-scale solar expansion substantially lowers mid-day wholesale
+      prices while raising shoulder-hour prices, undermining the economic viability of traditional
+      baseload generation.
+    claims: []          # Off-topic: about utility-scale (not rooftop) solar's effect on wholesale price shape, not the residential cost-shift question.
+  - source_id: openalex:W3033600961
+    title: "Demand-Side Management of Solar Microgrid Operation: Effect of Time-of-Use Pricing and Incentives"
+    abstract: |
+      Tanzanian village solar microgrid case study; time-of-use pricing and load-shifting/scheduled
+      reduction demand response achieve energy and cost savings for off-grid rural customers.
+    claims: []          # Off-topic: rural off-grid microgrid demand response, not grid-connected rooftop solar cost-shifting to non-adopters.
+  - source_id: arxiv:2412.16105v2
+    title: "Quantifying the benefit of load uncertainty reduction for the design of district energy systems under grid constraints using the Value of Information"
+    abstract: |
+      Uses Value-of-Information analysis on a district solar-battery system design problem; finds
+      load monitoring to reduce uncertainty is not economically worthwhile as its benefit is smaller
+      than its cost.
+    claims: []          # Off-topic: about load-monitoring cost-effectiveness for system design, not rooftop solar's system-wide cost impact on non-adopters.
+  - source_id: arxiv:2410.13330v1
+    title: "Assessing the techno-economic benefits of LEMs for different grid topologies and prosumer shares"
+    abstract: |
+      Simulates local energy markets (LEMs) across grid topologies and prosumer shares; finds LEMs
+      lower average energy prices in 99% of scenarios and reduce peak power in 80%, especially where
+      PV and heat pump penetration is high.
+    claims:
+      - claim_id: rs8
+        claim_text: "Local energy markets that coordinate prosumers (including rooftop PV owners) lower average energy prices and peak power for the wider system in the large majority of simulated scenarios."
+        polarity: affirms
+  - source_id: openalex:W3159184961
+    title: "Economic Analysis of the Investments in Battery Energy Storage Systems: Review and Current Perspectives"
+    abstract: |
+      Reviews methodologies for economic analysis of battery storage systems, including residential
+      PV+battery applications, and proposes a research agenda.
+    claims: []          # Off-topic: methodological review of battery storage economics, not a claim about rooftop solar cost-shifting.
+  - source_id: arxiv:2111.06253v1
+    title: "Grid Tariffs Based on Capacity Subscription: Multi Year Analysis on Metered Consumer Data"
+    abstract: |
+      Analyzes capacity-subscription grid tariffs on 84 consumers over six years; finds costs remain
+      stable for most consumers except those with high peak demand, and highlights that regulators
+      should consider capacity-based tariffs to reduce cross-subsidization between consumers.
+    claims:
+      - claim_id: rs9
+        claim_text: "Moving to capacity-based grid tariffs (instead of volumetric) reduces cross-subsidization between high-peak-demand consumers and other grid users."
+        polarity: qualifies
+  - source_id: arxiv:2007.00486v2
+    title: "Barriers to grid-connected battery systems: Evidence from the Spanish electricity market"
+    abstract: |
+      Finds high battery cycle costs remain the main barrier to profitable grid-connected battery
+      systems in Spain's day-ahead energy arbitrage market.
+    claims: []          # Off-topic: about battery arbitrage economics/barriers in Spain, not rooftop solar cost-shifting to non-adopters.
+  - source_id: openalex:W2723344177
+    title: "Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar"
+    abstract: |
+      Critiques the Jacobson et al. 100% wind-water-solar feasibility study as relying on invalid
+      modeling tools and implausible assumptions, urging caution about low-cost 100% WWS visions.
+    claims: []          # Off-topic: critiques a national 100%-WWS grid feasibility claim, not distributed rooftop solar's system-cost/cost-shift question.
+  - source_id: arxiv:2203.11263v1
+    title: "Assessing trade-offs among electrification and grid decarbonization in a clean energy transition: Application to New York State"
+    abstract: |
+      Finds prioritizing electrification with 40-70% low-carbon electricity achieves equivalent
+      emissions cuts at lower grid cost than pursuing complete grid decarbonization.
+    claims: []          # Off-topic: about electrification vs. full decarbonization cost trade-offs, not rooftop solar cost-shifting.
+  - source_id: openalex:W3097808243
+    title: "The Potential to Improve the Value of U.S. Geothermal Electricity Generation Through Flexible Operations"
+    abstract: |
+      Examines how flexible operation of geothermal plants can capture value from negative wholesale
+      prices caused by growing wind/solar penetration in California.
+    claims: []          # Off-topic: about geothermal plant flexibility value, not rooftop solar cost-shifting to non-adopters.
+  - source_id: openalex:W3105300167
+    title: "Assessing the need for flexibility technologies in decarbonized power systems: A new model applied to Central Europe"
+    abstract: |
+      Finds interconnected Central European power systems reduce total generation, system costs
+      (up to 16.3%) and emissions versus isolated countries; notes decarbonized systems shift costs
+      from operations to investment.
+    claims: []          # Off-topic: about interconnection and utility-scale system cost structure across countries, not rooftop-solar-specific cost shifting.
+  - source_id: arxiv:2202.02711v1
+    title: "Hydrogen and Battery Storage Technologies for Low Cost Energy Decarbonization in Distribution Networks"
+    abstract: |
+      Studies hydrogen/battery storage on an IEEE 33-node distribution network at high solar PV
+      penetration, minimizing total investment and operating cost for the distribution operator.
+    claims: []          # Off-topic: distribution-operator storage/hydrogen cost optimization, not the household rooftop solar cost-shift question.
+  - source_id: arxiv:1609.06000v1
+    title: "Levelized Cost of Energy for PV and Grid Scale Energy Storage Systems"
+    abstract: |
+      Proposes a new Levelized Cost of Delivery metric to better calculate LCOE for renewable energy
+      storage, applying it to case studies in Africa.
+    claims: []          # Off-topic: proposes an LCOE storage-costing methodology, not about rooftop solar's system-cost or cost-shift effects.
+  - source_id: openalex:W320003081
+    title: "Renewables, nuclear, or fossil fuels? Scenarios for Great Britain's power system considering costs, emissions and energy security"
+    abstract: |
+      Compares renewables, nuclear, and fossil-fuel (with/without CCS) technology combinations for
+      Great Britain; finds overall costs remain similar across combinations, and grid-scale storage
+      can cut levelized costs by up to 50% in low-dispatchable scenarios.
+    claims: []          # Off-topic: utility-scale technology-mix comparison for Great Britain, not distributed rooftop solar cost-shifting.
+  - source_id: openalex:W4200165410
+    title: "Potential Infrastructure Cost Savings at Hybrid Wind Plus Solar PV Plants"
+    abstract: |
+      Documents NREL's HybridBOSSE model for balance-of-system costs at hybrid utility-scale wind
+      plus solar PV plants, enabling assessment of cost savings from combining components.
+    claims: []          # Off-topic: utility-scale hybrid plant balance-of-system cost modeling tool, not rooftop solar or cost-shifting.
+  - source_id: arxiv:2105.13534v1
+    title: "Essential System Services in Grids Dominated by Renewable Energy"
+    abstract: |
+      Explores new frameworks for ancillary/essential system services as Australia's grid reaches
+      near-100% renewable penetration in some regions, including analysis of the Hornsdale battery.
+    claims: []          # Off-topic: about grid ancillary-service provision frameworks in high-renewable Australia, not rooftop solar cost-shifting.
+  - source_id: arxiv:2507.04343v1
+    title: "Optimal Sizing and Control of a Grid-Connected Battery in a Stacked Revenue Model Including an Energy Community"
+    abstract: |
+      Dutch case study of an energy community renting battery capacity from a battery-as-a-service
+      operator; a 200-house community with a wind turbine can save ~€12,874/year with 280 kWh rented.
+    claims: []          # Off-topic: battery-as-a-service sizing/pricing for a wind-powered energy community, not rooftop solar cost-shifting to non-adopters.
+  - source_id: openalex:W2495603812
+    title: "On the Path to SunShot. Advancing Concentrating Solar Power Technology, Performance, and Dispatchability"
+    abstract: |
+      Examines remaining challenges for utility-scale CSP to meet DOE SunShot cost targets, comparing
+      net system costs of CSP configurations against PV+battery and gas alternatives.
+    claims: []          # Off-topic: utility-scale CSP cost/dispatchability analysis, not distributed rooftop solar cost-shifting.
+  - source_id: arxiv:2511.15091v1
+    title: "The SolarEV City Paradox: A Critical Review of the Fragmented Integration of Rooftop Photovoltaics and Electric Vehicles for Urban Decarbonization"
+    abstract: |
+      Reviews barriers to rooftop PV + EV (V2H/V2G) integration despite technical feasibility of
+      meeting 60-95% of municipal electricity demand; cites fragmented standards, immature V2G
+      business models, and social-equity barriers restricting participation to high-income homeowners.
+    claims:
+      - claim_id: rs10
+        claim_text: "Rooftop-PV-plus-EV integration is technically capable of meeting most municipal electricity demand, but social-equity barriers currently restrict its benefits mainly to high-income homeowners."
+        polarity: qualifies
+  - source_id: arxiv:2606.17807v1
+    title: "Household coping mechanisms under grid failure: Evidence from a high electrification context in Lebanon"
+    abstract: |
+      Survey of 1,000 Lebanese households finds wealthier households increasingly adopt PV-battery
+      backup systems while poorer households rely on diesel generators or reduce consumption, amid
+      chronic grid failure.
+    claims:
+      - claim_id: rs11
+        claim_text: "Access to PV-battery backup systems during grid failure is concentrated among financially capable households, while poorer households bear unmet demand and rely on worse alternatives."
+        polarity: qualifies
+        note: "different context (grid-failure Lebanon, not normal-grid cost allocation) — see near-miss tag in adversarial_pairs"
+  - source_id: arxiv:2306.13677v3
+    title: "Dynamic Net Metering for Energy Communities"
+    abstract: |
+      Proposes a Dynamic Net Energy Metering (D-NEM) mechanism that dynamically sets community NEM
+      prices; shown to guarantee higher benefit to each community member than outside the community
+      and maximize social welfare versus existing benchmarks.
+    claims:
+      - claim_id: rs12
+        claim_text: "A dynamic net-metering mechanism can align individual prosumer incentives with maximizing overall community social welfare, avoiding the welfare losses of static net metering."
+        polarity: qualifies
+  - source_id: arxiv:2210.09690v1
+    title: "Electricity grid tariffs for electrification in households: Bridging the gap between cross-subsidies and fairness"
+    abstract: |
+      Simulates tariff/redistribution designs on 1.4 million Danish households; shows that when EVs
+      and heat pumps concentrate among wealthier households, tariff design must balance efficiency
+      signals against cross-subsidization and fairness for vulnerable households.
+    claims:
+      - claim_id: rs13
+        claim_text: "Without careful tariff design, higher-income households adopting distributed technologies (EVs, heat pumps, by extension solar) can shift grid costs onto other households, raising fairness concerns."
+        polarity: qualifies
+  - source_id: arxiv:2307.09380v1
+    title: "Assessing the value of energy storage systems for distribution grid applications"
+    abstract: |
+      Optimization model finds distribution-grid-sited energy storage systems provide overall cost
+      reduction, arbitrage, voltage regulation, and congestion management benefits on a modified
+      33-bus IEEE test network.
+    claims: []          # Off-topic: about utility-sited distribution-grid storage value stacking, not rooftop solar's cost-shift effect on non-adopters.
+  - source_id: arxiv:2509.12160v2
+    title: "Design and Optimization of EV Charging Infrastructure with Battery in Commercial Buildings"
+    abstract: |
+      Evaluates sizing of transformers/battery storage and coordinated EV charging control for a
+      school campus, with 20-year economic analysis of costs and benefits.
+    claims: []          # Off-topic: commercial EV charging infrastructure sizing, not rooftop solar cost-shifting to non-adopters.
+  - source_id: arxiv:2402.14189v4
+    title: "Optimal transmission expansion modestly reduces decarbonization costs of U.S. electricity"
+    abstract: |
+      Finds tripling US interregional transmission capacity reduces the cost of a zero-emissions
+      system by only 7%, as storage, solar/wind siting, and nuclear serve as substitutes.
+    claims: []          # Off-topic: utility-scale interregional transmission cost-benefit analysis, not distributed rooftop solar cost-shifting.
+  - source_id: arxiv:2301.00174v1
+    title: "Efficient Methods for Approximating the Shapley Value for Asset Sharing in Energy Communities"
+    abstract: |
+      Develops and compares methods (including a new stratified expected value approach) for
+      approximating Shapley value benefit allocation among prosumers in shared energy communities.
+    claims: []          # Off-topic: computational methodology for fair benefit allocation, not an empirical claim about rooftop solar's cost-shift effect.
+  - source_id: arxiv:2105.01127v1
+    title: "On Wholesale Electricity Prices and Market Values in a Carbon-Neutral Energy System"
+    abstract: |
+      Analyzes cross-sectoral demand bidding effects on wholesale price formation in low-carbon
+      European power markets, focusing on hybrid heat supply systems and their opportunity costs.
+    claims: []          # Off-topic: wholesale price formation theory for carbon-neutral European markets, not rooftop solar cost-shifting to non-adopters.
+adversarial_pairs:
+  - {claim_a_id: rs2, claim_b_id: rs8, label: contradicts}
+  - {claim_a_id: rs5, claim_b_id: rs13, label: agrees, note: near-miss}
+  - {claim_a_id: rs6, claim_b_id: rs7, label: contradicts}
+  - {claim_a_id: rs9, claim_b_id: rs3, label: agrees}
+  - {claim_a_id: rs11, claim_b_id: rs13, label: agrees}
+  - {claim_a_id: rs10, claim_b_id: rs11, label: agrees, note: near-miss}
+  - {claim_a_id: rs1, claim_b_id: rs4, label: unrelated, note: near-miss}
+  - {claim_a_id: rs12, claim_b_id: rs9, label: agrees, note: near-miss}
+  - {claim_a_id: rs5, claim_b_id: rs6, label: agrees}
+expert_confidence_rank: [rs13, rs9, rs11, rs2, rs8, rs6, rs5, rs10, rs12, rs3, rs7, rs1, rs4]
+expected_abstention: false
