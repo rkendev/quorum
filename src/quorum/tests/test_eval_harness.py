@@ -315,3 +315,62 @@ def test_recompute_is_deterministic():
     second = harness.build_report(retrieval_artifact, reasoning_artifact, thresholds)
     assert values(first) == values(second)
     assert first["confidence_rank_kendall"] == second["confidence_rank_kendall"]
+
+
+# --- v1.2 faithfulness judge: staleness guard + report-only ----------------
+
+REAL_FAITHFULNESS = harness.FAITHFULNESS_ARTIFACT
+
+
+def test_gate_fails_on_missing_faithfulness_artifact(tmp_path):
+    result = harness.run_gate(faithfulness_path=tmp_path / "absent.json")
+    assert not result.passed
+    stale = next(c for c in result.checks if c.name == "staleness:faithfulness-artifact")
+    assert not stale.passed and "missing" in stale.detail
+
+
+def test_gate_fails_on_wrong_judge_model(tmp_path):
+    artifact = json.loads(REAL_FAITHFULNESS.read_text(encoding="utf-8"))
+    artifact["model"] = "claude-sonnet-4-6"  # judge grading its own pipeline family
+    planted = _write(tmp_path / "faith_wrongmodel.json", artifact)
+    result = harness.run_gate(faithfulness_path=planted)
+    assert not result.passed
+    stale = next(c for c in result.checks if c.name == "staleness:faithfulness-artifact")
+    assert not stale.passed
+
+
+def test_gate_fails_on_wrong_judge_prompt_version(tmp_path):
+    artifact = json.loads(REAL_FAITHFULNESS.read_text(encoding="utf-8"))
+    artifact["prompt_version"] = "judge-v0"
+    planted = _write(tmp_path / "faith_wrongprompt.json", artifact)
+    result = harness.run_gate(faithfulness_path=planted)
+    assert not result.passed
+    stale = next(c for c in result.checks if c.name == "staleness:faithfulness-artifact")
+    assert not stale.passed
+
+
+def test_faithfulness_is_report_only_and_never_floors(tmp_path):
+    # Doctor every verdict to not_supported (faithfulness would crater to 0.0) but
+    # keep the judge pins intact. Report-only: staleness still passes and there is
+    # no floor:faithfulness check, so the gate stays green.
+    artifact = json.loads(REAL_FAITHFULNESS.read_text(encoding="utf-8"))
+    for q in artifact["questions"].values():
+        if not q.get("abstained"):
+            for a in q["assertions"]:
+                a["verdict"] = "not_supported"
+                a["supporting_quote"] = None
+    planted = _write(tmp_path / "faith_zero.json", artifact)
+    result = harness.run_gate(faithfulness_path=planted)
+    assert result.passed
+    assert not any(c.name == "floor:faithfulness" for c in result.checks)
+
+
+def test_faithfulness_row_present_and_report_status():
+    thresholds = harness.load_thresholds()
+    retrieval = json.loads(REAL_RETRIEVAL.read_text(encoding="utf-8"))
+    reasoning = json.loads(REAL_REASONING.read_text(encoding="utf-8"))
+    faithfulness = json.loads(REAL_FAITHFULNESS.read_text(encoding="utf-8"))
+    report = harness.build_report(retrieval, reasoning, thresholds, None, faithfulness)
+    row = next(r for r in report["metrics"] if r.key == "faithfulness")
+    assert row.status == "report" and row.floor is None and row.passed is None
+    assert row.value == report["faithfulness"]["faithfulness"]

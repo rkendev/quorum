@@ -6,3 +6,6 @@ __pycache__/
 graphify-out/
 .pytest_cache/
 dist/
+# Throwaway judge train-iteration artifacts; only the holdout run
+# (data/faithfulness_outputs.json) is committed. See docs/adr/ADR-0011.
+data/faithfulness_train_*.json

@@ -1,0 +1,1572 @@
+{
+  "generation_model": "claude-sonnet-4-6",
+  "generation_prompt_version": "generate-v2",
+  "model": "claude-haiku-4-5",
+  "prompt_version": "judge-v1",
+  "questions": {
+    "climate_migration_2050": {
+      "abstained": true,
+      "component_key": "abstain_what_is_the_projected_scale_of_climate_driven_human_migration_by_2050"
+    },
+    "coral_reef_2c_loss": {
+      "abstained": true,
+      "component_key": "abstain_how_much_of_the_world_s_coral_reef_cover_will_be_lost_at_2_degrees_celsius_of_warming"
+    },
+    "ev_lifecycle_emissions": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2783169952"
+          ],
+          "supporting_quote": "When lifecycle greenhouse gas emission is the sole objective, PHEV1 (PHEV with 1 charging station) is the optimal solution over a wide range of VMTs.",
+          "text": "Electrified drivetrains such as plug-in hybrid electric vehicles (PHEVs) outperform conventional gasoline vehicles in lifecycle greenhouse gas emissions across a wide range of usage scenarios.",
+          "token_usage": {
+            "cost_usd": 0.001956,
+            "input_tokens": 1506,
+            "output_tokens": 90,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W1136021865",
+            "openalex:W2789310212"
+          ],
+          "supporting_quote": "The use phase represents the majority of environmental impacts for EVs, particularly in areas with more fossil fuel use in the electricity grid mix.",
+          "text": "However, the emissions benefit of EVs over combustion vehicles is not guaranteed and depends heavily on the cleanliness of the electricity grid; where the grid is fossil-fuel heavy, EV lifecycle emissions are substantially higher.",
+          "token_usage": {
+            "cost_usd": 0.002128,
+            "input_tokens": 1743,
+            "output_tokens": 77,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2789310212"
+          ],
+          "supporting_quote": "Electric vehicles reduce pollution only if a high percentage of the electricity mix comes from renewable sources",
+          "text": "EVs reduce emissions and pollution reliably only when a high share of the electricity mix comes from renewable sources.",
+          "token_usage": {
+            "cost_usd": 0.001745,
+            "input_tokens": 1405,
+            "output_tokens": 68,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W1136021865"
+          ],
+          "supporting_quote": "The use phase represents the majority of environmental impacts for EVs, particularly in areas with more fossil fuel use in the electricity grid mix.",
+          "text": "EV lifecycle emissions are dominated by the use phase, meaning the source of electricity used for charging is a primary determinant of overall lifecycle performance.",
+          "token_usage": {
+            "cost_usd": 0.001849,
+            "input_tokens": 1464,
+            "output_tokens": 77,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W1136021865"
+          ],
+          "supporting_quote": "manufacturing batteries has some uncertainties but is a large contributor to the manufacturing emissions of EVs",
+          "text": "Battery manufacturing is a large contributor to EV lifecycle emissions, creating an upfront emissions burden relative to combustion vehicles.",
+          "token_usage": {
+            "cost_usd": 0.001814,
+            "input_tokens": 1459,
+            "output_tokens": 71,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2943212632"
+          ],
+          "supporting_quote": "there is significant environmental benefit from reusing the existing EV battery in the secondary application instead of manufacturing a new battery to be used for the same purpose and time frame",
+          "text": "Reusing EV batteries in second-life applications yields a significant environmental benefit, partially offsetting the manufacturing-phase emissions burden associated with EV batteries.",
+          "token_usage": {
+            "cost_usd": 0.001879,
+            "input_tokens": 1449,
+            "output_tokens": 86,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.03562v1"
+          ],
+          "supporting_quote": "We found that PV + EV and PV only systems in 2020 are already cost competitive relative to existing energy systems (grid electricity and gasoline car). In particular, the PV + EV system rapidly increases its economic advantage over time",
+          "text": "EVs combined with rooftop solar in urban districts are cost-competitive with gasoline cars and grid electricity, and they increase decarbonization potential over time.",
+          "token_usage": {
+            "cost_usd": 0.002057,
+            "input_tokens": 1542,
+            "output_tokens": 103,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "ev_lifecycle_emissions"
+    },
+    "grid_battery_storage_cost": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W3159184961"
+          ],
+          "supporting_quote": "The paper makes evident the growing interest of batteries as energy storage systems to improve techno-economic viability of renewable energy systems; provides a comprehensive overview of key methodological possibilities for researchers interested in economic analysis of battery energy storage systems; indicates the need to use adequate economic indicators for investment decisions",
+          "text": "There is growing research interest and evidence that battery storage can improve the techno-economic viability of renewable energy systems, though the literature still lacks consistently adequate economic indicators for investment decisions.",
+          "token_usage": {
+            "cost_usd": 0.001948,
+            "input_tokens": 1403,
+            "output_tokens": 109,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3116825964"
+          ],
+          "supporting_quote": "a battery energy storage system (BESS) is considered one of the utmost effective and efficient arrangements which can enhance the operational flexibility of the power system",
+          "text": "Battery energy storage is identified as one of the most effective technical arrangements for mitigating the reliability and stability impacts of variable renewable integration.",
+          "token_usage": {
+            "cost_usd": 0.001873,
+            "input_tokens": 1463,
+            "output_tokens": 82,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2179683481",
+            "openalex:W3116825964"
+          ],
+          "supporting_quote": "No natural gas, biofuels, nuclear power, or stationary batteries are needed. The resulting 2050-2055 US electricity social cost for a full system is much less than for fossil fuels.",
+          "text": "However, one study finds that a low-cost, reliable 100% renewable US grid can be achieved without any stationary batteries at all, using other storage forms such as thermal storage, pumped hydro, and hydrogen, combined with demand response. This directly contradicts the claim that batteries are among the most effective arrangements for renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.002274,
+            "input_tokens": 1789,
+            "output_tokens": 97,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.13534v1"
+          ],
+          "supporting_quote": "The paper also analyses the recent technical and financial success of the world's largest battery, the Hornsdale Power Reserve in South Australia, and its ability to inform how future electricity market frameworks may incentivize and accommodate new technological capability",
+          "text": "The Hornsdale Power Reserve battery in South Australia demonstrated real-world technical and financial success providing essential grid services in a high-renewables grid, supporting battery cost-effectiveness in practice.",
+          "token_usage": {
+            "cost_usd": 0.002008,
+            "input_tokens": 1518,
+            "output_tokens": 98,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2009.09325v2",
+            "arxiv:2105.13534v1"
+          ],
+          "supporting_quote": "it is found that battery energy storage is economically viable for 2020 only under strict carbon emission constraints. In contrast, given the projected technology advances and corresponding cost reductions, battery energy storage exhibits an attractive option to enable deep decarbonization in 2050",
+          "text": "A separate study qualifies this optimism, finding that battery storage is economically viable today only under strict carbon constraints, and is projected to become cost-effective for renewables integration more broadly by 2050 as costs fall. This stands in tension with the Hornsdale evidence of near-term viability.",
+          "token_usage": {
+            "cost_usd": 0.002319,
+            "input_tokens": 1779,
+            "output_tokens": 108,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2007.00486v2"
+          ],
+          "supporting_quote": "the high cycle cost for battery systems is still the main barrier for grid-connected battery systems",
+          "text": "In a real deregulated market (Spain), current battery cycle and wear costs remain the main barrier preventing grid-connected batteries from being profitably utilized for renewables-related arbitrage and flexibility services.",
+          "token_usage": {
+            "cost_usd": 0.001852,
+            "input_tokens": 1507,
+            "output_tokens": 69,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2979438566"
+          ],
+          "supporting_quote": "Although the development of energy storage technologies has made ESSs technically feasible to be integrated in larger scale with required performance, the policies, grid codes and economic issues are still presenting barriers for wider application and investment.",
+          "text": "Current policy, grid-code, and economic barriers still limit wider investment in energy storage for grid services such as fast frequency response, despite technical feasibility.",
+          "token_usage": {
+            "cost_usd": 0.001821,
+            "input_tokens": 1356,
+            "output_tokens": 93,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:1609.06000v1"
+          ],
+          "supporting_quote": "From fundamental principles, it is demonstrated that there is a need to introduce a new method to evaluate LCOE of the system as the conventional LCOE is not applicable for renewable energy storage systems.",
+          "text": "Standard LCOE methodology is not directly applicable for assessing battery storage cost-effectiveness; new metrics such as LCOD are needed to meaningfully evaluate whether battery storage is cost-effective for renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.001879,
+            "input_tokens": 1429,
+            "output_tokens": 90,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2307.09380v1"
+          ],
+          "supporting_quote": "ESS can offer various important benefits such as overall cost reduction, energy arbitrage, voltage regulation, and congestion management in distribution grids. These findings highlight the significance of utilizing ESS technologies to provide aggregated value through various grid services, extending beyond energy arbitrage alone",
+          "text": "Optimized sizing and operation of distribution-grid storage delivers overall cost reduction and multiple grid-service benefits alongside renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.001901,
+            "input_tokens": 1371,
+            "output_tokens": 106,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:1607.06581v1"
+          ],
+          "supporting_quote": "show that the shared ESS can potentially increase the total profit of all users by 10% over the case that users own individual small-scale ESSs with no energy sharing",
+          "text": "Sharing a single larger battery storage system among multiple renewable-energy users increases total economic profit by 10% compared to individually-owned small batteries, indicating that shared deployment models improve battery cost-effectiveness.",
+          "token_usage": {
+            "cost_usd": 0.001816,
+            "input_tokens": 1381,
+            "output_tokens": 87,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2507.04343v1"
+          ],
+          "supporting_quote": "For the settings in our case study, we find that a community of 200 houses with a 330 kW wind turbine can save up to 12,874 euros per year by renting just 280 kWh of battery capacity (after subtracting battery rental costs)",
+          "text": "A real-world case study finds that a modestly-sized rented battery, using a stacked revenue model, delivers net positive economic savings for a renewable energy community, supporting battery cost-effectiveness at small and community scale.",
+          "token_usage": {
+            "cost_usd": 0.002131,
+            "input_tokens": 1571,
+            "output_tokens": 112,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2507.06736v1"
+          ],
+          "supporting_quote": "Primary and secondary batteries are included in optimal clean fuel-based systems across all decarbonization levels, combining cost-effective power delivery and long-term storage benefits.",
+          "text": "In techno-economic optimization of backup power systems, batteries are consistently selected as part of the cost-effective solution across all decarbonization levels studied.",
+          "token_usage": {
+            "cost_usd": 0.001914,
+            "input_tokens": 1484,
+            "output_tokens": 86,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2410.15151v1"
+          ],
+          "supporting_quote": "Results indicated that incorporating electricity storage technologies (EST) leads to a 37% increase in renewable electricity sources (RES) share, resulting in a 19.14% reduction in CO2 emissions. EST such as battery energy storage systems (BESS), pumped hydro storage (PHS), and vehicle-to-grid (V2G) storage allow for the storage of the critical excess electricity that comes with increasing RES share. Integrating EST in Nigeria's 2050 energy landscape is crucial for incorporating more renewable electricity sources into the energy system, thereby reducing CO2 emissions",
+          "text": "Modeling Nigeria's future power sector shows that adding grid-scale storage technologies, including batteries, substantially increases renewable energy share and reduces emissions, supporting storage's effectiveness for renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.002426,
+            "input_tokens": 1551,
+            "output_tokens": 175,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2305.09795v2"
+          ],
+          "supporting_quote": "There is no one-size-fits-all energy storage, but rather an ideal combination of multiple energy storage options designed and operated in symbiosis",
+          "text": "No single storage technology, including batteries alone, is uniformly cost-optimal for renewables integration; using a mix of competing storage technologies together is more cost-effective than relying on one technology alone.",
+          "token_usage": {
+            "cost_usd": 0.001823,
+            "input_tokens": 1418,
+            "output_tokens": 81,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2897299245"
+          ],
+          "supporting_quote": "Hybrid battery-hydrogen storage system was found to be more cost competitive with unit cost of electricity at $0.626/kWh (US dollar) compared to battery-only energy storage systems with a $2.68/kWh unit cost of electricity.",
+          "text": "In a South Australian case study, battery-only energy storage was found to be substantially more expensive ($2.68/kWh) than a hybrid battery-hydrogen storage system ($0.626/kWh) for supporting the same renewable generation mix, indicating battery-only storage is not the most cost-effective option.",
+          "token_usage": {
+            "cost_usd": 0.001961,
+            "input_tokens": 1436,
+            "output_tokens": 105,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2202.02711v1"
+          ],
+          "supporting_quote": "the distribution network could produce 100% renewable electricity and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030 with accelerated cost declines",
+          "text": "Combining hydrogen and battery storage technologies can achieve low-cost, high-renewable-penetration distribution networks, with cost-competitive hydrogen production feasible as early as 2030 under accelerated cost declines.",
+          "token_usage": {
+            "cost_usd": 0.001926,
+            "input_tokens": 1461,
+            "output_tokens": 93,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2404.17474v1"
+          ],
+          "supporting_quote": "current commercially available Li-ion battery storage technologies cannot cost-effectively shift energy to address multi-day or seasonal variability in demand and renewable energy availability",
+          "text": "Current lithium-ion battery storage technology cannot cost-effectively address multi-day or seasonal renewable variability, implying batteries alone are insufficient for full-scale, long-duration renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.001873,
+            "input_tokens": 1468,
+            "output_tokens": 81,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2503.23604v4"
+          ],
+          "supporting_quote": "reliably meeting the last 1% of demand accounts for about 36% of the entire system cost when the mix contains only solar, onshore wind and storage. We also show that by including small amounts of low-cost, dispatchable generation (e.g., natural gas, hydro, or similar) the cost of a reliable, high-renewables grid can be drastically reduced",
+          "text": "Relying on storage alone, without any dispatchable backup generation, to achieve very high grid reliability with variable renewables is extremely expensive, with the last 1% of demand driving about 36% of total system cost, implying battery-only storage is not the most cost-effective route to full renewables integration.",
+          "token_usage": {
+            "cost_usd": 0.002079,
+            "input_tokens": 1419,
+            "output_tokens": 132,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2012.15371v1"
+          ],
+          "supporting_quote": "While relatively high shares of VRE are achievable with moderate amounts of electricity storage, the role of long-term storage increases as the VRE share approaches 100%",
+          "text": "Moderate amounts of electricity storage can support relatively high shares of variable renewables cost-effectively, but achieving very high (near-100%) variable renewable energy shares requires much greater long-term storage, implying diminishing cost-effectiveness of batteries alone at very high renewable penetration.",
+          "token_usage": {
+            "cost_usd": 0.001852,
+            "input_tokens": 1407,
+            "output_tokens": 89,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2211.16419v2"
+          ],
+          "supporting_quote": "Results show that interconnection reduces storage needs by around 30% in contrast to a scenario without interconnection.",
+          "text": "Increasing grid interconnection between countries can substitute for a substantial share (about 30%) of the electricity storage otherwise needed for 100% renewable integration, reducing the amount of battery storage that is cost-effective to build.",
+          "token_usage": {
+            "cost_usd": 0.001754,
+            "input_tokens": 1394,
+            "output_tokens": 72,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3009884353"
+          ],
+          "supporting_quote": "Power storage was found to be most relevant in solar dominated systems, due to the diurnal generation pattern, whereas bioenergy is more suitably combined with high wind power shares due to the less regular generation pattern. System-friendly wind and solar power can reduce the need for generation capacity and flexible options by fitting generation and demand patterns better",
+          "text": "Battery storage's value for renewables integration depends strongly on the generation mix context: it is most useful in solar-dominated systems but less relevant where bioenergy or system-friendly renewable layouts already provide flexibility.",
+          "token_usage": {
+            "cost_usd": 0.002063,
+            "input_tokens": 1468,
+            "output_tokens": 119,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2954914453"
+          ],
+          "supporting_quote": "According to the results, energy storage market developments and regulations which motivate the increased use of stationary energy storage systems are of great importance for a successful European solar and wind energy integration. The paper also proves that not only the energy capacity but also the power capacity of storage systems is a key factor for the effective integration of variable renewable energy sources",
+          "text": "Achieving Europe's 2040 variable-renewable integration targets depends on storage market development and supportive regulation being in place; storage capacity in both power and energy dimensions is a key determining factor.",
+          "token_usage": {
+            "cost_usd": 0.002057,
+            "input_tokens": 1462,
+            "output_tokens": 119,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "grid_battery_storage_cost"
+    },
+    "heatpump_cold_climate": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2309.15837v3"
+          ],
+          "supporting_quote": "AAHPs reduce heating energy consumption by 57% to 76%, with electric heating energy consumption decreasing by 6% to 47%, resulting in virtually no local heating-related CO\u2082 emissions",
+          "text": "Switching to air-to-air heat pumps in a mid-latitude city (Toulouse) resulted in virtually no local heating-related CO2 emissions, replacing a gas and electric heating mix.",
+          "token_usage": {
+            "cost_usd": 0.001936,
+            "input_tokens": 1466,
+            "output_tokens": 94,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2301.04747v1"
+          ],
+          "supporting_quote": "We apply our framework to a city in the New England region of the U.S., using real-world gas usage, electric usage, and grid infrastructure data. We show that our network-aware strategy achieves 55% higher carbon reductions than prior network-oblivious work under the same budget.",
+          "text": "Transitioning residential heating from natural gas to grid-powered heat pumps in a cold-climate New England city achieves substantial carbon emissions reductions under an optimized rollout strategy.",
+          "token_usage": {
+            "cost_usd": 0.002065,
+            "input_tokens": 1500,
+            "output_tokens": 113,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2311.11576v1"
+          ],
+          "supporting_quote": "the heat supply in the future will mainly be provided by heat pumps with a share of 60%. It can also be shown that an early dismantling of the gas network will lead to the need for transitional technologies such as pellet heating. Overall, the conversion of the municipal energy system can significantly reduce emissions (97%)",
+          "text": "A municipal energy system transformation dominated by heat pumps (60% share) can cut overall system emissions by 97% relative to a current gas-heavy baseline.",
+          "token_usage": {
+            "cost_usd": 0.00205,
+            "input_tokens": 1460,
+            "output_tokens": 118,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2203.11263v1"
+          ],
+          "supporting_quote": "Results indicate that equivalent emissions reductions can be achieved at lower costs to the grid by prioritizing electrification with 40-70% low-carbon electricity supply instead of aiming for complete grid decarbonization.",
+          "text": "In a cold-climate US state (New York), prioritizing heating and vehicle electrification alongside partial (40-70%) low-carbon electricity supply achieves equivalent emissions reductions at lower system cost than pursuing full grid decarbonization with low electrification.",
+          "token_usage": {
+            "cost_usd": 0.001988,
+            "input_tokens": 1513,
+            "output_tokens": 95,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.16814v3"
+          ],
+          "supporting_quote": "Accounting for midstream methane emissions from gas supply chain increase the reliance on low-carbon fuels, which indirectly improves the cost-effectiveness of end-use electrification.",
+          "text": "Accounting for upstream and midstream methane leakage from the gas supply chain makes electrified heat pump heating comparatively more favorable relative to gas heating.",
+          "token_usage": {
+            "cost_usd": 0.001977,
+            "input_tokens": 1512,
+            "output_tokens": 93,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2309.15837v3"
+          ],
+          "supporting_quote": "The results underscore the importance of matching heating system transitions with sustainable electricity generation to maximize environmental benefits. While Toulouse's heating energy mix facilitates large energy savings, electric energy consumption may increase in cities where gas or other fossil fuel sources prevail.",
+          "text": "Heat pump efficiency and emissions benefits are conditional on the local electricity generation mix being low-carbon and on the gas and fossil fuel share of the baseline heating mix.",
+          "token_usage": {
+            "cost_usd": 0.001956,
+            "input_tokens": 1456,
+            "output_tokens": 100,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2308.16814v3"
+          ],
+          "supporting_quote": "high electrification of the residential sector can increase sectoral peak and total electricity demands by up to 56-158% and 41-59% respectively relative to business-as-usual projections. Employing demand-side measures like building envelope improvements under high electrification, however, can reduce the magnitude and weather sensitivity of peak load as well as induce overall efficiency gains",
+          "text": "Electrifying residential heating with heat pumps in a cold-climate U.S. region substantially increases electricity peak and total demand, requiring complementary efficiency measures to control costs.",
+          "token_usage": {
+            "cost_usd": 0.002166,
+            "input_tokens": 1516,
+            "output_tokens": 130,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2505.21516v2"
+          ],
+          "supporting_quote": "electrified heating significantly increases LDES needs, as optimal average energy capacities more than quadruple across all weather years compared to a scenario without electrified heating. We attribute 75% of this increase to a leverage effect, as additional electric load amplifies storage needs during times of low renewable availability. The remaining 25% are the result of a compound effect, where exceptional cold spells coincide with periods of renewable scarcity.",
+          "text": "Large-scale electrification of heating with heat pumps in a renewable European power system substantially increases the long-duration storage capacity needed to keep the system reliable, especially during cold spells with low renewable output.",
+          "token_usage": {
+            "cost_usd": 0.002186,
+            "input_tokens": 1476,
+            "output_tokens": 142,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "heatpump_cold_climate"
+    },
+    "hydropower_reservoir_methane": {
+      "abstained": true,
+      "component_key": "hydropower_reservoir_methane"
+    },
+    "nuclear_decarbonization": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2414188854"
+          ],
+          "supporting_quote": "mainly through efficiency, decarbonization of energy carriers (e.g. electricity, hydrogen, biofuels and synthetic gas) and switching to these carriers",
+          "text": "Deep decarbonization consistent with 2\u00b0C can be achieved primarily through energy efficiency, decarbonized energy carriers, and electrification, without nuclear power being singled out as necessary.",
+          "token_usage": {
+            "cost_usd": 0.002096,
+            "input_tokens": 1676,
+            "output_tokens": 84,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2302507476"
+          ],
+          "supporting_quote": "deep decarbonization by 2050 is technically feasible even without nuclear power based on three elements: energy efficiency improvements, low-carbon electricity and electrification in end-use sectors",
+          "text": "Deep decarbonization by 2050 is technically feasible even without nuclear power, relying on efficiency, low-carbon electricity, and electrification.",
+          "token_usage": {
+            "cost_usd": 0.002112,
+            "input_tokens": 1657,
+            "output_tokens": 91,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3204304457"
+          ],
+          "supporting_quote": "We show that a nearly 100% variable renewable system with very little fossil fuels, no new build nuclear and facilitated by long-term storage is the most cost-effective system design. This suggests that the current favourable UK Government policy towards nuclear is becoming increasingly difficult to justify",
+          "text": "A nearly 100% variable-renewable system with no new-build nuclear is the most cost-effective net-zero design, suggesting new nuclear is not necessary for deep decarbonization.",
+          "token_usage": {
+            "cost_usd": 0.002,
+            "input_tokens": 1460,
+            "output_tokens": 108,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3204304457"
+          ],
+          "supporting_quote": "new nuclear capacity is only cost-effective if ambitious cost and construction times are assumed, competing technologies are unavailable and interconnector expansion is not permitted",
+          "text": "New nuclear capacity is cost-effective only under narrow assumptions, specifically very low cost and build time, no competing technologies, and no interconnector expansion.",
+          "token_usage": {
+            "cost_usd": 0.001851,
+            "input_tokens": 1451,
+            "output_tokens": 80,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2302.14515v3"
+          ],
+          "supporting_quote": "even if, reversing the historical trend, overnight construction costs of nuclear half to 4,000 US-$2018 per kW and construction times remain below ten years, the cost-efficient share of nuclear power in European electricity generation is only around 10%. The analysis still omits the social costs of nuclear power, such as the risk of accidents or waste management. Nuclear plants must operate inflexibly and at capacity factors close to 90% to recover their investment costs, implying that operational flexibility-even if technically possible-is not economically viable. As a result, grid infrastructure, flexible demand in multi-energy systems, and storage are more efficient options for integrating fluctuating wind and photovoltaic generation",
+          "text": "Even under optimistic cost assumptions, the cost-efficient share of nuclear in a fully decarbonized European system is only about 10%, with grid infrastructure, flexible demand, and storage being preferred options.",
+          "token_usage": {
+            "cost_usd": 0.002484,
+            "input_tokens": 1474,
+            "output_tokens": 202,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2808879560"
+          ],
+          "supporting_quote": "The CO2 emissions reduction potential of nuclear power is greater than coal power with CCS and the avoided CO2 costs of nuclear power is much lower. Therefore, nuclear power is an important option for China's long-term low-carbon energy system transition.",
+          "text": "Nuclear power is an important option for a long-term low-carbon energy transition, with greater CO2-reduction potential and lower avoided-CO2 cost than coal with carbon capture and storage.",
+          "token_usage": {
+            "cost_usd": 0.002017,
+            "input_tokens": 1502,
+            "output_tokens": 103,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2808879560"
+          ],
+          "supporting_quote": "In the short term, market competitiveness of nuclear power will be a major problem, which affects investment enthusiasm.",
+          "text": "In the near term, nuclear power's market competitiveness is a major problem due to high investment cost and declining utilization.",
+          "token_usage": {
+            "cost_usd": 0.001853,
+            "input_tokens": 1488,
+            "output_tokens": 73,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3182143447"
+          ],
+          "supporting_quote": "To decarbonize the Nigerian power sector and ensure a reliable electricity supply, nuclear power will play a key role.",
+          "text": "Nuclear power will play a key role in decarbonizing the power sector and ensuring reliable electricity supply, at least in the Nigerian context.",
+          "token_usage": {
+            "cost_usd": 0.001832,
+            "input_tokens": 1462,
+            "output_tokens": 74,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2580632453"
+          ],
+          "supporting_quote": "We check whether low-carbon nuclear power passes the full sustainability test and whether it is compatible with the unfettered deployment of variable renewable power sourced from the sun and from wind and water currents, which delivers two negative answers. We show that the best approach of the sustainable energy transition was Germany's 2011 decision to phase out nuclear power for a fast development and full deployment of renewable power.",
+          "text": "Nuclear power fails the full sustainability test and is incompatible with full renewable deployment, making a nuclear-free renewable transition the preferred approach according to one source.",
+          "token_usage": {
+            "cost_usd": 0.002117,
+            "input_tokens": 1457,
+            "output_tokens": 132,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3182143447",
+            "openalex:W3204304457",
+            "openalex:W2580632453",
+            "openalex:W2302507476"
+          ],
+          "supporting_quote": "To decarbonize the Nigerian power sector and ensure a reliable electricity supply, nuclear power will play a key role.",
+          "text": "There is a direct disagreement between sources on whether nuclear is necessary: one source affirms nuclear will play a key role in decarbonizing the power sector, while others find that a nearly 100% renewable system without new nuclear is the most cost-effective net-zero design, that a nuclear-free transition is the best approach, and that deep decarbonization is technically feasible without nuclear.",
+          "token_usage": {
+            "cost_usd": 0.002996,
+            "input_tokens": 2626,
+            "output_tokens": 74,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2808879560",
+            "openalex:W2580632453"
+          ],
+          "supporting_quote": "nuclear power is an important option for China's long-term low-carbon energy system transition",
+          "text": "There is also a disagreement between sources on nuclear's long-term value: one source identifies nuclear as an important low-carbon option with strong CO2-reduction potential, while another finds it fails the full sustainability test and is incompatible with full renewable deployment.",
+          "token_usage": {
+            "cost_usd": 0.002166,
+            "input_tokens": 1821,
+            "output_tokens": 69,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3182143447",
+            "openalex:W3204304457"
+          ],
+          "supporting_quote": "To decarbonize the Nigerian power sector and ensure a reliable electricity supply, nuclear power will play a key role. ... We show that a nearly 100% variable renewable system with very little fossil fuels, no new build nuclear and facilitated by long-term storage is the most cost-effective system design.",
+          "text": "A further disagreement exists between the source affirming nuclear's key role in decarbonization and the source finding that a 100% renewable system without new nuclear is the most cost-effective net-zero design.",
+          "token_usage": {
+            "cost_usd": 0.002349,
+            "input_tokens": 1779,
+            "output_tokens": 114,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "nuclear_decarbonization"
+    },
+    "nuclear_smr_cost": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2412.15083v2"
+          ],
+          "supporting_quote": "Our cost analysis reveals optimistic FOAK cost assumptions of 5,623 to 9,511 USD per kW, and NOAK cost projections as low as 1,476 USD per kW. At FOAK cost, the applied energy system model for Europe in 2040 includes no nuclear power capacity",
+          "text": "First-of-a-kind non-light-water reactor costs are estimated at $5,623 to $9,511 per kW, and at those cost levels a 2040 European energy-system model selects zero nuclear capacity.",
+          "token_usage": {
+            "cost_usd": 0.002156,
+            "input_tokens": 1546,
+            "output_tokens": 122,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2412.15083v2"
+          ],
+          "supporting_quote": "NOAK cost projections as low as 1,476 USD per kW. In lower-cost scenarios, reactors capable of producing high and medium temperature heat compete with other technologies and dominate the system once costs fall below 5,000 USD per kW. Electricity shares reach current levels of approx. 20% once costs are reduced to 3,000 USD per kW or less",
+          "text": "Nth-of-a-kind cost projections for non-light-water reactors fall as low as $1,476 per kW, but reactor capacity only becomes cost-competitive once costs drop below roughly $5,000/kW, with a 20% electricity share requiring costs at or below $3,000/kW.",
+          "token_usage": {
+            "cost_usd": 0.002256,
+            "input_tokens": 1566,
+            "output_tokens": 138,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2302.14515v3"
+          ],
+          "supporting_quote": "even if, reversing the historical trend, overnight construction costs of nuclear half to 4,000 US-$2018 per kW and construction times remain below ten years, the cost-efficient share of nuclear power in European electricity generation is only around 10%. Nuclear plants must operate inflexibly and at capacity factors close to 90% to recover their investment costs, implying that operational flexibility-even if technically possible-is not economically viable.",
+          "text": "Even under optimistic assumptions of overnight nuclear construction costs falling to $4,000/kW (2018 USD) with sub-decade build times, the cost-efficient share of nuclear power in a fully decarbonized European electricity system is only around 10%, and nuclear plants must run near 90% capacity factor to be economic, limiting their operational flexibility value.",
+          "token_usage": {
+            "cost_usd": 0.002234,
+            "input_tokens": 1509,
+            "output_tokens": 145,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2811485919"
+          ],
+          "supporting_quote": "We have systematically investigated how a domestic market could develop to support that industry over the next several decades and, in the absence of a dramatic change in the policy environment, have been unable to make a convincing case.",
+          "text": "A systematic investigation finds no convincing case that a domestic SMR market could develop at scale in the US absent a dramatic change in policy, casting doubt on near-term SMR cost-competitiveness.",
+          "token_usage": {
+            "cost_usd": 0.001954,
+            "input_tokens": 1484,
+            "output_tokens": 94,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2811485919"
+          ],
+          "supporting_quote": "That leaves factory-manufactured, light water small modular reactors (SMRs) as the only option that might be deployed at significant scale in the climate-critical period of the next several decades.",
+          "text": "Factory-manufactured light-water SMRs are assessed as the only nuclear option that might be deployed at significant scale in the coming decades in the US, since large light-water reactors face economic pressure and advanced designs are unlikely to be commercialized before midcentury.",
+          "token_usage": {
+            "cost_usd": 0.001953,
+            "input_tokens": 1498,
+            "output_tokens": 91,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3015023418"
+          ],
+          "supporting_quote": "The results reveal that the N-R MHES could be the most suitable scheme for decarbonization and sustainable energy solutions",
+          "text": "A techno-economic comparison of five hybrid energy system configurations finds the nuclear-renewable micro hybrid energy system, using a micro-modular reactor, to be the most suitable scheme for decarbonization and sustainable energy solutions.",
+          "token_usage": {
+            "cost_usd": 0.001928,
+            "input_tokens": 1538,
+            "output_tokens": 78,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3159795242"
+          ],
+          "supporting_quote": "It has been shown that the retrofit can reduce the costs in relation to greenfield investments by as much as 35%. For the base economic scenario, the difference in NPV (Net Present Value) is more favorable for the retrofit by 556.9 M\u20ac and the discounted payback period for this pathway is 10 years",
+          "text": "In a Polish case study, retrofitting a coal-fired power unit with KP-FHR small modular reactors can reduce costs by as much as 35% relative to a greenfield nuclear investment, with a 10-year discounted payback period in the base scenario.",
+          "token_usage": {
+            "cost_usd": 0.002115,
+            "input_tokens": 1510,
+            "output_tokens": 121,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3115851651"
+          ],
+          "supporting_quote": "Retrofit decarbonization in Poland was shown to be most attractive using high-temperature small modular nuclear reactors (SMRs) to replace coal boilers, which can lower upfront capital costs by ~28\u201335% and levelized cost of electricity by 9\u201328% compared to a greenfield installation.",
+          "text": "A separate Polish case study finds that replacing coal boilers with high-temperature SMRs as a retrofit decarbonization strategy can lower upfront capital costs by about 28 to 35% and levelized cost of electricity by 9 to 28% compared to a greenfield SMR installation.",
+          "token_usage": {
+            "cost_usd": 0.002068,
+            "input_tokens": 1483,
+            "output_tokens": 117,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "nuclear_smr_cost"
+    },
+    "offshore_wind_capacity_factor": {
+      "abstained": true,
+      "component_key": "offshore_wind_capacity_factor"
+    },
+    "permafrost_carbon_feedback": {
+      "abstained": true,
+      "component_key": "abstain_does_permafrost_thaw_trigger_a_self_reinforcing_carbon_feedback_this_century"
+    },
+    "renewable_grid_reliability": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2211.02196v1",
+            "openalex:W2562271248"
+          ],
+          "supporting_quote": "without grid investments and other technologies to manage low net demand conditions, an increased share of intermittent renewables is likely to increase costs of maintaining a reliable grid",
+          "text": "High-renewable grids can stay reliable, but doing so requires complementary technologies and grid investments rather than simply adding more intermittent generation.",
+          "token_usage": {
+            "cost_usd": 0.002384,
+            "input_tokens": 1969,
+            "output_tokens": 83,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2962358788"
+          ],
+          "supporting_quote": "Various deterministic and probabilistic methods are utilized to assess the reliability of distribution system. This review study is about distribution system reliability assessment (DSRA) with and without renewable energy generation technologies such as micro grid, distributed generation, solar and wind. For that purpose, DSRA methods such as Monte Carlo simulation (MCS) and other DSRA methods are discussed.",
+          "text": "Distribution-system reliability under intermittent renewables can be rigorously assessed using established deterministic and probabilistic methods, such as Monte Carlo simulation.",
+          "token_usage": {
+            "cost_usd": 0.002035,
+            "input_tokens": 1405,
+            "output_tokens": 126,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2110.05392v1"
+          ],
+          "supporting_quote": "Battery Energy Storage Systems (BESSs) are considered to be promising assets to restore suitable frequency regulation capacity levels. BESSs are typically connected to the grid with power-converters, able to operate in either grid-forming or grid-following modes.",
+          "text": "Battery storage paired with grid-forming converters can restore the frequency-regulation capacity lost when conventional generation is displaced, supporting reliable operation of high-renewable grids.",
+          "token_usage": {
+            "cost_usd": 0.00191,
+            "input_tokens": 1390,
+            "output_tokens": 104,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:1912.06587v1"
+          ],
+          "supporting_quote": "The BESS plays an essential role to balance the variable output of solar PV units, which keeps the combined solar-storage system output unchanged on an hourly basis. In this way, it largely neutralizes the impact of solar uncertainty and makes the microgrid operation grid friendly.",
+          "text": "Battery storage paired with solar PV under a strong dispatch model can largely neutralize the impact of solar intermittency, keeping high-renewable microgrid operation reliable and grid-friendly.",
+          "token_usage": {
+            "cost_usd": 0.002073,
+            "input_tokens": 1533,
+            "output_tokens": 108,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2965298075"
+          ],
+          "supporting_quote": "Some energy storage technologies, on the other hand, allow 90% CO 2 reductions from the same renewable penetrations with as little as 9% renewable curtailment.",
+          "text": "Energy storage substantially reduces renewable curtailment and enables high renewable penetrations to deliver deep emissions reductions, supporting reliable high-renewable electricity systems.",
+          "token_usage": {
+            "cost_usd": 0.001836,
+            "input_tokens": 1396,
+            "output_tokens": 88,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3088493749"
+          ],
+          "supporting_quote": "Standalone microgrids with environment-friendly hybrid energy sources is a cost-effective solution that ensures system reliability and energy security. COE in standalone microgrid is higher than the conventional grid price.",
+          "text": "Standalone hybrid-renewable microgrids combining PV, wind, and battery energy storage can ensure system reliability and energy security, though their cost of energy exceeds conventional grid prices.",
+          "token_usage": {
+            "cost_usd": 0.002079,
+            "input_tokens": 1624,
+            "output_tokens": 91,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2209.10363v1"
+          ],
+          "supporting_quote": "The increasing penetration of renewable energy poses significant challenges to power grid reliability. There have been increasing interests in utilizing financial tools, such as insurance, to help end-users hedge the potential risk of lost load due to renewable energy variability.",
+          "text": "High renewable penetration poses significant reliability challenges, including the risk of lost load due to variability, which financial tools such as insurance contracts can help manage.",
+          "token_usage": {
+            "cost_usd": 0.001944,
+            "input_tokens": 1454,
+            "output_tokens": 98,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2211.02196v1"
+          ],
+          "supporting_quote": "without grid investments and other technologies to manage low net demand conditions, an increased share of intermittent renewables is likely to increase costs of maintaining a reliable grid",
+          "text": "Without grid investments and complementary technologies, a larger share of intermittent renewables is likely to increase the costs of maintaining a reliable grid.",
+          "token_usage": {
+            "cost_usd": 0.001864,
+            "input_tokens": 1449,
+            "output_tokens": 83,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2562271248",
+            "arxiv:2208.12966v1"
+          ],
+          "supporting_quote": "These challenges primarily derive from the fundamental characteristics of variable renewable generators, such as wind and solar: non-dispatchability, variable production, and reduced electromechanical inertia. This document presents a preliminary research and development (R&D) plan for detailed dynamic simulation and analysis of nuclear-renewable hybrid energy systems (N-R HES), coupled with integrated energy system design, component development, and integrated systems testing. N-R HES are cooperatively-controlled systems that dynamically apportion thermal and/or electrical energy to provide responsive generation to the power grid",
+          "text": "There is a notable disagreement in the supplied claims regarding whether a fully renewable grid is feasible without dispatchable backup. One source holds that the non-dispatchability of variable renewables poses a grid-management challenge requiring additional coordination, such as nuclear-renewable hybrid systems, to maintain reliable energy services. A second source, by contrast, affirms that with grid-forming loads providing stability and synchronization from the demand side, a power system supplied entirely by renewables operating at maximum power can be feasibly operated.",
+          "token_usage": {
+            "cost_usd": 0.002908,
+            "input_tokens": 2063,
+            "output_tokens": 169,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "renewable_grid_reliability"
+    },
+    "rooftop_solar_cost_shift": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "arxiv:2412.00874v1"
+          ],
+          "supporting_quote": "Combining PV and battery storage not only lowers electric bills but also enhances grid independence and resilience against grid outages.",
+          "text": "Rooftop PV combined with battery storage lowers individual electric bills and enhances grid resilience for adopting homeowners.",
+          "token_usage": {
+            "cost_usd": 0.001906,
+            "input_tokens": 1521,
+            "output_tokens": 77,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.03562v1"
+          ],
+          "supporting_quote": "We found that PV + EV and PV only systems in 2020 are already cost competitive relative to existing energy systems (grid electricity and gasoline car). In particular, the PV + EV system rapidly increases its economic advantage over time",
+          "text": "Rooftop PV combined with EV storage is already cost-competitive with grid electricity for individual adopters, and this advantage grows over time.",
+          "token_usage": {
+            "cost_usd": 0.002054,
+            "input_tokens": 1539,
+            "output_tokens": 103,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2410.13330v1"
+          ],
+          "supporting_quote": "we demonstrate that local energy markets can enhance economic efficiency and grid stability with 99 % of the scenarios boasting lower average energy prices and 80 % lower operational peak power levels",
+          "text": "Local energy markets that coordinate prosumers, including rooftop PV owners, lower average energy prices and peak power for the wider system in the large majority of simulated scenarios.",
+          "token_usage": {
+            "cost_usd": 0.001859,
+            "input_tokens": 1419,
+            "output_tokens": 88,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2011.05915v1"
+          ],
+          "supporting_quote": "Local energy autonomy is associated with high costs, leading to levelized costs of electricity of 0.41 $/kWh on average. By analysing the studies, many improvements for future studies could be identified: the studies lack an analysis of the impact of autonomous energy systems on surrounding energy systems.",
+          "text": "However, decentralized and autonomous local energy systems are typically associated with high costs, with an average levelized cost of energy of $0.41/kWh, and most studies fail to analyze their impact on the surrounding grid system.",
+          "token_usage": {
+            "cost_usd": 0.002005,
+            "input_tokens": 1440,
+            "output_tokens": 113,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2505.14186v1",
+            "arxiv:2502.21306v1"
+          ],
+          "supporting_quote": "For our case study, we find that the optimal battery storage capacity increases by up to 200% if prosumer constraints are included.",
+          "text": "There is a disagreement in the literature on system-level cost impacts: one source finds that prosumer rooftop-solar households that are not incentivized to behave in a system-friendly way force up to 200% more utility-side storage investment than models assume, raising system costs; while another source finds that rooftop-PV prosumer investment and dispatch behavior has only a limited impact on transmission grid congestion.",
+          "token_usage": {
+            "cost_usd": 0.002134,
+            "input_tokens": 1749,
+            "output_tokens": 77,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2105.03562v1",
+            "arxiv:2011.05915v1"
+          ],
+          "supporting_quote": "We found that PV + EV and PV only systems in 2020 are already cost competitive relative to existing energy systems (grid electricity and gasoline car). In particular, the PV + EV system rapidly increases its economic advantage over time, particularly in the residential district which has larger PV capacity and EV battery storage relative to the size of energy demand.",
+          "text": "There is also a disagreement on individual cost-competitiveness versus system cost: one source affirms that rooftop PV with EV storage is already cost-competitive for individual adopters, while another finds that decentralized local energy systems carry high average costs.",
+          "token_usage": {
+            "cost_usd": 0.00247,
+            "input_tokens": 1835,
+            "output_tokens": 127,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2210.09690v1"
+          ],
+          "supporting_quote": "When electric vehicles (EVs) and heat pumps (HPs) are owned primarily by households with higher financial status than others, new tariff designs may clash with the economic argument for efficiency and the political arguments for fairness.",
+          "text": "Without careful tariff design, higher-income households adopting distributed technologies such as solar can shift grid costs onto other households, raising fairness concerns.",
+          "token_usage": {
+            "cost_usd": 0.001883,
+            "input_tokens": 1388,
+            "output_tokens": 99,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2606.17807v1"
+          ],
+          "supporting_quote": "socioeconomic status plays a central role in determining access to backup solutions and the extent of met demand. While diesel generators remain widespread, a transition toward PV-battery systems is observed, especially among financially capable households",
+          "text": "Access to PV-battery backup systems during grid failure is concentrated among financially capable households, while poorer households bear unmet demand and rely on worse alternatives.",
+          "token_usage": {
+            "cost_usd": 0.001995,
+            "input_tokens": 1520,
+            "output_tokens": 95,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2511.15091v1"
+          ],
+          "supporting_quote": "potentially meeting 60-95 percent of municipal electricity demand when deployed synergistically... social-equity barriers that restrict participation mainly to high-income homeowners",
+          "text": "Rooftop PV plus EV integration is technically capable of meeting most municipal electricity demand, but social-equity barriers currently restrict its benefits mainly to high-income homeowners.",
+          "token_usage": {
+            "cost_usd": 0.001959,
+            "input_tokens": 1544,
+            "output_tokens": 83,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2210.03514v3"
+          ],
+          "supporting_quote": "The results of our design consisting of a time-dependent threshold penalizing individual peak consumption and a system peak tariff show (a) a range of different allocations that distribute the burden of additional grid costs across both technologies and (b) strong positive outcomes, including reduced expenses for lower-income groups and smaller households",
+          "text": "Well-designed grid tariffs, specifically peak-based rather than simple volumetric tariffs, can redistribute grid costs so that lower-income and smaller households pay less, addressing cost-shifting concerns.",
+          "token_usage": {
+            "cost_usd": 0.001909,
+            "input_tokens": 1334,
+            "output_tokens": 115,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2111.06253v1"
+          ],
+          "supporting_quote": "regulators should consider a move to capacity-based tariffs in order to reduce cross-subsidisation between consumers",
+          "text": "Moving to capacity-based grid tariffs instead of volumetric ones reduces cross-subsidization between high-peak-demand consumers and other grid users.",
+          "token_usage": {
+            "cost_usd": 0.001799,
+            "input_tokens": 1424,
+            "output_tokens": 75,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2306.13677v3"
+          ],
+          "supporting_quote": "D-NEM aligns each member's incentive with that of the community such that each member maximizing individual surplus under D-NEM results in maximum community social welfare.",
+          "text": "A dynamic net-metering mechanism can align individual prosumer incentives with maximizing overall community social welfare, avoiding the welfare losses associated with static net metering.",
+          "token_usage": {
+            "cost_usd": 0.001782,
+            "input_tokens": 1352,
+            "output_tokens": 86,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3112170350"
+          ],
+          "supporting_quote": "a scheme to incorporate hybrid microgrid technology in the domestic distribution network has been proposed to effectively manage the distribution system and to efficiently utilize solar power and its storage systems",
+          "text": "Poorly managed distribution networks cause rooftop solar and its storage to be ineffectively utilized, undermining its economic benefit unless microgrid technology is added.",
+          "token_usage": {
+            "cost_usd": 0.00186,
+            "input_tokens": 1440,
+            "output_tokens": 84,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "rooftop_solar_cost_shift"
+    },
+    "soil_carbon_durability": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2940358366"
+          ],
+          "supporting_quote": "biochar applications represented the most effective approach for increasing SOC content (39%), followed by cover crops (6%) and conservation tillage (5%)",
+          "text": "Climate-smart agriculture practices such as biochar, cover crops, and conservation tillage measurably increase soil organic carbon content, with biochar producing the largest gain of approximately 39%.",
+          "token_usage": {
+            "cost_usd": 0.001888,
+            "input_tokens": 1483,
+            "output_tokens": 81,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2940358366"
+          ],
+          "supporting_quote": "through adopting CSA practices, cropland could be an improved carbon sink",
+          "text": "With appropriate management practices, cropland can become an improved carbon sink for climate mitigation.",
+          "token_usage": {
+            "cost_usd": 0.001793,
+            "input_tokens": 1463,
+            "output_tokens": 66,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2766136866"
+          ],
+          "supporting_quote": "NCS can provide over one-third of the cost-effective climate mitigation needed between now and 2030 to stabilize warming to below 2 \u00b0C",
+          "text": "Improved agricultural land management, as part of a broader portfolio of natural climate solutions, can provide a substantial share of cost-effective climate mitigation needed by 2030.",
+          "token_usage": {
+            "cost_usd": 0.001768,
+            "input_tokens": 1338,
+            "output_tokens": 86,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3125033083"
+          ],
+          "supporting_quote": "Nearly two-thirds of the net emission reductions are from the Land Use, Land-Use Change and Forestry (LULUCF) component of AFOLU, mostly from reduced deforestation.",
+          "text": "Land-use sector carbon pricing covering agriculture could mitigate a large volume of emissions by 2050, though most of the estimated mitigation comes from reduced deforestation rather than cropland soil carbon specifically.",
+          "token_usage": {
+            "cost_usd": 0.002038,
+            "input_tokens": 1568,
+            "output_tokens": 94,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2969592549"
+          ],
+          "supporting_quote": "Since SOC content of soils cannot be easily measured, a key barrier to implementing programmes to increase SOC at large scale, is the need for credible and reliable measurement/monitoring, reporting and verification (MRV) platforms",
+          "text": "However, soil organic carbon content cannot be easily measured, and the absence of credible measurement, reporting, and verification platforms is a key barrier to scaling up soil carbon sequestration programmes.",
+          "token_usage": {
+            "cost_usd": 0.002013,
+            "input_tokens": 1523,
+            "output_tokens": 98,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2969592549"
+          ],
+          "supporting_quote": "Without such platforms, investments could be considered risky.",
+          "text": "Without reliable measurement, reporting, and verification platforms, investments in soil carbon sequestration could be considered risky.",
+          "token_usage": {
+            "cost_usd": 0.001813,
+            "input_tokens": 1508,
+            "output_tokens": 61,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2578219231"
+          ],
+          "supporting_quote": "it is unclear whether this carbon (C) sink will endure into the future. Despite extensive modeling and experimental and observational studies, what fundamentally determines transient dynamics of terrestrial C storage under global change is still not very clear. Here we develop a new framework for understanding transient dynamics of terrestrial C storage through mathematical analysis and numerical experiments. Our analysis indicates that the ultimate force driving ecosystem C storage change is the C storage capacity, which is jointly determined by ecosystem C input (e.g., net primary production, NPP) and residence time. Since both C input and residence time vary with time, the C storage capacity is time-dependent",
+          "text": "It is unclear whether the terrestrial carbon sink, including soils, will endure into the future, since carbon storage capacity is time-dependent rather than fixed.",
+          "token_usage": {
+            "cost_usd": 0.002513,
+            "input_tokens": 1598,
+            "output_tokens": 183,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2165380978"
+          ],
+          "supporting_quote": "ecosystem responses can exceed the duration of the climate impacts via lagged effects on the carbon cycle",
+          "text": "Climate extremes such as droughts can disrupt terrestrial carbon storage with lagged effects, threatening the persistence of carbon sinks over time.",
+          "token_usage": {
+            "cost_usd": 0.001919,
+            "input_tokens": 1574,
+            "output_tokens": 69,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "soil_carbon_durability"
+    },
+    "solar_pv_lcoe": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2495603812"
+          ],
+          "supporting_quote": "CSP acceptance and deployment have been hindered by inexpensive photovoltaics (PV).",
+          "text": "Utility-scale solar photovoltaic costs have fallen far enough that photovoltaics are already inexpensive, to the point that CSP deployment has been hindered because PV LCOE has fallen below that of concentrated solar power.",
+          "token_usage": {
+            "cost_usd": 0.001945,
+            "input_tokens": 1570,
+            "output_tokens": 75,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2913709558"
+          ],
+          "supporting_quote": "DOE recently established 2030 cost targets for that would make solar one of the lowest-cost sources of new electricity in the United States. To continue the momentum for cost reduction in solar technologies",
+          "text": "DOE's 2030 solar cost targets aim to make solar PV one of the lowest-cost sources of new electricity in the United States, reflecting continued steep cost reduction.",
+          "token_usage": {
+            "cost_usd": 0.002248,
+            "input_tokens": 1793,
+            "output_tokens": 91,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2202.02711v1"
+          ],
+          "supporting_quote": "Sensitivity of utility PV costs and electrolyzer capital costs on producing H2 at $1/kg are presented showing that the distribution network could produce 100% renewable electricity and H2 could be produced with the same price by 2050 with conservative cost estimates and by 2030 with accelerated cost declines",
+          "text": "With accelerated cost declines, utility PV and electrolyzer costs could fall enough to reach $1/kg H2 production by 2030, implying continued steep PV cost reduction.",
+          "token_usage": {
+            "cost_usd": 0.002059,
+            "input_tokens": 1459,
+            "output_tokens": 120,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2178397946"
+          ],
+          "supporting_quote": "the cost of energy of the combined energy system is $0.098/kWh",
+          "text": "A solar-powered EV charging station case study in Shenzhen found a levelized cost of energy of about $0.098/kWh for the combined PV charging system, illustrating how low PV-based electricity costs have become in some applications.",
+          "token_usage": {
+            "cost_usd": 0.001843,
+            "input_tokens": 1498,
+            "output_tokens": 69,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W1807119897",
+            "openalex:W2495603812"
+          ],
+          "supporting_quote": "the LCOE for electricity generated intermittently from IRES is estimated at 68, 82, and 104 \u20ac2012/MWh for concentrated solar power, offshore wind, and photovoltaic systems, respectively",
+          "text": "There is a disagreement between sources on the projected 2040 LCOE for utility-scale photovoltaics: one experience-curve analysis projects a 2040 LCOE of about 104 EUR2012/MWh for utility-scale PV, which would be higher than projected costs for concentrated solar power (68 EUR/MWh) and offshore wind (82 EUR/MWh); however, another source indicates that PV costs have already fallen below those of CSP, contradicting the notion that CSP would be cheaper than PV by 2040.",
+          "token_usage": {
+            "cost_usd": 0.002723,
+            "input_tokens": 2208,
+            "output_tokens": 103,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2212.12742v2"
+          ],
+          "supporting_quote": "The average LCOEs for 100% renewable energy systems have decreased by 9% annually between 2016 and 2021 from 0.54 $_{2021}/kWh to 0.29 $_{2021}/kWh",
+          "text": "Average levelized costs of electricity for 100% renewable off-grid energy systems, which include solar PV as a key component, fell about 9% annually from 2016 to 2021, dropping from $0.54/kWh to $0.29/kWh.",
+          "token_usage": {
+            "cost_usd": 0.001999,
+            "input_tokens": 1454,
+            "output_tokens": 109,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "solar_pv_lcoe"
+    },
+    "wind_backup_emissions": {
+      "abstained": false,
+      "assertions": [
+        {
+          "source_ids": [
+            "openalex:W2801445318"
+          ],
+          "supporting_quote": "Since 2007, US coal-fired electricity generation has declined by a stunning 25 percent. Detailed daily unit-level data is used to examine the joint impact of natural gas prices and wind generation on coal-fired generation and emissions, with a focus on the interaction between gas prices and wind. This interaction is found to be significant. Additionally, these factors jointly account for the vast majority of the observed decline in generation and emissions.",
+          "text": "Empirical evidence shows that increased wind generation, interacting with low natural gas prices, has substantially displaced coal generation and reduced emissions in the US since 2007.",
+          "token_usage": {
+            "cost_usd": 0.00204,
+            "input_tokens": 1345,
+            "output_tokens": 139,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3213381297"
+          ],
+          "supporting_quote": "The results showed that an increasing share of wind and solar electricity production would be helpful to decrease carbon intensity in the short and long term.",
+          "text": "An increasing wind and solar electricity generation share is associated with lower carbon intensity in both the short and long run.",
+          "token_usage": {
+            "cost_usd": 0.001901,
+            "input_tokens": 1516,
+            "output_tokens": 77,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2965298075"
+          ],
+          "supporting_quote": "without energy storage, adding 60 GW of renewables to California achieves 72% CO 2 reductions (relative to a zero-renewables case) with close to one third of renewables being curtailed. In Texas, the same renewable-deployment level leads to 54% emissions reductions with close to 3% renewable curtailment.",
+          "text": "Adding wind and solar without energy storage still achieves large net CO2 reductions, for example approximately 72% in California and 54% in Texas, despite curtailment losses.",
+          "token_usage": {
+            "cost_usd": 0.002036,
+            "input_tokens": 1406,
+            "output_tokens": 126,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2502.15958v3"
+          ],
+          "supporting_quote": "underscoring the need to expand wind and solar projects with strategic storage solutions to maximize Texas's RE capacity and substantially reduce CO2 emissions",
+          "text": "Expanding wind and solar generation combined with strategic storage substantially reduces CO2 emissions in the ERCOT (Texas) grid.",
+          "token_usage": {
+            "cost_usd": 0.00178,
+            "input_tokens": 1385,
+            "output_tokens": 79,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2965298075"
+          ],
+          "supporting_quote": "Some energy storage technologies, on the other hand, allow 90% CO 2 reductions from the same renewable penetrations with as little as 9% renewable curtailment.",
+          "text": "Energy storage substantially increases the net emissions reductions achievable from the same renewable buildout by cutting curtailment.",
+          "token_usage": {
+            "cost_usd": 0.00183,
+            "input_tokens": 1390,
+            "output_tokens": 88,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2211.16419v2"
+          ],
+          "supporting_quote": "interconnection reduces storage needs by around 30% in contrast to a scenario without interconnection. Differences in wind power profiles between countries explain around 80% of that effect",
+          "text": "Geographic balancing of wind resources across interconnected countries substantially reduces the storage and backup capacity needed to reach a 100% renewable power sector.",
+          "token_usage": {
+            "cost_usd": 0.001807,
+            "input_tokens": 1377,
+            "output_tokens": 86,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W3105300167"
+          ],
+          "supporting_quote": "compared to a case in which countries are isolated, interconnections reduce total electricity generation by up to 8.2%, system costs by up to 16.3%, and carbon equivalent emissions by up to 9.0%",
+          "text": "Interconnecting national power systems reduces both system costs and carbon-equivalent emissions relative to countries balancing wind in isolation.",
+          "token_usage": {
+            "cost_usd": 0.001986,
+            "input_tokens": 1501,
+            "output_tokens": 97,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2783719745"
+          ],
+          "supporting_quote": "Natural wind variability triggered drop in German redispatch volume and costs from 2015 to 2016... We show that the decline is triggered by natural wind variability focusing on redispatch as a main cost driver... alterations in annual redispatch costs in the order of hundreds of millions of euros need to be understood and communicated as a normal feature of the current system due to natural wind variability",
+          "text": "Natural wind variability, not the addition of renewable capacity itself, is a major driver of backup and redispatch cost swings, showing that backup needs fluctuate independently of wind capacity growth.",
+          "token_usage": {
+            "cost_usd": 0.002127,
+            "input_tokens": 1447,
+            "output_tokens": 136,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2619397538"
+          ],
+          "supporting_quote": "we find a robust but modest increase (up to 7 %) of backup energy in Europe through the end of the 21st century",
+          "text": "Climate change is projected to modestly increase, by up to 7%, the backup energy needed to complement a wind-heavy European grid by the end of the century.",
+          "token_usage": {
+            "cost_usd": 0.001821,
+            "input_tokens": 1421,
+            "output_tokens": 80,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "arxiv:2503.23604v4"
+          ],
+          "supporting_quote": "infrequent but extreme weather events play an outsized role in setting the cost for generation mixes without dispatchable backup: reliably meeting the last 1% of demand accounts for about 36% of the entire system cost when the mix contains only solar, onshore wind and storage. We also show that by including small amounts of low-cost, dispatchable generation (e.g., natural gas, hydro, or similar) the cost of a reliable, high-renewables grid can be drastically reduced",
+          "text": "Reliably serving demand with a wind, solar, and storage-only mix requires costly backup capacity to cover rare extreme-weather shortfalls, and even small dispatchable backup additions cut costs drastically.",
+          "token_usage": {
+            "cost_usd": 0.00219,
+            "input_tokens": 1395,
+            "output_tokens": 159,
+            "replayed": false
+          },
+          "verdict": "supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2517073011"
+          ],
+          "supporting_quote": "Overall, this review finds that the costs of wind power likely exceed the benefits and that there may be limits to the proportion of electricity that can be generated by wind",
+          "text": "At high penetration rates, the costs of wind power, including backup-generation and grid-stability needs, likely exceed its benefits, according to one critical analysis.",
+          "token_usage": {
+            "cost_usd": 0.001794,
+            "input_tokens": 1369,
+            "output_tokens": 85,
+            "replayed": false
+          },
+          "verdict": "partially_supported"
+        },
+        {
+          "source_ids": [
+            "openalex:W2723344177"
+          ],
+          "supporting_quote": "we evaluate that study and find significant shortcomings in the analysis. In particular, we point out that this work used invalid modeling tools, contained modeling errors, and made implausible and inadequately supported assumptions.",
+          "text": "A prominent claim that the US grid can reach 100% wind-water-solar reliably and cheaply has been contested on the grounds that it rests on invalid modeling and implausible assumptions.",
+          "token_usage": {
+            "cost_usd": 0.001951,
+            "input_tokens": 1486,
+            "output_tokens": 93,
+            "replayed": false
+          },
+          "verdict": "supported"
+        }
+      ],
+      "component_key": "wind_backup_emissions"
+    }
+  },
+  "scope": "holdout"
+}

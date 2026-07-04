@@ -543,3 +543,137 @@ snapshot. The root cause and the guard added in response (a DB test fixture that
 refuses to run against a database already holding documents unless QUORUM_TEST_DB=1
 is set) are written up in docs/incidents/2026-07-03-corpus-wipe.md and ship in this
 PR.
+
+## Faithfulness judge (v1.2)
+
+v1 measured citation coverage (does a claim point at a real source) but not
+faithfulness (does that source support the claim). v1.2 adds the first
+LLM-as-judge. An independent model reads each answer assertion and the full
+text of the source(s) it cites, and returns one of supported,
+partially_supported, or not_supported. The judge is claude-haiku-4-5 with
+prompt version judge-v1, a deliberately different tier from the pipeline pin
+(claude-sonnet-4-6) so the judge is not grading its own model family. It grades
+against the cited source document, the title and abstract from the frozen
+snapshot, which is the same text the generator was shown. It does not grade
+against a chunk: the snapshot stores documents, not sub-document chunks, so the
+document is the resolvable unit.
+
+The judge ships report-only, and it does not ship as faithfulness. A
+pre-registered naming gate decided that. The number may be called faithfulness
+on public surfaces only if raw judge-human agreement is at least 0.85 AND
+Cohen's kappa is at least 0.7. Kappa came in at 0.562, below the 0.7 threshold,
+so the gate failed on the kappa arm and the metric ships as judge-agreement, an
+experiment, with the disagreement analysis below. See docs/adr/ADR-0011.
+
+### Split discipline
+
+judge-v1 was refined on the 10 train questions of the sealed
+eval/judge_split.json only, at most 3 iterations, 2 used. Each prompt change is
+logged against the specific train disagreements that motivated it in
+docs/judge_v1_iteration_log.md. No holdout observation motivated any change. The
+15 holdout questions were scored exactly once with the frozen prompt, and that
+single run is the sole committed artifact (data/faithfulness_outputs.json). The
+train runs are gitignored so they can never be mistaken for the scored number.
+The holdout hand-labels were authored blind by construction: the label sheet
+(labeling/faithfulness_holdout_labelsheet.jsonl) is emitted from the generation
+artifact alone, with no judge verdicts, before the holdout judge run, so there
+was no verdict for the labeler to anchor on.
+
+### The two numbers, kept distinct
+
+These are two different measurements and neither stands in for the other.
+
+- Judge strict support score (unvalidated): 0.876. Over the 105 holdout
+  assertions the judge marked 92 supported, 13 partially_supported, and 0
+  not_supported (strict scoring counts partial against the score). This is the
+  judge's own read of its own outputs, not a validated faithfulness figure, and
+  it is never presented as faithfulness.
+- Judge-human agreement: 0.924 raw, Cohen's kappa 0.562. Roy hand-labeled all
+  105 holdout assertions blind against the same three-way schema. Judge and
+  human agree on 97 of the 105 rows.
+
+### Why kappa deflates while raw agreement is high
+
+Both labelings are heavily skewed toward supported. Roy marked 98 of 105
+supported and 7 partially_supported; the judge marked 92 supported and 13
+partially_supported. Neither produced a single not_supported verdict on the
+holdout. With marginals that lopsided, chance agreement alone is high: for the
+three-way labels it works out to 0.826. Cohen's kappa measures agreement above
+chance, so kappa = (0.9238 - 0.8260) / (1 - 0.8260) = 0.562 (the code carries
+the unrounded values). The 92.4 percent raw
+agreement is real, but on a near-degenerate label distribution kappa is the
+honest, and much lower, number, and it is the one the naming gate reads.
+
+### Disagreement analysis (8 rows)
+
+The two labelings disagree on 8 of 105 assertions. 7 of the 8 are the judge
+being stricter on the partially_supported versus supported boundary: the judge
+withheld full support where Roy read the cited source as entailing the whole
+assertion. For a support metric that is the safe direction to err, the judge
+under-claims rather than over-claims. 1 is the reverse
+(renewable_grid_reliability #0), where the judge called supported and Roy held
+partial because the affirmative feasibility clause was not directly stated by
+the cited source. No disagreement crossed the supported versus not_supported
+extremes.
+
+Roy's human_note text for the 8 disagreement rows follows. It is reproduced
+from the label sheet with one punctuation change only: a single em-dash in the
+renewable_grid_reliability #0 note is rendered here as a spaced hyphen to
+satisfy the repository's no-em-dash house style. The verbatim notes, em-dash
+included, live in labeling/faithfulness_holdout_labelsheet.jsonl.
+
+- ev_lifecycle_emissions #5 (Roy supported, judge partial): Source states
+  'significant environmental benefit from reusing the existing EV battery' vs
+  manufacturing new; entails offsetting manufacturing-phase burden.
+- grid_battery_storage_cost #2 (Roy supported, judge partial): Jacobson source
+  explicitly: 'No natural gas, biofuels, nuclear power, or stationary batteries
+  are needed' for low-cost reliable 100% WWS using thermal/pumped
+  hydro/hydrogen + demand response. The 'directly contradicts' framing is a
+  characterization but the factual content (batteries-free 100% renewable grid)
+  is stated.
+- grid_battery_storage_cost #11 (Roy supported, judge partial): Source:
+  'Primary and secondary batteries are included in optimal clean fuel-based
+  systems across all decarbonization levels.' Matches 'batteries consistently
+  selected across all decarbonization levels.'
+- grid_battery_storage_cost #18 (Roy supported, judge partial): Source:
+  'relatively high shares of VRE are achievable with moderate amounts of
+  electricity storage, the role of long-term storage increases as the VRE share
+  approaches 100%.' Matches.
+- renewable_grid_reliability #0 (Roy partial, judge supported): First cited
+  source (COVID lockdown) supports 'without grid investments and other
+  technologies ... increased share of intermittent renewables is likely to
+  increase costs of maintaining a reliable grid' - supports the 'requires
+  complementary tech/grid investment' clause. The second cited source
+  (nuclear-renewable hybrid program plan) is only weakly on point. The
+  assertion's core claim ('high-renewable grids CAN stay reliable') is not
+  directly stated by the COVID source, which is about cost not feasibility.
+  Partial: complementary-investment clause supported, the affirmative
+  feasibility clause not clearly stated.
+- rooftop_solar_cost_shift #10 (Roy supported, judge partial): Source: move to
+  capacity-based tariffs to 'reduce cross-subsidisation between consumers.'
+  Exact match.
+- solar_pv_lcoe #4 (Roy supported, judge partial): Both cited: experience-curve
+  source (2040 PV 104, CSP 68, offshore wind 82 EUR2012/MWh) and SunShot source
+  (PV already cheaper, hindering CSP). Disagreement accurately grounded in the
+  two texts.
+- wind_backup_emissions #10 (Roy supported, judge partial): Source (Economics
+  of Wind Power): 'the costs of wind power likely exceed the benefits' at high
+  penetration, citing backup-generation and network instability needs. Matches.
+
+### Cost discipline
+
+The build ran under a $5.00 spend cap with a $1.00 per-run cap, probe first. A
+train probe measured $0.001956 per assertion and projected the holdout run at
+about $0.205, well under the per-run cap. Actual total build spend was $0.597:
+probe $0.016, two train iterations $0.184 and $0.186, and the single holdout run
+$0.212.
+
+### Gate status and gating trigger
+
+faithfulness is report-only in eval/thresholds.yaml: recomputed and printed by
+make eval, never able to fail make eval-gate. The judge pins (claude-haiku-4-5,
+judge-v1) are covered by the same per-artifact staleness guard as the gated
+arms, so a missing or stale judge artifact still fails the gate even though the
+metric itself does not floor. Promoting this metric to gated is deferred to the
+ADR-0011 trigger (human validation passed and two stable runs); the naming gate
+did not pass here, so that trigger is not met and no floor is set.

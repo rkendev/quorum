@@ -67,3 +67,10 @@ metrics:
     status: gated
     floor: 0.85
     baseline: 0.92
+  # v1.2 faithfulness judge. Report-only: recomputed and printed, never floors
+  # the gate. The judge pins (claude-haiku-4-5 / judge-v1) are guarded by the
+  # staleness check like the other arms, so a stale or missing judge artifact
+  # still fails the gate. Gating this metric is deferred to ADR-0011's trigger
+  # (human validation passed AND two stable runs); it is not exercised here.
+  faithfulness:
+    status: report

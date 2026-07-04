@@ -51,6 +51,15 @@ RATES: dict[str, dict[str, float]] = {
         "input_usd_per_token": 5.00 / 1_000_000,
         "output_usd_per_token": 25.00 / 1_000_000,
     },
+    "claude-haiku-4-5": {
+        # The v1.2 faithfulness judge pin, a deliberately cheaper tier than the
+        # Sonnet pipeline. List price $1.00 / 1M input, $5.00 / 1M output.
+        # [volatile: 2026-07-03, verify rates] confirmed against the claude-api
+        # pricing reference (cached 2026-06-24). A wrong rate makes both the
+        # judge spend cap and the probe projection wrong, so verify before trust.
+        "input_usd_per_token": 1.00 / 1_000_000,
+        "output_usd_per_token": 5.00 / 1_000_000,
+    },
 }
 
 SPEND_CAP_ENV = "QUORUM_SPEND_CAP_USD"

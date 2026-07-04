@@ -39,6 +39,7 @@ quorum-sweep-mmr = "quorum.retrieval.sweep:main"
 quorum-reason = "quorum.reasoning.cli:main"
 quorum-answer = "quorum.generate.cli:main"
 quorum-eval = "quorum.eval.harness:main"
+quorum-judge = "quorum.judge.cli:main"
 
 [build-system]
 requires = ["hatchling"]

@@ -32,6 +32,9 @@ from ..generate.answer import GENERATION_MODEL as PINNED_GENERATE_MODEL
 from ..generate.score import score_generation
 from ..ingest.embeddings import MODEL_NAME as PINNED_EMBED_MODEL
 from ..ingest.embeddings import MODEL_REVISION as PINNED_EMBED_REVISION
+from ..judge.faithfulness import JUDGE_MODEL as PINNED_JUDGE_MODEL
+from ..judge.faithfulness import JUDGE_PROMPT_VERSION as PINNED_JUDGE_PROMPT_VERSION
+from ..judge.score import FAITHFULNESS_ARTIFACT, score_faithfulness
 from ..llm.client import DEFAULT_MODEL as PINNED_CLAUDE_MODEL
 from ..llm.client import PROMPT_VERSION as PINNED_PROMPT_VERSION
 from ..reasoning.evaluate import score_outputs
@@ -85,7 +88,11 @@ class MetricRow:
 
 
 def _metric_value(
-    key: str, recall: dict, reasoning: dict, generation: Optional[dict]
+    key: str,
+    recall: dict,
+    reasoning: dict,
+    generation: Optional[dict],
+    faithfulness: Optional[dict] = None,
 ) -> Optional[float]:
     """The recomputed value for a metric key, or None if not yet computed."""
     if key == "context_recall_at_10":
@@ -99,7 +106,10 @@ def _metric_value(
             return generation["citation_coverage"]["coverage"]
         if key == "abstention_correctness":
             return generation["abstention_correctness"]["accuracy"]
-    # Generation artifact absent: the two generation metrics stay uncomputed.
+    if faithfulness is not None and key == "faithfulness":
+        # Report-only (v1.2). Strict: supported / total over the holdout artifact.
+        return faithfulness["faithfulness"]
+    # Generation or faithfulness artifact absent: those metrics stay uncomputed.
     return None
 
 
@@ -108,21 +118,25 @@ def build_report(
     reasoning_artifact: dict[str, Any],
     thresholds: dict[str, Any],
     generation_artifact: Optional[dict[str, Any]] = None,
+    faithfulness_artifact: Optional[dict[str, Any]] = None,
 ) -> dict[str, Any]:
     """Recompute every available metric and hold it against the thresholds.
 
-    Pure given its inputs: the metric values come from the Phase 2, Phase 3, and
-    Phase 5a scorers over the passed artifacts, so the same artifacts give the
-    same report on every call.
+    Pure given its inputs: the metric values come from the Phase 2, Phase 3,
+    Phase 5a, and Phase 6 (v1.2 judge) scorers over the passed artifacts, so the
+    same artifacts give the same report on every call.
     """
     recall = score_artifact(retrieval_artifact)
     reasoning = score_outputs(reasoning_artifact)
     generation = score_generation(generation_artifact) if generation_artifact is not None else None
+    faithfulness = (
+        score_faithfulness(faithfulness_artifact) if faithfulness_artifact is not None else None
+    )
 
     rows: list[MetricRow] = []
     for key, cfg in thresholds["metrics"].items():
         status = cfg["status"]
-        value = _metric_value(key, recall, reasoning, generation)
+        value = _metric_value(key, recall, reasoning, generation, faithfulness)
         row = MetricRow(key=key, status=status, value=value)
         if status == "gated":
             row.floor = cfg["floor"]
@@ -136,6 +150,7 @@ def build_report(
         "recall": recall,
         "reasoning": reasoning,
         "generation": generation,
+        "faithfulness": faithfulness,
         "confidence_rank_kendall": reasoning["confidence_rank"]["kendall_mean"],
         "extraction_spot_check": reasoning["extraction_spot_check"],
         "model": reasoning_artifact.get("model"),
@@ -181,12 +196,15 @@ def check_staleness(
     reasoning_artifact: Optional[dict[str, Any]],
     snapshot_manifest: Optional[dict[str, Any]],
     generation_artifact: Optional[dict[str, Any]] = None,
+    faithfulness_artifact: Optional[dict[str, Any]] = None,
 ) -> list[Check]:
     """Per-artifact provenance guard against the pinned model and revisions.
 
     Any missing artifact, or any artifact whose recorded provenance does not
     match the pin, fails. The corpus snapshot id is checked only if the retrieval
-    artifact records one (it is optional in the Phase 2 config).
+    artifact records one (it is optional in the Phase 2 config). The faithfulness
+    metric is report-only, but its artifact is still guarded like the other arms:
+    a missing or stale judge artifact fails the gate the same way.
     """
     checks: list[Check] = []
 
@@ -219,6 +237,26 @@ def check_staleness(
                 ok,
                 f"model={model} prompt={prompt} "
                 f"(pinned {PINNED_GENERATE_MODEL} / {PINNED_GENERATE_PROMPT_VERSION})",
+            )
+        )
+
+    # faithfulness_outputs.json: pinned judge model + prompt version (v1.2).
+    # Report-only, but a stale or missing judge artifact fails the gate the same
+    # way, so the committed number cannot silently drift or disappear.
+    if faithfulness_artifact is None:
+        checks.append(
+            Check("staleness:faithfulness-artifact", False, "missing faithfulness artifact")
+        )
+    else:
+        model = faithfulness_artifact.get("model")
+        prompt = faithfulness_artifact.get("prompt_version")
+        ok = model == PINNED_JUDGE_MODEL and prompt == PINNED_JUDGE_PROMPT_VERSION
+        checks.append(
+            Check(
+                "staleness:faithfulness-artifact",
+                ok,
+                f"model={model} prompt={prompt} "
+                f"(pinned {PINNED_JUDGE_MODEL} / {PINNED_JUDGE_PROMPT_VERSION})",
             )
         )
 
@@ -280,6 +318,7 @@ def run_gate(
     retrieval_path: Path = RETRIEVAL_ARTIFACT,
     reasoning_path: Path = REASONING_ARTIFACT,
     generation_path: Path = GENERATION_ARTIFACT,
+    faithfulness_path: Path = FAITHFULNESS_ARTIFACT,
     snapshot_path: Path = SNAPSHOT_MANIFEST,
     thresholds_path: Path = THRESHOLDS_PATH,
 ) -> GateResult:
@@ -293,6 +332,7 @@ def run_gate(
     retrieval_artifact = _load_json(retrieval_path)
     reasoning_artifact = _load_json(reasoning_path)
     generation_artifact = _load_json(generation_path)
+    faithfulness_artifact = _load_json(faithfulness_path)
     snapshot_manifest = _load_json(snapshot_path)
 
     result = GateResult()
@@ -301,7 +341,11 @@ def run_gate(
     # failure here is recorded as a check, so it folds into result.passed.
     result.checks.extend(
         check_staleness(
-            retrieval_artifact, reasoning_artifact, snapshot_manifest, generation_artifact
+            retrieval_artifact,
+            reasoning_artifact,
+            snapshot_manifest,
+            generation_artifact,
+            faithfulness_artifact,
         )
     )
 
@@ -313,7 +357,11 @@ def run_gate(
         and generation_artifact is not None
     ):
         report = build_report(
-            retrieval_artifact, reasoning_artifact, thresholds, generation_artifact
+            retrieval_artifact,
+            reasoning_artifact,
+            thresholds,
+            generation_artifact,
+            faithfulness_artifact,
         )
         result.report = report
         for row in report["metrics"]:
@@ -394,6 +442,25 @@ def format_report(report: dict[str, Any]) -> str:
             lines.append(
                 f"    abstention threshold = {thr} (max claim confidence > threshold to answer)"
             )
+    fai = report.get("faithfulness")
+    if fai is not None:
+        lines.append("")
+        lines.append("  faithfulness judge (report-only, v1.2; recomputed from the artifact)")
+        lines.append(
+            f"    faithfulness (strict)  {fai['faithfulness']:.3f}  "
+            f"({fai['supported']}/{fai['assertions']} cited assertions supported by their "
+            f"source) [report]"
+        )
+        lines.append(
+            f"    partial rate {fai['partial_rate']:.3f}, not-supported rate "
+            f"{fai['not_supported_rate']:.3f}; judge {fai['model']} / {fai['prompt_version']}, "
+            f"scope {fai['scope']} ({fai['answered_questions']} answered, "
+            f"{fai['abstained_questions']} abstained)"
+        )
+        lines.append(
+            "    naming: called faithfulness only if human validation clears "
+            "agreement >= 0.85 and kappa >= 0.7; otherwise judge-agreement"
+        )
     lines.append("")
     lines.append("  extraction spot-check (gold vs extracted claim counts, qualitative)")
     lines.append(f"    {'question':<28}{'sources':>8}{'gold':>7}{'extracted':>11}")
@@ -443,7 +510,14 @@ def main(argv: Optional[list[str]] = None) -> int:
     retrieval_artifact = _load_json(RETRIEVAL_ARTIFACT)
     reasoning_artifact = _load_json(REASONING_ARTIFACT)
     generation_artifact = _load_json(GENERATION_ARTIFACT)
-    report = build_report(retrieval_artifact, reasoning_artifact, thresholds, generation_artifact)
+    faithfulness_artifact = _load_json(FAITHFULNESS_ARTIFACT)
+    report = build_report(
+        retrieval_artifact,
+        reasoning_artifact,
+        thresholds,
+        generation_artifact,
+        faithfulness_artifact,
+    )
     print(format_report(report))
     return 0
 
